@@ -1,0 +1,893 @@
+Okay. So the next stop is actually it's
+going to be the cracks of our class. So
+Panda is the one that I I really really
+want to introduce to you and you know
+keep it in your uh repertoire of tools
+that you can use for data. Okay. So this
+is the one
+and uh I've been using this library for
+I know five years and I never regret the
+decision to learn it at all. So this is
+the most powerful things that I I I
+really recommend for uh going forward
+and work as an engineer dealing with a
+bunch of data. So this is the one. Okay.
+Cannot recommend enough. Although it
+takes some time to learn it. It's
+actually quite a high learning curve but
+once you get over that that initial bump
+like it's so powerful. Okay. And
+hopefully you can get a taste of it more
+when you do the the project. Okay. All
+right. So what is panda? Okay, so panda
+is the library that uh that's very very
+uh good for dealing with tabulated data.
+When I say tabulated data mostly just
+think about excel. Okay. So let's uh
+let's explore Excel. Okay. You know
+Excel by you know very very well, right?
+So so I show you this one Excel. All
+right.
+So I do not uh in any way uh you know
+when you when when I say panda right
+when I use panda uh I I don't want you
+to think that excel is bad so because
+I'm going to make a lot of comparison
+with using excel and I will mostly just
+telling you that panda is better right
+but I don't want you to think that excel
+is bad or on the contrary excel is very
+very good you know in a certain context
+okay so panda and excel is a tool that
+you can use for different context. Okay,
+so that that's one thing to keep in
+mind. Although I will talk down on Excel
+a lot because you know when you use
+Panda there are certain context where
+Excel just does not work. Okay, but for
+for now you know usually the things that
+we're doing it's actually might actually
+be better to work in Excel. For example,
+a data like this. Okay,
+so I might want to use a data like this.
+Okay. So, I'm going to go for uh so
+let's say I'm going to make a shopping
+list. Let me make it a little bigger.
+Okay. That's way too big. Okay.
+So, in here I want uh uh apple.
+Okay. And there's a orange.
+Okay. And there is banana. Okay. And
+there are four guys in here. June and uh
+let's say capitalize, right? June. Okay.
+And uh Robert and Lily and David. Okay.
+And this is going to be three 2 01.
+Okay. This is going to be 03
+72. And this is going to be 1 024. Okay.
+So you don't need to do this with me,
+but I'm just telling you that. Okay.
+Let's say I have a data like this in
+Excel. You know, a data like this. Excel
+it's the best tool as long as you can
+see the data in one page using Excel is
+no problem right uh although I may use
+Panda which is way way overkill for this
+type of data okay just keep in mind that
+all right so I want to deal with
+something like this but I want to deal
+with Panda so what do I do first thing
+I'm going to import it actually I want
+to use the the one that's blank okay so
+I'm going to use this one right here
+okay oh okay actually I already typed it
+in for you. So, import panda. So, that's
+the library that you install during your
+installation process. Okay. So, I'm
+going to run it. Choose your kernel and
+let it load for a bit.
+Okay. And again, you can see that I have
+uh some data over here. Okay. And you're
+going to see the similarity between this
+one and the one that I just typed in
+Excel. It's actually kind of like the
+same thing, but this one I'm going to
+load into Panda. Right. So first I want
+to create something called the data
+frame. Okay, when I say data frame,
+think about it as the Excel sheet. Okay,
+so the whole sheet is data frame. Okay,
+so uh bear with me on the syntax a
+little bit. It looks a little bit more
+complicated, right? So I'm going to say
+PD which is panda. Okay, dot data frame.
+So I'm essentially I'm going to create
+an equivalent of Excel sheet using PD
+dataf frame. Okay, so this is actually a
+class. Okay, I'm going to instantiate
+that object from this class. Okay, and
+in here I'm going to say sales data.
+Okay, so keep in mind that I'm putting
+this data into this data frame. Okay, so
+I want to make an Excel sheet from this
+particular data. Okay. And I'm I'm also
+going to say that uh index equal to
+customers. Okay. So again, this is where
+uh the index is. Okay. So just bear with
+me a little bit. Okay.
+Okay. And whatever comes out from here,
+I will do sales equal. Okay. So I'm
+going to keeping everything in the
+variable called cells. Okay.
+And I'm going I'm going to call one uh
+one function built-in function from
+Python called display. So not print I'm
+using display because display gives you
+a nicer printing. Okay. Sales.
+Okay. And right away you can see
+something pretty cool. Okay. So I run
+this and run that. Okay. And right away
+you're going to see something pretty
+cool because it just looks like Excel
+sheet that I just created. Okay. because
+the data frame is like an Excel sheet.
+Okay.
+And I can even verify that particular uh
+variable. Okay. So I'm going to go to
+terminal and then view terminal
+a view and then uh terminal. Okay. And
+if I go to my Jupyter tab, you're going
+to see that my cells
+has a type called data frame. Okay. So
+think about data frame as an Excel
+sheet. I'm I'm going to repeat this one
+many many times so you get the
+connections. Okay.
+All right. So uh there are um many many
+ways of kind of like uh uh comparing
+this with Excel. So first of all there
+is a little bit of different between
+this and this. You guys see the
+difference?
+It's actually not the same.
+Okay, I mean the data is the same, but
+the way that this is shown, it's
+actually different. Do you guys see the
+difference?
+Okay. This is kind of a trick question.
+So, the difference is actually this one
+right here.
+You see this one?
+This is the first thing that I don't
+like about Excel. It's that extra thing
+that I just highlight,
+right? And you know all of this is
+called the index. So the you know 1 2 3
+4 is called the row index, right? And
+the ABCD is called column index. Okay.
+So it's there because when you need to a
+you need to access particular uh cell
+you need to tell it you know like A1 A2
+right because you want to access
+particular cell you need the index.
+That's how you locate particular data in
+the Excel sheet. Notice the difference
+between whatever I just show on my
+right, my my my left side. There's no
+ABC or one, two, three anymore. But you
+see June, robot, lily, apple, orange,
+and banana. Okay? So in Panda, we don't
+use ABC and one two three. You can if
+you want, but normally if you can,
+you're going to set the row and column
+index to be something that makes sense.
+Okay, so when you use Panda, the thing
+that I really like the first off, right,
+when I want to access any data, for
+example, I want to access this guy right
+here, number seven, I just tell Panda
+that I want Lily and orange.
+It makes more sense than if I want, I
+don't know, C4.
+you know C4 doesn't means anything right
+but it just happened to be that
+particular name right so the first thing
+that makes uh handling data like large
+amount of data much easier for panda is
+because you can also define your own
+rows and column index okay so no more A1
+A2 A3 something that actually makes
+sense okay and and you'll see and you'll
+see okay
+all right so um what did I do uh oh
+actually um I kind of skipped things a
+little bit. Okay, so actually this one
+supposed to be on the bottom cell. Okay,
+I'm sorry. Actually the first one it's
+actually something like this. Okay, so I
+want to show you that actually if we
+don't define any column any row index
+it's going to give me a number. But then
+my point is that you know all of this
+needs if if you can define something
+that makes sense then locating the data
+is going to make more sense. Okay. And
+that's why I have this index equal
+customers in here. So I'm saying that
+you know what the row number index will
+have something meaningful to me which is
+the name of the customer or the name of
+your customer whenever it's a sales
+data. Okay. And that will give me
+something that I can work with. And when
+I try to locate anything in here, I just
+use the name the row and the name of the
+columns, which is pretty nice, right? So
+no more something like this. You know
+the first row is going to be the header.
+So no more first row header because
+everything is become the index. So the
+header is the index now. Okay.
+Okay. So this is the sheet right? But
+then in Excel I can do something like
+this too. I want to do this. You know
+what this is? This is the column. I want
+to select one column or I can I also I
+want to do maybe I want to do this the
+whole row. Okay. So the concept that are
+similar to uh selecting the whole column
+or the whole row is called series. Okay.
+In panda there are data frame the whole
+thing and then if you just select a row
+or a column it's called series okay
+series is like this okay this one. Okay,
+for example, if I were to do, okay, um,
+sales, right? And I do apple. Okay, so
+when I do this, it's the same thing as I
+would do this one.
+Yeah, like this guy. I was saying that I
+want to get all the things in the row
+apple. That's the same thing. And
+whatever return from this operation is
+going to have the the data type called
+series. Okay. So let me show you this.
+Uh
+I'm going to I'm going to uh use the
+variable called sales apple. Right? Like
+that. And if I were to display it, uh
+it's going to look a little bit uh well,
+I guess it looks okay, right? Okay. So
+first off I want to show you that this
+thing is no longer a data frame. This
+one is called series. Okay. So show you
+this view and terminal.
+Okay. This one this is the series. So
+again data frame whole sheet series
+either a row or a column. Okay. And
+notice one thing pretty cool right?
+Let's say if I were to select this one,
+right? Like this. And I and if I were to
+paste it in the other sheets.
+Wait, hold on. This and that, right?
+This is all you got, right? Which is,
+you know, expected from Excel user,
+right? But what happened if I just
+select one column in uh in Panda? Check
+this one out. It's different, right?
+This one
+and this one. You see the different?
+Even if I just select one column in my
+data frame,
+you see the difference.
+Mhm. Yeah. Yes. Right. The difference is
+that the row index comes with my columns
+too, right? The difference is actually
+this guy right here. See, even if I
+select one column, you know the data is
+there, right? 3201. That that's the
+data, right? But what I also get with my
+selection is actually the row index.
+That actually makes sense, right? So I
+can also relate it back to wait where
+does this three come from? It's from
+that row where the index is June. So
+this is particularly useful when you
+when you do some operation and you
+select one column but you can still
+relate back to whatever that index
+coming from and then the index actually
+makes sense. So this is very very good
+when you deal with a lot of data and you
+need to know where the data come from.
+Okay. So that's by design. Okay. So even
+the columns does have the row index
+associating with it too. Okay. And also
+where is that apple? Right, the apple is
+not gone. So the apple is here. Okay, so
+actually when you select the columns in
+data frame, you got everything. You got
+the name of the columns in the name and
+then you even got the row indexes too.
+Okay. So that's uh kind of like a
+something that I think is kind of
+difference between the design of your
+data. Okay. Okay. Okay, you you'll see
+something like this uh popping up
+throughout. Okay, but just want to make
+that distinction clear. Okay, so uh just
+want to see if anybody's using Google
+Collab or not.
+No, everybody using their own computer,
+right? So I'm going to skip this part
+because if you're using Google Collab,
+then you need to do some uh special
+things to mount your drive. Okay, so I'm
+going to pass. All right. So see when
+you work with panda like nobody creating
+data like this right this one is very uh
+very you know just for just for
+demonstration right but typically you
+read data from uh excel from spreadsheet
+data okay so uh when you work with lots
+of data usually there are uh two popular
+formats the the first one is called CSV
+so the it's called comma separated value
+and also your you know beloved excel
+files Okay. So let's let's let me take
+uh show you how the CSV looks like. So
+this is what the uh the same data uh
+when you store in the CSV file. So it
+just the uh the name of things right and
+then separate by the comma. That's all
+it does. That's why it's called comma
+separated value files. So CSV file. So
+Panda works particularly well with
+things like this. You can import this
+into your data frame. Okay. So I'm going
+to do PD read CSV. The name is very very
+straightforward, right? Read from CSV.
+And all you need to do is to give it the
+name of the file. So sales data dot CSV.
+That's all you need to do. Okay? And if
+you just hit enter, then you're going to
+see that this is your data frame right
+away. Okay.
+Okay. But um right off the bat, this is
+not the same as before. All right.
+There's something extra, right? This is
+extra,
+right? You have So before you don't see
+01, two, three, but now you're seeing
+this. Okay. So the reason is that so
+Panda doesn't really know which one you
+want it to be to to be the index column.
+Okay. So right now it's just reading all
+the data and just treat everything as
+the data. But then if you already know
+that okay I want you know the column
+customer to be treated as the index
+column then I would have to tell it uh
+explicitly that I want this customer
+columns to become my index column. So
+index call equal
+and then customer.
+So in that way it you're going to no
+longer have the the row indices as the
+numeric data which uh this is going to
+be customer with s. There you go. So
+this one is the same thing. Right now we
+have uh you know the data frame that has
+the row and indices the uh the column
+indices that actually make sense. So
+that's good.
+Again you can also read from Excel too.
+Okay. So this Excel file you have to
+take my word for it or if you want to
+open it be be my guest. Okay. But again
+you can read from Excel. PD read Excel.
+Again the name very straightforward. The
+name of the file is sales data.xlfsx.
+Okay. And then uh let's do let's do just
+this one first.
+You're going to see the same thing where
+uh if you uh you know just load all the
+data then the panda doesn't really know
+which column should be treated as a
+index column. So it like give you that
+numeric uh indexes for you. Although if
+you know which one should be uh acted as
+the uh indexes column then you can just
+do index call
+equal
+uh customers
+and there you go. Now we got the same uh
+nice looking data frame to work with.
+to explore.
+Okay. So, next up, uh once you uh you
+know, you load in your data frame, then
+typically you do some operation on it
+until you're satisfied. And then once
+you're done, what you typically do is to
+exports it into the the files that other
+people can read. For example, Excel or
+CSV. Okay. So I'm going to try to export
+it which is very easy too. Okay. So
+first I can export my data frame. So
+right now I kind of skip my uh you know
+reading a little bit because if I want
+to export something I need to have my
+data frame inside the ver in the
+variable. So, let me just read this one
+real quick. So, I'm going to say sales
+CSV. Okay. So, I'm going to read stuff,
+put it inside my variable. Okay. And I'm
+going to run it one more time. Although,
+if I want to see it again, I should
+display sales CSV. Okay. And then I'm
+going to say sales CSV dot to CSV.
+Again, very very straightforward to CSV
+mean that write whatever it is, write
+your content into the CSV file. So, I'm
+going to name it something else like
+sales
+export CSV.
+And there you go. Uh something else pop
+up into my explorer panel and that is
+the file that you can share with uh
+other people. Okay. So that would be the
+CSV file or if you want Excel, there is
+nothing to prevent you from doing it to
+Excel. This one I use very very often.
+So sales Excel dot XLSX
+something like that. Okay.
+So now I I can also have you know the
+name is kind of a maybe I say export
+&gt;&gt; [cough]
+&gt;&gt; So export like that.
+Okay. Something like that.
+Okay. So you will be very familiar with
+this uh command uh once you start doing
+more and more stuff with Panda because
+in the end you kind of want to create
+the Excel file out of it. Okay. Okay. So
+the next section is how do we find the
+data right how do we locate the data and
+that's called slicing okay and when you
+try to slice or get a part of your data
+to work with uh that's going to be two
+main way which is to lo and I lo so and
+I lock okay so I'm going to show you how
+do how you uh pick you know uh I guess
+select your data okay so the First one
+is I want to do this. Okay, if I relate
+to Excel probably make more sense. So I
+want to select this one. The first row.
+Okay, the first row with the data. So
+like that. Okay, I would do something
+like this. Sales,
+right? Dot lock. Okay. And inside all
+you need all I need to do is to tell
+Panda which row do I want, right? And
+again, I don't need to use one, two,
+three, four anymore because I know that
+my first row is called June.
+And then I'm just running it. Okay.
+Okay. Maybe I'll just do it on on the
+box below because it's uh it's shorter.
+Okay. Again, you can see that this is
+similar to how I would do something like
+that in Excel. Okay.
+But again if you do Excel then I think
+the command will be like column two to
+column two right because this is number
+two again that number two probably
+doesn't make sense much right although I
+mean I like the way that you can just
+say select June something like that okay
+again if you want to do something else
+so you can do robot okay
+right you can do you can oh there's no
+Robert, right? Uh oh. Okay, I should
+show you this one. Okay, again, uh this
+one might look a bit weird because you
+know you're selecting the column, right?
+Uh a row, right? But then you seems to
+get something that looks like column.
+But keep in mind that this what you're
+seeing right here is the series. So the
+series does not have the concept of rows
+and columns. It's just the it's just the
+sequence of data. So it just three 01
+which is the same as 301 over there.
+It's just the onedimensional sequence of
+number although you do have an extra uh
+information right here which is coming
+from the column indices. Okay. So
+something that I really like because you
+also know which of these number come
+from which column something that Excel
+does not give you. Okay.
+Okay. So the next stop is I'm going to
+slicing row. Okay. So let's say I want
+to do two rows like this. I want to do
+this in Excel, right? How do we do is in
+Panda? I can do this June two robot.
+Is that cool? Now I got two rows. So
+this one makes more sense, right? You
+you see two rows right away. Again, what
+I like about doing something like this
+is, you know, when I read the code, it
+makes sense when I say I want June to
+Robert, you know, rather than just, I
+don't know, from row number two to row
+number three, something like that. And
+again, you get that extra things from
+here, which is here too. Okay.
+Okay. Like that. Okay. Next up, uh I'm
+I'm going to select specific columns.
+Okay. So, right now I want to say uh
+June. So, if I were to say June to Lily,
+let's say. Okay.
+Okay. Like this. Does it make sense that
+I have three columns, three rows, right?
+Because this is June to Lily. That's how
+the row index works, right? But then I
+only want to select just one column
+right here. Just this one. So
+essentially I want uh this part. I want
+this one.
+Okay. So right now I need two things. I
+need to say how many rows do I want like
+and which columns do I want right in
+order to select like this. So the way
+that I would do is I'm going to do comma
+and then I'm going to do another list
+and this is one. Let's call Apple
+and there you go. Okay. So that's the
+same thing as doing this
+and I know you know in your uh you know
+when you see this example it contrived
+right I mean for Excel looks easier you
+just kind of select it but think about
+when you have like 10,000 row or you
+know million rows you cannot do this
+anymore. This one actually much much
+more convenient. So it's about the
+context of your data, right? If your
+data is small, Excel is very good. Okay.
+So that's how you would do.
+Okay. And next stop, you know what? I
+want to do this. I want to do this. Can
+you guys can you guess what I would do
+if I want to do this?
+this apples and orange.
+Okay. So, let me just show you how it
+works. Okay. So, I'm going to do apple
+and I'm going to do
+uh orange.
+Okay. Like that.
+Oh, I think I spelled orange wrong.
+Okay. O R A N G E.
+There you go. Okay. So, that's how would
+uh that's how you would do it. Okay. So,
+I want to do three rows and two columns
+like that. Okay. Although, you might
+notice that it's a little bit weird,
+right? because I'm doing kind of like
+the colon syntax in here, but I'm doing
+kind of like a list syntax in here.
+Although you can mix and match any of
+this. It doesn't matter. Let let me show
+you different ways of doing. Okay, so
+this one I do the columns and the uh the
+list, right? I can also do the column
+syntax in both of the rows and the
+column selections too by doing something
+like this. So let me just do this one
+sales.lo lock and then I'll do June to
+Lily. Okay, but this way I want to do
+apple to orange. Okay,
+I can also do that too. Okay, so notice
+the difference, right? If if you want to
+do the colon syntax, you don't need the
+list because the list is already kind of
+like the the colon syntax is already the
+list. So if you put the list in here
+it's redundant. So you get an error. So
+you can either do you want to do colon
+just do colon. But if you want to do
+list you cannot do colon inside the
+list. That will be error. Okay. So two
+ways of doing it. Okay. So you might be
+wondering like what would be the use
+case for the list right? So the list
+would be good if you want to select
+something that is not consecutive. For
+example, uh let let me let me just put
+this one in here first. Okay. So I can
+do this one. Okay. But then the last one
+is where if you want to do something
+like this this one and you want to do
+this something that is not consecutive
+then you have to use the list syntax.
+For example I have if I want to do that
+I would say sales.lo lock. Uh again, I
+would do uh June, right? June to Lily,
+right? But then I want to do apple, but
+I want to skip orange and go for banana.
+So in this ma in this manner, you
+actually skip. Oh, sorry. Actually, this
+one will be June to lily, right? So it's
+that one and that one. Yeah. So you can
+use the list syntax when you want to
+select something non-consecutive. Okay?
+But if it's like consecutive uh sequence
+then yeah by by all means just use the
+colon. It works too.
+Okay. So for those for the curious mind
+if I want to do this can you help me do
+this? I want to do this.
+Do you hear me do this?
+How would you do this? I want to have
+the uh non-consecutive row and
+non-consecutive columns.
+[snorts]
+Okay, the answer is you have to use the
+list for both the row and the column
+selection. Okay, so I'm going to go so
+maybe I'll just copy this one and put it
+here because that's the answer. But you
+meant to to give you even more example
+then I'm going to say actually this one
+I want to have non-consecutive row. So
+it's going to be June two and Lily. So
+June and Lily. So that one the row and
+the columns are actually non-consecutive
+which you can you can verify by the the
+the data that looks the same right 012
+something like that. Okay. So it's it's
+uh it's a lot to to take in. I know but
+let it let it sink because this thing I
+promise you it's really it's really
+worth learning. Okay.
+All
+right. So, next up we're going to do
+another way of selecting uh different
+things. Again, uh I'm going to using
+something called I locked. Okay. So what
+I locked is is instead of using the row
+and column indices if for example I
+don't I don't want to use the name as
+the indicator I just want to have like
+the first row the second row or the
+second to last right so sometime it's
+more convenient to work with the indices
+right uh as the numeric indices I can
+certainly do that with panda so it it's
+up to me for example I can say sales
+right but now I do I locked. Okay. And
+this one you don't need to use the name
+anymore. You use numeric indices. And
+that's is the ordinal uh ordinal
+sequence too. Okay. So first I log of
+zero.
+That one is going to give you the row
+the entire first row. Okay. So it's the
+same thing as this one.
+Again for Excel the data start on the
+second row right but for panda if you do
+I lock of zero that's the first row of
+your data right again you can you can
+verify by the data again this is the
+series okay series mean just one
+dimensional sequence although you also
+have the indices from the column so kind
+of useful again okay so you can you can
+compare this with how I would do with
+locked okay so this This is the answer
+for the first question and this one is
+the same as this one. Okay, so you can
+do both way. So that's kind of nice.
+Next up, I want to do this right. Next
+up, I want to do this. Okay, so how
+would I do this? I want to select the
+first row to the second row, right? So I
+would do the first row, right? Which is
+zero to the second row, which is the
+one. So index one numeric index one is
+the second row.
+You should try that.
+And yes, you only get one row. Okay. And
+why is this the case? Okay. And again,
+this thing is come back and haunt you
+every time, right? The rem the excluding
+the last item part. Okay. So whenever
+you're using the numeric ordinal index,
+you know that that that phrase, you
+know, excluding the last item will come
+back and haunt you. So this one is
+saying that I want the first row to the
+second row excluding the last item. So
+that's why I only get one row. If I want
+two rows, I have to do zero to two
+and then I will get two row again. that
+that unintuitive things that I mentioned
+about Python kind of permeate through
+the whole the whole ecosystems even
+right here. Okay. So in eyelock it's a
+little bit more uh I guess more you have
+to keep in mind that you have to choose
+this number carefully. Okay.
+Okay. So if I guess I want the first
+three rows. Okay. I guess my my uh
+instruction is oh slicing row. So that's
+fine. Okay. So I'm going just do first
+two or first three. Okay,
+like that. All right, next up I want to
+do columns now. Okay, so first I want to
+do uh two rows and one column. So I want
+to do this. Oh, maybe just do three row.
+I remember I did three rows all the
+time, right? Okay, so that one, that
+one, three row. Okay, so I want to do
+this one. Okay, how would you do it in
+eyelock? Okay. So, three rows and one
+columns. Okay. Again, you need to give
+the panda both uh ways of slicing your
+data frame. Okay. So, this for row I
+need another one for columns. Okay.
+Again, I can do
+zero.
+Okay. Like that. Again, I you cannot
+just put I think you can put serials in
+here, but I I'll talk about that later
+on. Okay? But right now, trust me, you
+want to do uh you want to do the the the
+list first. Okay? You can do it without
+the list too, and that gives you
+different things. Okay? But with the
+list makes sense, right? Now, you get
+the first uh the three rows and the
+first column right here. That's how you
+do it.
+So, that's here. Okay.
+And next up I want to do uh this one.
+Okay. Two row uh three rows, two column.
+How would you do it?
+Okay. So the way that you would do it is
+I'm going to say zero and one. Okay. So
+this one I can have two row uh three
+rows and two columns. Okay. So that is
+one way of doing it, right? Although
+that's not the only way because again I
+don't have to use the uh the the list
+syntax. I can say sales
+right dot I locked but now I go from
+zero to three right but then the other
+one I do zero to two. Okay. So instead
+of using the list syntax, I can do the
+colon syntax. It will give me the same
+thing. Okay. So that's something that um
+you can take into uh your notes. Okay.
+Okay. And uh we put this one in here.
+Okay. And then lastly, you know, if I
+want to do this one and this one, okay,
+how would I do it?
+Similar to the uh the the logic that I
+that I told you before. So I can use the
+uh the list syntax to skip you know
+non-consecutive row. So I want to do
+zero and two. So that means I want to
+have one the first column and the third
+column and that will give me apple and
+banana like this. Okay.
+And again if you need non-consecutive
+columns or row then you need to use the
+list syntax instead of uh just the colon
+syntax. So colons always mean
+consecutive. Okay.
+All right. Okay. I promise I will end by
+this one. Okay. So stay with me. Okay.
+All right. So so far, okay, you can use
+locked and I locked, right? But you know
+there there are many many situations
+where you just need column. So right now
+every time you want to select anything,
+you have to start with row first and
+then whatever the column, right? So
+that's always going to be two
+information. What about if I just want
+the column? Okay. And you usually that's
+something that happen all the time. So
+Panda come up with another syntax which
+is I would say quite confusing when you
+sum everything up. So if I only need the
+column then all I need to do is to input
+that particular columns inside like
+that. Okay. So keep in mind that you
+know it's a little bit confusing because
+now you use lock use iO but now you
+don't use anything. So you kind of have
+to uh remember a little bit that okay so
+the the the selection without the lock
+or I lock is actually the column
+selection.
+Okay. So I can do this one and I get the
+whole the entire column like this one.
+Okay. And if I want to do more than one
+column you know I can also input in into
+a list like this. Apple and banana
+like this. It works the same way. Okay.
+So, but then this one meaning I want two
+things like this. Okay. So, I know that
+this one is a little bit it takes me
+some time even me sometimes to uh to get
+used to it. Okay. But there are many
+ways of selecting datas in Panda. Okay.
+Okay. And for the last two. Okay. So, uh
+if I if I were to kind of go back into
+the beginning. Okay. So, you remember
+that I have two things. Okay. Uh I have
+the series and I have uh the data frame,
+right? So, the Siri is this one over
+here. So, sales [snorts] apple. Okay.
+So, let me show you. I'm going to I'm
+going to copy this one and paste it down
+back uh wave uh at the at the last thing
+that we had here. Okay. So, I'm telling
+you that once I select particular
+columns, right, that variable become the
+series which is just the consecutive
+data in one dimension. Okay? Although
+you do have some uh indices from the
+data frame. That's not the point, right?
+Again, I can also select the different
+data from here too by using locked and I
+lock too. Okay. So, for example, if I
+want to select just this 301, right? I
+can do that too by using locked. Okay?
+So, let me show you. Okay? So, sales
+apple. Okay? And I dot lock. Okay? And
+again, if I want to select number three,
+I have to base it on the indices that
+come with it. So, June. Okay. And then I
+got three. Okay. Three right here. Okay.
+I can do June to Lily.
+Okay. I get three two zero. Okay. So,
+keep in mind that this is very different
+from if I were to do in Excel, right?
+Let's say I do in Excel, right? I say I
+want to copy this one and I paste it in
+here. Right? What do I do if I want to
+select 301? I have to say I want row
+number two to row number four because my
+index is gone. Right? That's that's kind
+of the thing. But in Panda, even if you
+slice things into a column, you still
+retain this information where the row
+index is still there. So even if you
+just have one column, you still select
+the item based on the original row index
+which is kind of nice I think because it
+relates to the original data. So you
+have some type of a you know like retain
+history or retain location of your data
+too. Okay. And again with eyelocked it's
+also possible. Okay. Sales apple. But
+now I want to do I locked meaning that I
+need the first item I get the first
+item. So number three if I want the
+first three item I do zero to three.
+Okay. So again this one you have to keep
+in mind that it's like selecting the
+first to the fourth item except the last
+one. So you only get three of it. Okay.
+Okay. Um, I think that should be the end
+of today and I think I'm going to take
+back my homework because my homework is
+actually way covering whatever I'm
+telling you right here. So, I want to
+retract my homework and then I want to
+just give you that numpai part. So, uh,
+so just because that will be for next
+week. Okay. All right. Thank you for
+staying with me so far and I'll see you
+next time. Next week. Bye.

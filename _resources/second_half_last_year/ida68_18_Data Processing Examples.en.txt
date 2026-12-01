@@ -1,0 +1,1454 @@
+Uh good afternoon everyone. So welcome
+to another I guess that should be this
+is going to be the last sessions the
+last class for uh for my session. So
+finally we came to the to the end and
+today actually it's going to be relative
+relatively light because there there
+will be no uh new topics today. But
+today I'm going to show you that you
+know I use this a lot in my in my work.
+So I'm going to show you two example of
+how I use Panda and Python uh in order
+to solve you know some of my problems.
+Okay. And maybe you can kind of you know
+see how you would do this in your
+project. Similar it it will be similar
+things in terms of you know using the
+tools and the process data cleaning data
+processing visualization things like
+that. Okay. So today we're going to go
+with this one right here.
+Okay. And you know uh as usual you're
+going to download the zip file expand uh
+decompress it uh put it somewhere that
+you can open in VS code and then uh just
+uh you know just look at the file and
+see if you can run uh some of the
+imports. Okay. So while you do that I
+like to uh quick announcement. Okay. So
+first we are going to have final exam.
+Okay. And I make an announcement that
+you are we we're going to do an online
+exam but you know in the exam room no
+not at home. So everybody come to the
+exam uh location which is at the
+cafeteria uh second floor on uh let me
+let me check I I don't want to uh
+announce the wrong date. Okay. I had it
+in here.
+So according to my okay so it's going to
+be March 23rd at noon okay at the second
+floor cafeteria uh building so everyone
+has to be at the exam location but also
+bring your laptop okay it's going to be
+online okay so uh I will provide the
+electrical outlet so you can you know
+keep your laptop charged if anybody have
+problem with your laptop, you should
+contact me as soon as possible. So then
+I can arrange, you know, alternative
+laptops for you and or I don't know fix
+your computer before the exam time. Like
+if you cannot run Python for some
+reasons before the exam, you should, you
+know, check if your computer is ready.
+So you know, if you can run your
+project, you know, that should be okay.
+Usually I don't do anything more than
+what I taught you. Okay, that will be
+the first announcement. The second
+announcement is you know I talked to you
+all uh so thank you for uh you know
+schedule uh with me on time. So last
+week I I spoke to all of you. So it was
+great and then I look forward to see the
+final products and again you can talk to
+me this week and then uh choose to
+present next week or if anybody you know
+want to finish it quickly I don't mind
+you know this week you can get it done.
+Usually it's just a matter of I I think
+you should not take you more than a
+couple hours I believe right in order to
+finish it. Seems like uh you know if you
+know what you're doing I don't think it
+should take you more than a couple
+hours. So, you know, if you can set
+aside the time to present to me this
+week, that will be even better, right?
+All right. But no, no pressure here. And
+uh you know, I already have a lot of
+presentation this week. So, if you guys
+want to do next week, I don't mind you,
+okay? But I like to get things done
+quicker.
+Okay. So, I'm going to do um again, I'm
+going to download this one just to make
+sure. Not this one. Okay. So, uh
+processing example. Okay. And there's
+only one files here because I don't make
+it into an exercise just uh examples.
+Okay.
+Example
+Okay. And I will open this in VS code as
+usuals.
+This one right here
+examples. Okay. So here we are going to
+have C1 and C2. So uh make sure that you
+have this file available uh along with
+the data folder too. Okay. We need that
+too.
+Okay.
+Okay,
+just
+Okay, just give me one second. I need to
+kind of set up my uh my com laptop. I
+forgot my my iPad note. So, kind of
+Need to do this.
+Okay. Uh, anybody need some uh some
+help? So, you you should see if you can
+run it too. Okay.
+All right. So let's uh let's go to the
+first example, shall we? Uh if you are
+curious, you can also see the diagram
+that I made uh from the diagram over
+here too if you want to see the zoom in
+version,
+right? Okay. So uh the first example
+it's something that close to what you
+are I mean I guess relates to to you
+because I'm a you know I have to grade
+student a lot and I have to make sure
+that I give them the correct grades.
+Okay, for class like this, it's pretty
+easy. I just do things by hand, you
+know. I don't use Python all the time. I
+use Excel too. For a class like this, I
+usually just use Excel because not many
+people, right? But the grading example
+that I have, it's actually another class
+from the Thai curriculum where I have
+200 students, okay? And that's become
+problematic if I need to do it, you
+know, not, you know, by hand. That will
+be really, really hard. Okay? So I will
+use Python to help me make sure that I
+uh give the student the correct grades
+so that I can kind of upload it to you
+know uh the uh registra uh website or in
+mango in order to you know uh present
+them with the right uh person with the
+right grades. Okay. So the goal is to
+some do something like this. Okay. So
+first of all I want to uh I have three
+data with me right here.
+Okay, this is actually uh real. Okay, so
+first of all, I have uh the list of
+student name. So this one I can download
+from the registister office and you can
+imagine that I have access to student ID
+and you know the first name, last name
+and so on. Uh and again I I this is the
+real data but I changed the uh student
+ID to be something uh jumble so that you
+don't you cannot relate it back to the
+real person. Okay. So this one the I I
+call it the roster. So roster is the
+list of people. Okay. The next one is I
+have student working in groups. Okay.
+And this is the real name of the groups.
+Okay. So usually I have uh couple I
+don't know maybe 60 groups in total.
+Okay. And then I you know grades them.
+So I want to match the groups. Okay. So
+I give the score to the groups and the
+group has multiple members. I want to
+match the student ID from here. Okay. To
+the score over here or actually the
+other way. I want to put the score that
+I gave in term of the groups. Okay. And
+then put it back into uh each of the
+students so that I can report this to
+the uh register correctly. And I can I
+can even announce it in Mango. Okay. if
+I want to. So, you know, I cannot go
+from the group to the student directly
+because I need to know, you know, which
+member like which students belong to
+which groups and I do have that
+information. It's listed in here and
+this one is actually from Mango Canvas.
+Okay, if you go to Mango Canvas, then
+there will be a system where you can uh
+create a groups and then you can uh add
+yourself to that groups. So, this is
+done by the student. So I don't I don't
+monitor this process. Okay. I all I did
+is just I download uh the end results
+where I have the student ID and then I
+see you know who has a group name. Okay.
+Keep in mind that. So so with this three
+information then you know it become
+quite tedious if I have to do it by
+hand. So keep in mind I have about 200
+students. I have about 60 groups. So
+doing by hand will start to get super
+tedious. Okay. But by using Python and
+Panda, you know, I can relatively uh be
+sure that I can do this fast and I it's
+not I don't make mistakes. I think
+that's the most important thing. I don't
+want to make mistakes. That will be
+problem. Okay. All right. So there are
+some complications uh that I want to
+show you before I go. Okay. So uh I I
+keep the color consistent. So the roster
+is always going to be blue. Okay.
+student group, you know, the group uh
+member is going to be in green and then
+also the grades going to be in purple.
+Uh uh sorry, orange. Okay. Right. So, uh
+the the strategy it's right here, right?
+As you can imagine that if you have
+three things on a separate files, what
+you need to do is to join them. Okay?
+So, uh my strategy is actually to do the
+join twice. I have to do the join twice
+because from the orange to the blue, you
+know, I need to join orange and green
+and then green with blue. Okay. So, I'm
+going to start with joining uh the uh
+the green into the blue. And this one I
+want to do the left join. So, when I
+when I visualize things, I like to do I
+always do left join. So the things that
+I don't want to uh I want to keep always
+is going to be the student ID because
+that's the list of student I need to
+give the grades to. So that's going to
+be the left side and the group is going
+to go to the student. Okay. Uh although
+as you can see that the columns that's
+going to be matching is called student
+ID. So that that is the the matching
+columns or the reference column that I
+will use. Okay. Although there is some
+complication that will make things even
+harder. Okay, the thing is that the
+student ID from the register office and
+the stu student ID in mango actually
+doesn't is not 100% identical. uh the
+reason is that there might be student
+transfer and we do have it and actually
+this is the case that I found in this
+particular data where student transfer
+from another faculty and they they will
+have to change the student ID so the
+register change the student ID but mango
+uh system for some reason does not
+update that so that will be some of the
+ID that does not match okay and it's
+really hard to find if you don't use a
+tool like this it's actually impossible
+to find. Okay. So that's something that
+uh that I found uh during the process of
+trying to do this. Okay. Okay. So once I
+did that then I can also try to match uh
+the grades okay to the groups. Okay. So
+if I have the the student and the groups
+then I can match the grades to the
+groups. Okay. And that will be something
+uh the columns will be called the group
+key. Okay. So keep in mind that there
+are some complication because the group
+keys that the student do this and the
+one that I have here can change. Okay.
+For example, if the student uh for some
+reason go and change the group name in
+Mango Canva, you know, uh after I
+download that file, they can do that
+too. Okay. And maybe I have a different
+uh uh basically group names. Okay. So,
+so you will see that I have to make sure
+that the group key uh is constructed
+such that the two files have the same
+group key. So, matching group key, you
+know. So, that's something that um that
+can be quite um challenging if you have
+to do it uh also but in Excel. Okay. And
+also there are there might be
+complication because I don't really know
+okay that maybe there are some students
+and there actually were there were
+student that actually did not belong to
+any groups because they are too lazy to
+find groups and I have to detect who
+they are too. Okay. So this list is
+actually not inclusive in any means.
+Some student might not have groups some
+student might. Okay. And this is
+actually during the time where I only uh
+grade maybe uh onethird of the groups.
+Okay. So there are 60 groups in total
+and I split them into three phases uh
+three uh phases. Right? This is during
+the first phase where I uh I grade just
+the first 20 groups. So, so the student
+that does not belong to any groups might
+be the fact that they might belong to
+the second phrase or the third phase or
+they might be lazy because they forgot
+to or they did not find any group. So, I
+need to kind of take into account uh
+that too. So, there are a little bit of
+stuff that um it would be quite hard to
+do in Excel I would say. Okay. So,
+that's why I I chose this uh uh this
+this tool. So actually I I use this tool
+all the time but a lot of thing comes up
+and you know it helps me make sure that
+I don't make mistakes. Okay. So let's
+see what I did. Okay.
+Okay. So uh I will kind of go through
+the example. Okay. Because it's kind of
+a lot I don't want to be typing things
+right. So first of all I am going to
+read the data. Okay. So let me just run
+it.
+Okay. So, first of all, I'm reading in
+the data. Uh, keep in mind that this one
+is a rostered data. So, I'm reading in
+the blue data. I'm reading this guy over
+here. Okay? And then I'm just plotting
+them. So, student ID would be something
+that I will use. Okay? And usually I
+just do the info just to make sure that
+there is no uh missing data as you
+should too in your project. Okay. And
+then again very classic right uh
+duplicates. So in your project please
+check it too. Okay. No reason not to do
+it. Okay. So I have no duplicates. So
+that's good. Let's continue. Okay. The
+next step is I'm reading the student
+groups. Okay. So this one is the the
+green data over here. Okay. And you know
+I'm going to match two of this which uh
+using the left join uh subsequentially.
+Okay.
+Again I have the student ID. I have the
+group name, but keep in mind that there
+are nan in here and that's because uh
+either the student uh I haven't grade
+them yet because they're in the second
+phrase the second phase or they might be
+lazy to find groups. So I need to take
+into account both situations. Okay.
+So if I do the info, I would expect that
+there will be a lot of uh uh entry that
+is non now which is okay because I
+expect uh a lot of names to not have the
+groups yet. Okay.
+And again I should check for duplicates
+too. So no reason not to do it. It's
+very easy. So definitely in your
+project. Okay. All right. So this is the
+one that I um that I that I was telling
+you that usually if I base uh if you
+know if I were to use this group name on
+here. Okay. So you notice that in the
+file there is the column called group
+name and group name. Okay. But then this
+two column can differ because of the way
+that you know maybe student update this
+one and then I forgot to update this
+one. So the files are actually in
+different places and when I update this
+I never go back to update this one or
+the or vice versa. So uh I have to keep
+in mind that the group names can change
+uh so I need to take care of uh the fact
+that they might differ and usually they
+don't differ by a lot. They differ by
+maybe there are extra space maybe extra
+dot usually just extra space or
+capitalized or lower case value. So I
+have to make sure that they are the
+same. And the the way that I do it is I
+create another column called the group
+key. So the group key is all going to be
+a more I guess a more uh formatted name
+that I make sure that the space is taken
+care of, the capital letter is taken
+care of, things like that. And that part
+come from this uh formulas over here.
+See what I did here again. I use apply.
+This is like an Excel formula, right?
+But then this one is a little bit more
+advanced. So I use something called the
+regular expression. It's a way for you
+to do the advanced string format. What I
+did is actually uh over here. So this
+part meaning I want to replace uh I want
+to replace this thing. This thing is
+called the white space. So space I want
+to replete uh I want to replace the
+space with just the space. Okay. But
+then this one have a lot of space. So s
+with the plus meaning that you can have
+multiple uh spaces but then I want to
+repeat all of them which is one space.
+So I want to get rid of the fact that
+some people do the double space. So I
+want to make it into a single space
+always. Okay. And some Oh okay. Actually
+this one I just format the group name
+not the group key. But uh again this is
+a way that I try to make sure that the
+name matching is matching. Okay. Also
+this is a part where I make the group
+key. Okay. Again I want to replace the
+space with just the empty space. That
+mean that the empty string. So that mean
+that I get rid of all the uh of all the
+space in the name. So make sure that I
+don't make mistakes by having extra
+space and then thing doesn't match.
+Okay. So let me show you. If I run this
+one and I run this one, you can see that
+the group name is actually no longer
+have space in it. So this way I can make
+sure that I don't get you know like
+mismatch in the group key by having an
+unknown or you know in like kind of
+visible invisible spaces in my name.
+Okay. And this is the part where I do
+the merging. Okay. So again I have the
+uh the roster. Okay. So Ross do merge
+right and I want to merge with the
+groups. Okay. So this is the part where
+I I was merging this one over here.
+Okay. So this is the part where I do it
+here. Okay. So notice that I I actually
+use multiple columns for references.
+Okay. I want to make sure that the
+student ID matching that's a group name
+and group key and things like that. So
+uh take a note how I did it. So I try to
+make things a little bit more. Oh,
+actually sorry. I merge I'm merging but
+then I only select a couple things from
+my uh DF group. So I don't need to use
+all the columns because that's going to
+get clutter very very soon. Okay. And
+another things is that I can use my
+student ID as my reference columns.
+Okay. And my left join uh left join is
+always my uh goto join. Okay.
+Okay. Let's do that. Okay. So once I did
+this I can you uh you can see that I
+have the student ID along with the
+groups. Okay. So that's the part where
+uh the first join going to achieve right
+ID uh who's in which groups. Okay.
+Okay. So uh the next part is actually
+where I start to do more analysis where
+you know some of the student I already
+in the groups right but some of them
+they haven't presented to me yet because
+they're in the second phase so I need to
+kind of separate student know those who
+I know that I should grade them and
+those who I don't need to grade them
+yet. Okay and that can be uh I can use
+them by section. So usually I do you
+know two sections at a time. So I know
+that uh I want student in this four
+sections. I think I have about um 12
+sections in my class. So I'm grading the
+first four sections in here. Okay. So
+again the way that I do it is I use the
+filter. Right? This part in particular I
+hope you uh I hope that you kind of
+recognize this one. So this one is the
+uh is the method to return the booleans.
+Again this one I'm using the boolean
+indexing again I'm just asking you know
+which student is in this particular
+section I will give me the answer for
+all the students right and then I can
+use them in order to filter again you
+know in your project you definitely
+should uh you you will probably come
+across something like this in your
+project. Okay. And then I'm also
+checking that uh you know if the group
+name is now then maybe I should do
+something about it. So something like
+this pretty uh pretty easy to do in
+panda. Okay. And I found some some some
+lazy person here. Okay. One guy. Okay.
+So the fact that I see this guy is a
+telltale that he belong to the student
+that I should grade because he's in the
+the four section that I want but then he
+doesn't have any groups. Okay. And that
+that's the first thing that I need to
+contact him or I need to do something
+about this guy. He doesn't have groups.
+Okay. So what I do next is kind of a uh
+just kind of like a I need to find the
+groups that is not empty. Okay. And then
+I need to find the student in the group
+assignment that is not in the roster.
+Okay. So a lot of things that I try to
+do. For example, I try to make sure that
+my uh I have groups that um you know not
+empty and then uh I need to locate that
+particular student. Okay. Uh I don't
+think you need to understand this that
+much but there's a logic that I need to
+do in order to check you know who is
+that guy but uh no no need to go into
+the detail uh what what my logics is.
+Okay. And then I'm just going to get the
+mismatch ID. Okay. So what I did is that
+I identify who that is. I contact that
+particular student. It's actually turns
+out that that student actually the
+transfer student and then uh that it was
+she so she had to uh change the the
+student ID and then there's a mismatch
+between the student ID in Mango and in
+uh uh register office. So I need to
+manually correct it. Okay. And notice
+the fact that the the nice thing about
+this is that you know even now a couple
+years later I still remember because
+this is what I did. I I correct that
+student ID in my file. But notice that I
+didn't change the raw file. The raw file
+stay the same, right? But in my code, I
+have this document where I change this
+person ID into. But this one is a fake
+one. But actually in my real files, I
+record that because it's in the code. So
+I know that, you know, whenever I come
+back here, I I made this process. Okay.
+So that's a good documentation. I don't
+want to miss it. Okay. So I did change
+it. Okay.
+change the student ID. Okay. And then I
+uh make sure that I I had the right
+indices. So this one I actually this one
+this one is where I change it. Okay. So
+I I did remember that. Okay. And then I
+go back into my roster and check if uh
+if there's person who is not empty then
+I should have uh to do something about
+it. So I take care of the student that
+has mismatch student ID. Okay. by this
+process. Okay. And then I think I
+checked the empty groups too. Okay. So
+there are one more guys I think who uh
+still have problem and I think this one
+uh I remember that he I think he has
+some problem with the group name or
+something. I don't remember but I fix
+the student. So I I asked him you know
+what is your group again and then I
+change it. So in my original files I
+have two places where I actually
+document the things that I change in my
+students. So first is student ID and
+also the student groups. Okay. I don't
+remember the detail of how it it comes
+about but then the nice thing about this
+is that I I I have something to remind
+me later. Okay. So yeah I I remember
+changing the groups like this in order
+to make sure that the all the student
+belongs to the right groups. Okay. And
+then I goes back to the merge. Okay. And
+then I make sure that nobody is missing
+any groups here. Okay. So that's so by
+this point I can be pretty sure that all
+of my students that I'm supposed to
+grade will have the groups so that when
+I match the group then they will have
+the score. Okay. So that's the part
+where I need to make sure. Okay.
+All right. So I just do the head just to
+make sure that uh everything's correct.
+Right. And then the next part is where I
+actually read in the group grades. Okay.
+So that is
+that is this part over here. Right here.
+Okay. So once I did I actually the
+harder part is actually done already
+done. So next I'm just going to see this
+is the group and this is a grade.
+There's a grade over here. Okay. And
+then actually I have to format the group
+name one more time because the group
+name can be a little bit different from
+the one I download from Mango. So I do
+some uh slight formatting in the group
+names and then I make the group key
+without the space and all the uh lower
+cases in English. Okay. And then the
+last part is actually not too bad. I'm
+just going to merge them. Okay. But then
+I merge them using the group key that I
+made because I don't want to be missing
+a spaces and then you know keep looking
+for what I missed. So I use the uh
+merging and then I use the group key as
+the uh the columns reference column.
+Okay.
+And then lastly I have to check whether
+all the student have the grade. So this
+one meaning that you know all the
+students that's supposed to have grades
+will have grades. Okay. And then the
+last thing is I just print out to Excel.
+Okay,
+there you go. Okay, so let's see what I
+have in the end after I I run this one.
+Okay,
+like that. Okay. So,
+okay. So, you will see that I have a
+bunch of students in here, right? But
+they're not all of them supposed to have
+grades or groups because they're not
+they're in the different section where I
+haven't grade them yet because it's not
+the time, right? But only the one that's
+supposed to have names, grades, and
+groups will actually have that number.
+And then they'll have the uh have the
+score. Where's the scores in here? H
+actually the score is gone. I'm not Oh,
+maybe I forgot to run it or something.
+Let me try. Let me see again. Let me let
+me just run the whole thing again. Maybe
+I forgot to run something. I'm not sure.
+You know what? It's all gone. I don't
+know why. Okay. All right. So, maybe
+there's something missing when I was
+reporting the data. I'm not sure. But in
+in my original file, I there's supposed
+to be stops in here, but maybe the join
+is failing. Okay. So, um it it's not
+it's not the problem here. Maybe I when
+I when I was porting this file to uh to
+this folder, maybe I missed something.
+I'm not sure. Okay. I have to go check.
+But I I just want you to see that
+actually this file I was uh I have I
+with with this workflow, I just have to
+do it once. But then I can repeat this
+thing three times you know because I
+have to grade my student in three
+phases. So after the first one I can
+report the grade for those who need it
+right and then when the second batch of
+group came I rerun this thing again I
+get you know more more people and then I
+report uh on mango and then when the
+last one then I can do this.
+Uh so this one allows me to uh you know
+be able to keep the score updates and uh
+you know and I can kind of rest assure
+that I don't give the student the wrong
+grades. Okay. So that that would be kind
+of workflow that I have. So and then and
+this year I also use it again like I
+just reuse this one uh every year. So
+once I did this, so the first time takes
+me a couple hours I would say. Uh it's
+some it's not not not too soon, not too
+quick, but for this year, super easy. I
+just rerun it. So So very very useful.
+Okay,
+but uh yeah, it's uh it's uh I'm
+supposed to see the score here. I don't
+know why. Probably something with the
+columns and the join. I'm not sure, but
+I don't want to be debugging in front of
+you. This is kind of waste of time.
+Okay. So, the next one that I want to
+show you is the uh the project, okay,
+that I uh work with the company uh maybe
+uh the the small company that's um that
+needs to uh check uh employee
+attendance. So this uh company has about
+15 employee uh maybe um I should say
+maybe uh 20 up to 20 because there's 15
+in the office and then there are more in
+the factory. So this is the uh the
+drinking company. Okay. And uh typically
+uh when you uh you know the the system
+for attendant is usually the
+fingerprints. Do you have to do the scan
+uh in the morning and in the uh in the
+evening when you go out right and the
+data that that you can take out from the
+machine usually you do it every month.
+So the uh the human resource staff need
+to download the data from the machine at
+the end of the month in order to check
+for attendance and that will goes into
+the salary calculation. So it's pretty
+important that you do this correctly
+because you know money stuff is can be
+uh quite uh you know can can give a lot
+of problems right people is pretty
+strict about money right so this is the
+example of how the uh the data would be
+right so you have uh uh the name okay
+and then there's a dates in here and
+then that will be the time that um this
+the fingerprint was scanned so as you
+can imagine that uh on the day usually
+there will be two scans. So the the rule
+is you know you came in the morning scan
+one time and then once before you you
+leave, right? So so typically you would
+have something that happened around I
+don't know 9 or 8 or 9 and then they uh
+go back home at around 7 or 8. So
+depending on the shift so some people
+come in at 8, some people come in at
+before 9 and usually they stay for uh
+eight 8 to nine hours. Okay. So the goal
+is we want to determine for uh each
+employee like this data right I want to
+know the number of day present in a
+month okay I want to know if they
+actually uh missing any days that's
+going to reduce their salary okay and I
+want to know you know the day that they
+came in you know what would be the
+working duration so how many hours per
+day uh that each employee uh comes to
+work. Okay. And if sometimes they you
+know they uh they work late than usual,
+right? I mean uh I want to calculate how
+much overtime they have in total per
+month, right? And sometimes they have
+late check-in and early checkout. So I
+want to know if you know this person
+usually come in late or goes home early.
+Okay. And you know for example there are
+things like this where uh I don't know
+for some reason the data is not present.
+So there's only the check in but no
+check out uh this guy over here. So I
+want to make sure that this doesn't
+happen very often. So I want to record
+you know how many incomplete check in
+and check out per person per month. So
+that if somebody consistently have the
+incomplete check in and checked out then
+I think that's not that's might be
+intentional. So if it's couple once per
+month that should be okay but if it's
+consistently every month then maybe
+that's something uh you need to take act
+some action as the owner. Okay. So you
+know there are a lot of things that you
+can extract out of this seemingly very
+simple um data right and you can see
+that it's get quite um quite ridiculous
+uh pretty soon okay so let's do it okay
+okay so I want to show you that there
+are some complications okay so first of
+all there can be the day that there's no
+checkin okay and this one can be either
+the holiday or he's completely missed
+the Okay. So, two two things can happen.
+Okay. And that there is also uh kind of
+like I think this one might be some I
+don't know mistakes where this person
+come in at midnight. So, I think we're
+just going to disregard that. So, there
+are some data that needs to be clean.
+For example, something like this. Okay.
+And there also can be and again I was
+mentioning about the missing uh check in
+and check out right so this person only
+check in in the morning but I don't know
+for some reason intentionally or not he
+forgot to check out okay so I want to
+record how many times uh there are
+incomplete check in and check out per
+month okay
+and again uh there can also be something
+like this two okay where um there are
+multiple check out but one check in okay
+so the algorithm this to be able to take
+into account where there are you know a
+odd number of checkins how do we how do
+we do this okay and I'm just going to
+tell you right out that there are many
+ways to do depending on how strict the
+company is going to be but for me the
+way that I'm going to do it it's
+actually I'm going to I'm going to take
+the minimum in terms of the date and the
+time and then the maximum of the time.
+So I'm I'm giving the benefit of the
+doubt that you know whenever he's doing
+something like this you know the actual
+time that the employee uh go out is
+actually the later one. So I give them
+you know the more more lenient way of
+calculation. So some people some company
+might be stricter right some company
+might might say that if you do this I'm
+going to take the one that is shorter so
+that you don't uh you don't game the
+system where you I don't know just do
+multiple check out and things like that
+okay so depending on the uh the policy
+but I'm using a more lenient algorithm
+where I just do mean min and max in
+terms of the time okay is there anything
+else I can do okay and this is the one I
+I'll Okay forgot to show you that some
+people forgot to check out, some people
+forgot to check in. Okay, so there are a
+couple of things that you need to make
+sure that's uh taken care of. Okay, so
+right off the bat
+uh you know and and I would say that
+this company has used Excel for a long
+time and this one would take the whole
+day, one employee uh one staff the whole
+day to figure this thing out because
+they have 20 person. So there's many
+many rows in here. Okay. And they don't
+get all the things in here like for
+example all they do is actually just you
+know just calculate the first two that's
+all then takes a whole day. Okay. So I
+want to make I want to uh reduce this
+process to like 5 seconds but then got
+all the information. Okay. So that
+that's my job. All right.
+Okay. So before we do that I'd like to
+also go over something that I haven't
+told you. So uh this one I think some uh
+some of you that work with time series
+might be interested. Okay. So the time
+how do we how do we work with time?
+Because time it's a little bit more
+challenging than the normal data type.
+Okay. So let me kind of go over that.
+Okay. So whenever you want to work with
+date and time so first first of all the
+things that you don't want to do is use
+string right if you say that the uh you
+know today is equal to uh I don't know
+maybe um today is going to be 9th of
+March right 9 of March
+2026
+and then this is going to be at 5
+p.m. Okay,
+this is not what you want to do because
+this one doesn't give you I mean it it
+tells you what time a date and time it
+is but you cannot use it for any more
+calculation because it's just a string.
+Okay, you cannot compare which one comes
+first. You cannot format it into
+different ways. You cannot do sub do
+some uh algebraic uh manipulation on it
+like subtract the duration and things
+like that. So this one not uh not really
+not recommending right. So what you want
+to do is actually to create uh something
+called the date time. Okay. So this this
+one is the I think it's a class. Okay.
+Although I don't know why it's not uh
+the capital uh capital letter. Okay. But
+it's the uh it's a class called
+datetime. There's a class called date.
+There's a class called time. And there's
+also a class called time delta. And
+these are all imported from the datetime
+uh library. So this is the standard
+library in Python. Okay, so if you came
+across this, just keep in mind that it's
+just a way for you to store time, dates
+and time in a more I guess uh ready for
+calculation manner. Okay. All right. So
+if I were to do this then you can
+imagine that if I print it then you will
+see that there's dates and times in it
+but you have a lot more flexibility in
+handling this data. Okay. For example, I
+can parse the dates and time. So pars
+meaning that I can create the date time
+from the string. So this would be
+something that I would use for example
+if I import the data from Excel and I
+have a column that looks like dates and
+time in string I would parse them. Parse
+meaning that convert the string back
+into something that is like object
+format. Okay. And again if you work with
+panda that will be something called pd.
+datetime that you need to convert it
+into. If you work with time series, you
+know, some of the group use time series.
+Okay, so this one I'm saying that there
+is the dates in here and I I want to I
+want to make sure that this one goes
+into my object with this correct format.
+So this one is the uh the placeholder
+for year, month and date. So when you
+parse it, if you can give them the
+template like this, it's always the best
+way. Okay. So again, I can print it like
+this. Okay. And again, even if on I only
+have the date, right, but the time is
+actually encoded in there. So if you
+don't give them the time, then it will
+just be midnight. Okay?
+And again, once I have the date time in
+my object, right, I can always put it
+back into my string. So this is
+particularly nice when you want to
+output your data. Okay, for example,
+feel free to change this one. Okay, I
+can change it into uh a dash format like
+this. It will change it. Okay, I can
+even uh make it uh different like I can
+make underscores in here, right? And
+this is how you kind of like generate
+back or uh you know format the string
+from the date time objects. Okay, so
+feel free to change it but keep the uh
+the percent sign the same. Okay, because
+that's kind of like the placeholder for
+each of the fields. Okay,
+something like that. Okay, and once you
+have date time, okay, you can work with
+date. Okay, so this is date time, but
+you can also have date too. Okay, so
+date is the data that does not contain
+time. It only have date. Okay, if I
+print them, they will be something like
+this. Okay, so uh you might be
+interested in using this one if the time
+doesn't make sense. Okay. And if you are
+pretty sure that you don't need the
+time, then maybe date it's uh kind of
+what you need. So, Python allow you to
+just keep the date like that. Okay. And
+even if you uh and may and there might
+be some time where you don't even need
+the date, you just need the time. So,
+there's actually also a time object for
+you. Okay. And this one I use it to in
+my code because sometimes, you know, I
+don't need I don't need to know the date
+yet. I just need to know the clock in
+time and the clock out time. And that's
+where I use the time object. Okay. And
+again, if I do this, then it this is
+just say that this is uh 7 a.m. And
+that's it. Okay.
+Okay. And then there's a date date time
+date and time you know and these are the
+representation of a given point in time.
+Okay. But then once you start to do some
+algebraic manipulation like subtracting
+things like you have two dates you want
+to subtract them then what you got out
+of it is actually something called the
+time delta. So time delta it's actually
+uh representing the duration of time
+like duration of one day 1 hour a minute
+and things like that. So I can I can do
+the time delta that representing the
+duration of one day. Okay. And then once
+you do this then I can have the method
+called the total seconds. So if you ever
+wondered how many seconds in a day then
+you can use this one. So about 8 uh
+800,000 right actually 8 86,000 not
+800,000 okay uh seconds in a day
+something like that. Okay. So, time
+delta. Okay. So, again if I have a fixed
+point in time like this, right? I can
+also uh do manipulation with the
+duration and I get another date. Okay.
+So, this one for example, I have this
+particular date. I want to add one day
+into it. Then what would it be? Right?
+the answer should be uh 2024 the second
+month and then number two which is the
+second uh day of the month. So let's see
+if that's the case. Okay. Yeah, that's
+right. Right. So you can increment the
+date by do some algebraic uh process
+with the time delta something like that.
+And this one work the same thing with
+panda too. So panda will have the date
+time you have the it's called period. it
+it doesn't call time delta it's called
+the panda period but uh same concept
+okay okay and also we I can show you
+that I can subtract time because this
+one is uh I use them in my in my code
+later on where I have the clock in right
+and I have the clock out time and then I
+want to have the uh the difference
+between the clock in and the clock out
+which is going to be the total seconds
+okay so this one It allows me to
+calculate how many minutes they are
+coming to work each day something like
+that by just subtracting the time. Uh it
+looks a little bit different because
+this one is a time. So I have to convert
+them into time delta and then do some
+kind of manipulation. But uh that's kind
+of the detail. Okay. But uh the the uh
+the main the upshot for this is that I'm
+working with dates and time object in
+Python. I don't do strings anymore.
+Okay. All right. And with that let's do
+attendance. Okay. So first of all I want
+to read them in. So this one is for one
+month only. Okay. So I'm read them. I'm
+in and just do that. Okay. Again as you
+can see this is one person right? But
+there are many many more. Um let's see
+how let's see how many rows there are.
+Okay. So there are about 400 row. So
+again, not too many, right? But then
+this one actually take, you know, a
+staff like a whole day to do this. So
+it's uh it's not not trivial by any
+means. Okay.
+All right. So first of all, I need to
+rename. Okay. So rename is uh something
+that I use a lot uh at the beginning.
+Just want to make sure that I can uh
+have something consistent. So I want to
+rename in particular. I want to rename
+this one to C1, C2 and C3. You know, I
+hate the column name that is a number. I
+want it to be string. So, I just change
+it into like uh C1, C2, C3 because uh
+string uh as a column name makes more
+sense, not the number. Number is really
+really weird. Okay, so I change them,
+right? So, I change the data in that has
+the column name like this. Okay. Again,
+I want to check the duplicates. Okay.
+So, there's no duplicates. So, that's
+good. Okay. And then this is the part
+where I actually check that uh the
+column is all null. For example, I want
+to check if this is true.
+This part right here,
+this part. So, I want to check if you
+know if there's no attendance data, then
+I don't need to process it. So, I'm just
+going to remove it. Okay. So that's
+that's the part where I do this. So
+notice what I did here, right? So I'm
+using the uh uh the three columns,
+right? I want to check the three
+columns, right? And I want to check each
+null and then all of them. Okay? And all
+of this give me same thing, right? It
+gives me the boolean index and then I
+can use them to filter my data. Okay?
+I'm just telling that, you know, give me
+the row that has at least one uh one
+things in it. Okay, in terms of the
+attendance. Okay.
+All right. And this is the part where I
+use the uh the formula that called parse
+date. Okay. So keep in mind that the
+date that are represented in here is in
+Thai calendar, right? 20 uh 257. So
+that's Thai calendar. But in Python, it
+would be more it would make more sense
+to do it in the uh Christian calendar.
+So I have to do something about it.
+Okay. So first I'm going to parse it.
+Okay. But then I don't want to parse it
+uh directly. I want to make sure that
+the year is actually taken care of.
+Okay. So what I did is actually I split
+the the date by the slash right and then
+I extract the last part and I subtract
+by 543. So you you guys know that uh the
+Thai year and the Christian year
+differed by 543. So I subtract them
+first before I parse them. Okay. And
+again this one I'm actually using Panda
+uh datetime. So I don't use Python per
+se but in actually Panda it's actually
+based on Python date time. So the the
+command or the argument looks kind of
+familiar right I'm passing things like
+this and I'm using the format like this.
+Okay so I'm making sure that they know
+what the format is. They can parse them
+correctly. Okay. And then once I have
+this formula in Excel, I mean like an
+Excel formula, then I can just convert
+the date like this. Okay. So this part
+is where I apply that formula to the
+date that has become string and then I
+convert everything back into uh the DT
+date. So now my columns is actually the
+date object. So that's where that's uh
+make it nicer to work with. Okay. So and
+I kind of make sure that my data type is
+actually date time date. So that's
+that's the part where I show you uh
+above right you can create the date like
+this. Okay.
+Okay. And next stop is I want to make
+sure that uh all of the the clock in
+time uh become the time data. Okay. So
+this part again the same thing. I want
+to convert things into uh the time.
+Okay. That's it. All right. And again,
+so once I do this, it might look
+similar, but actually all of this is
+actually uh the object now like this is
+not string anymore like including this
+too. Okay. So all of this can be
+manipulated uh in a more uh a flexible
+way I would say. No longer it's a
+strings. Okay. Okay. Next stop is I want
+to take care of the hour that is outside
+the range. So this one for example,
+there are more actually. Okay. So, so
+first I want to say that if I have the
+hour that is outside my range, for
+example, I I think I use something like
+uh 3:00 a.m. in the morning or I don't
+remember. So, see, so I'm saying that if
+there is a time where uh you know uh
+earlier than 6 p uh 6 a.m. and later
+than 10 p.m., then I'm going to filter
+all of this out. Okay? So get rid of all
+the rows that has you know like uh the
+hours outside the range. Okay, let's do
+that. Okay, so as you can see that there
+are four rows that uh that apply to this
+one. Again, if you have to look into
+Excel and find them all, that would be
+pretty hard to do. But I can identify
+some of the row like all the roles that
+I don't want to work with because that's
+not meaningful. Okay.
+Okay. And then I'm going to filter out
+the one that I uh that I don't want.
+Okay.
+Next stop is I want to make sure that I
+don't have this guy where it's
+incomplete like this. Incomplete check
+out. Incomplete check in. So this one
+I'm going I'm going to count the number
+of this and I make sure that it's not
+equal to one. So if it's one then I know
+that it's incomplete. Okay. So this one
+is finding the incomplete check in and
+check out. Okay. And what do I want to
+do with this guy right here for example.
+Okay. So what I want to do is actually
+I'm going to be more lenient to where if
+I if somebody just give me the checkin
+time. I'm going to give them the
+checkout time that is you know 9 hours
+uh uh 8 hours. Okay. So, I'm going to
+give them uh 5:00 p.m. in here just to
+just for the benefit of the doubt that,
+you know, maybe he's forgetting. Okay.
+And if they forget to check in and only
+check out like this, I'm going to give
+this person the check-in time that is
+8:00 p.m. Uh, this one should be yeah
+8:00 a.m. something like that. So, I
+want to make sure that my data have both
+check in and check out. And for those
+who is incomplete, I want to I'm I'm
+giving them the remaining check in and
+check out. But I'm actually keeping
+track of this guy because now he has the
+incomplete check in checkout flag in my
+columns. Okay. So I give them the
+benefit of the doubt but I actually
+count the number of the incompletes for
+each persons too. Okay. So let let me
+show you how I did this. Okay. So I'm
+checking for the incompletes. Right.
+Right. and then I'm adding the time
+back. Okay, so this one is but a little
+bit more complex because some people
+leaving at five, some people leaving at
+uh coming in at nine. So there are a
+little bit of a of a logic to do but in
+the end I can just apply this formula
+again. So this one as you can see that
+once you start to have a more complex
+logic like working in Excel is pretty
+hard but in Python I can just do you
+know like as as complex of a logic as I
+can and all I need to do in the end is
+just apply it to my columns like this.
+Okay. So like that. Okay. And just to
+show you what I had in here is that once
+I have uh uh I I have appending all the
+the incompletes in and out then I
+actually create a new column saying that
+you know this particular line uh has a
+true which is uh I'm flagging them. So
+then in the end I can count you know how
+many you know for each person you know
+how many days do they uh have incomplete
+checkin can check out. So I'm going to
+as you can see that once I start to do
+this I'm going to create more columns in
+here uh in order to make sure that I
+have all the data that I need before the
+uh the total aggregations. Okay.
+Okay. And uh and this part is when I
+calculate the in and out. Okay. So let's
+see what I did here. Okay. See for this
+one input in for example I calculate the
+the min and the max. So uh I guess this
+one come from here. Okay. This one from
+here and then this one come from here.
+Okay. So for for the uh for the situ for
+the normal situation where there's only
+two uh in and out that should be easy.
+But again my uh logic also apply where
+there is the double check in and double
+check out. So if there's a three in it I
+only do min and max. So that my in and
+out always going to have you know just
+the the one that um that I can use later
+on. Okay.
+Okay. And then once I have the I have
+analyzed you know which what which time
+is the in and out then I can say whether
+it's late or not late right? So this one
+9 or or 6 PM right and then again I will
+create more uh column saying that for
+each of the row is it coming in late or
+is it out early right for example like
+this guy uh he gets flagged for coming
+in late and coming out early for this
+particular day okay so as you can see
+that you create more and more columns
+okay
+and then what is this um I need to to uh
+this one I think it should be okay I'm
+calculating wait what is this did I
+forget something here
+float object has no attribute hour okay
+I don't remember this this I don't
+recall this um this error so let me just
+run again see if that okay so I I think
+I might Um I might forgot to run a sale
+or something. Okay, but anyway,
+let's do this. Okay, so again this one I
+think I calculate the number uh the the
+time that um Okay, maybe I go a little
+bit too fast. Oh no, I get this one.
+Okay, so and then you know once I I have
+you know the in and out time I can I can
+start to do some couple more things like
+what is the time that they came in late?
+what's the time that they came out
+early, right? And then I can subtract
+them to get the working uh minutes per
+day and I can say that how many times
+they actually overworked and things like
+that. So, you know, once you start to
+identify some of the columns that you
+have and then you can start to calculate
+more things like this. Okay.
+Okay. And I think this one I don't I
+just more columns I think. Yeah,
+something like that. Okay. I don't
+remember but okay and do the working
+durations. Okay. Okay. Oh, okay. I
+remember now because I run everything at
+once. So, it becomes uh you see all the
+columns. Okay. So, in the end I'm just
+going to go through them uh because it's
+kind of long but uh in the end I can
+kind of work out you know what is all
+the information that I got per day for
+each person. Right. So once I'm here
+then uh I'm almost done. But you know
+this is the time that they check in. But
+then there are also the days that might
+be holidays or can be the day that they
+just absent right. So this data is
+actually incomplete right the date is
+actually can be missing depending on you
+know if they come in uh you know every
+days or not right. So what I did in the
+end is actually to do the join one more
+time. Okay. So uh check this check this
+uh technique. Okay. So what I did is
+actually I have the uh the records of
+the uh the process data where the the
+employee comes in right but they don't
+have uh the but then it only contain the
+date that they come in but then I need
+to have the complete dates for the
+month. So I'm creating another data
+frame that contain the column called the
+date and this is going to be the date
+for the whole month regardless of
+whether it's a holiday or not. And then
+I'm doing the left join. So I can also
+do the left join on the date uh
+variables too, not just the string,
+right? So I'm saying that if the date is
+matching, please join the data, the
+check-in data to the date in the
+calendar. Okay? So that way I know you
+know what date the uh the employee is
+absent. So this is how I do it. Let's
+join. Okay.
+All right. So that's how I do it. So I
+get the the working day uh during the
+month. Okay. So I'm just saying that get
+give me the week days in the month.
+Okay. And I'm just going to run it and
+then I'm going to match them. So the
+join uh I think it's going to go um
+here. This is a join. Okay. So this is
+the part where I join the attendance
+with the working date in the calendar.
+Okay. And then this one's going to tell
+tell me which date is absent for each of
+the employee. Okay. And then I also
+create another columns called present
+and absent just to make sure that I can
+sum them in the end. Okay. So a lot of
+things can uh uh uh in here but in the
+end you know just for a simple uh check
+in and check out data to see how much
+stuff that I can get out from here.
+There's so many things right and once I
+can get everything out in here then all
+the the things that I do in the end it's
+actually the group by again this one
+your friends right once you have uh once
+you have all the data but then you need
+to calculate the data separated by the
+employee right in Excel you would have
+to do separate sheet but in panda all
+you do just say group by and then I want
+to see all of this you know summation of
+all the things that I have. So I want to
+sum all the day that employee is present
+in the month right the day that they
+absent and also I can even do my custom
+data where I want to do the working
+duration but I want to do it in hour so
+I divide it by 60 too okay so it's very
+flexible ways of doing this okay so let
+me show you how how uh the results in
+here okay so with that I can collect all
+the employees right and then all of them
+I
+uh how many day they are present. Okay.
+So in a month there should be like 24
+and 25 days. So most of them come in
+right but then there are certainly the
+missing days for them. So they are
+absent right? So this one will affect
+their salary and then I know that you
+know the mean of the working duration
+per per day. So I'm expecting something
+like 9 hour because it include the
+lunchtime. Okay. So if I see something
+that is less than 9 hour, this employee
+needs to be uh uh needs to we need to
+look into more details. All right. I see
+overworked, right? And this one too, you
+know, some employees has a lot of
+incomplete check in and check out. So
+this one uh maybe she forgot or maybe
+it's intentional. I'm not sure. But you
+know, you can uh you should do something
+about it, right? And then uh some people
+usually come in late. Okay, you can see
+that these people this person come in
+late. Oh, this one. Okay, so the
+collecting the over the total month she
+come in late for like two hours or three
+almost three hours. Okay. And out early
+and things like that. Okay. So something
+like this can be run in I don't know 5
+seconds now. So and then other things
+that I can do is I can do the PW. Okay.
+So again patt is when you want to you
+know change thing so that so this one I
+want to make sure I make I make it in a
+way that I have uh the date on the
+horizontal axis and then the name right
+and then I can I can do more details
+where I can if I want to see which day
+uh the employee is absent I can always
+check this one out too okay through the
+pword with the with the date okay
+and also I can do another patt with Uh
+this one I don't know I don't know. So
+this one is the present. Okay. And then
+uh this one is a working date. Okay. So
+this is the hour from per day uh for
+each employee for the whole month. So
+something like that. Okay.
+Okay. And then I write everything to
+data uh to Excel. So in the end after I
+run everything you know just taking you
+know just couple seconds here I can
+analyze the uh the whole thing and you
+can see that this is really really
+useful for uh for analysis. Okay. So
+first of all I have the summary of all
+the employees in here. So I can look at
+the whole picture but then I but then I
+also have the details where uh for each
+of the day I want to track how much I
+think this one is overwork. Okay. Okay,
+so OT, this is the OT time. Okay, and
+then uh the day that are present.
+Okay, and the day and the working hour
+per day. Okay, and actually there's a
+lot more that I can do, but I kind of
+stop here because uh it's kind of all
+it's kind of too much. But you know,
+this is kind of the power of automation.
+If you can do something like this, then
+maybe you can save yourself a lot of
+time or save other people's a lot of
+time. So it might be uh something to
+look at. Okay. But again, uh this one
+takes me some time. I would say you know
+uh five to six hours to do. So not not
+um not fast by any mean. But once I do
+this, every month become much much
+easier. Okay. Okay. So that would be uh
+my example. Okay.

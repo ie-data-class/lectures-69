@@ -1,0 +1,1376 @@
+Okay, I'm going to continue on our
+topics, shall we? So, I'm going to go to
+now it's going to be at uh C4
+grouping. Shall we do some grouping?
+Okay, so grouping is actually quite
+powerful. It's uh and a lot of thing and
+a lot of times you know what you want to
+do is actually kind of applying like
+grouping your data based on some columns
+and then you want to apply things into
+that particular group and then get the
+results back and I think if you kind of
+master the top this uh concept right
+here you're going to you're going to
+feel a lot more powerful when you when
+you deal with data. Okay. So you you'll
+see what I mean. Okay. Although this one
+uh I would admit that it takes some
+times to uh to get used to this concept
+because uh and I even me I sometime I
+find it a little confusing. Okay, but
+bear with me shall we? So I'm going to
+import uh Panda as always.
+Okay. And we're going to go straight
+into the data because we need some you
+know we need some amount of data to
+demonstrate how grouping works. Okay.
+I'm going to do that. Okay. So, right
+now I have the the data called drinks.
+Okay. Maybe you can look at the original
+data just to make sure that you kind of
+know what it looks like.
+Okay. So these are data that has a
+country
+and it talks about the consumption of
+beer uh spirit wine and alcohol and then
+there are countries and then there are
+continent of that countries okay and you
+know the data is not that much about 200
+rows but uh you can see how grouping
+works in action okay all right so I'm
+going to load it okay look at the the
+head and things like that Okay. Again,
+you know, without doing anything else,
+we should check if there's some missing
+value and then we can take care of it.
+Okay, as usuals. So, I'm going to say
+drink.info.
+The drink is going to be s. Okay. Again,
+you can see that there are some
+definitely some missing datas in here
+because we need 193 entries per columns.
+Okay. So, we're going to take care of
+it. I think we should take care of it.
+Okay.
+uh again create the boolean filter for
+row with so we want to see you know
+which row has missing value just want to
+check you know why do we have missing
+value okay so I'm going to say drinks
+dot if na so that's going to give me uh
+all the all the cells that has missing
+value right but I I want the row only so
+there is actually one convenient method
+that I can do so any okay so any will
+actually give me uh the columns that has
+the missing data right but then I don't
+want the column I want the row so I'm
+going to say axis equal to one and
+that's actually give me similar things
+that I was telling you you know since
+the last topic like boolean like this
+okay if you see booleans like this you
+can use it for filtering okay so I'm
+going to filter uh just to see which row
+has missing values okay so This one is
+going to be filled, right? And then I'm
+going to put this back into drinks.
+Okay, filt.
+And that will give me all the rows that
+has missing data. Okay, and you can see
+that all the missing data belongs to the
+continent. Okay, so I don't know why
+this one doesn't have continent, right?
+But again, uh we don't have to deal with
+we don't need to understand that right
+now. But I think we want to do something
+with it. Okay. So I want to at least
+fill in the continent that has missing
+data with unknown actually although we
+know it right but then just you know
+fill it in with some default values. So
+I'm going to say drink right and then
+continent
+and then I'm going to say fill na with
+unknown.
+Okay. And that's it. You can do that.
+Right. But this one again this just kind
+of previewed it. But if you want to put
+it back into your original J test then
+you need to use assignment. So equal and
+then drink with the continent again and
+then do that.
+Okay. So that will give you uh the new
+kind of like the the column with non uh
+missing value. So I'm going to do
+drinks.info one more time just to make
+sure.info
+info
+and again you can see that now my
+continent is taken care of. Okay.
+All right. So next stop is you know what
+I want to uh analyze my data but I don't
+want to analyze my data according to the
+country because that's too detailed. I
+think it make more sense to actually
+analyze you know all of this consumption
+but then based on the continent because
+that's more like a a good way to kind of
+get the overall pictures of consumption.
+Okay. So what I want to do is actually I
+want to group the country according to
+the continent. Okay. So what I want to
+do is I want to say group by. Okay. So I
+want to say drinks dot group. Okay. I
+want to group the drinks. Right. And
+this one I can say by actually group by.
+Okay. And then I want to say by equal
+continent.
+Okay. Like that.
+Drinks.
+And then by what what column? Okay.
+If I were to execute this, you can see
+that whatever returned to me is actually
+like a new variable like a new variable
+type. is called panda data frame group
+by it's a new object. Okay. And this one
+doesn't have you cannot visualize it the
+data in it just yet. But what I want you
+to kind of have your you know uh
+visualize in your in your head is like
+this is actually almost like you are
+making uh multiple Google sheets. So
+it's almost like this. If I were to go
+back to my data, let let me just kind of
+uh create a mock data right here. Okay.
+So, let's say I just copy some things in
+here.
+Okay.
+Like that. Okay. When you say your data
+and you say group by, it is as if you
+are creating a lot of sheets in here.
+Okay.
+Each of the sheets will have uh the name
+equal to the group. So for example this
+way I would have as in here as in here I
+will have EU in here for example. Okay.
+And then I will have uh I don't know SA
+is in here. Okay.
+And again if I have unknown if I were to
+have unknown in here this one will be
+unknown. Okay. So when I say panda.group
+group by it was as if I create multiple
+sheets in here and then I separate all
+the data into respective sheets based on
+you know the the continent basically so
+what I'm doing is I copy all the datas
+in here okay like this
+like this right and then I only kind of
+sort uh the value correspond to what it
+is so this one will just have as
+This one only have EU in here. So, let
+me just kind of do it here. So, EU,
+right? The rest is gone. Like that. Like
+that. I have EU, right? This one just SA
+it's in here. So, SA one of them.
+Okay. And then the unknown. Okay. So,
+the unknown like that.
+Okay. So you can imagine that if your
+original data is like this where you
+have multiple continents right when you
+do group by it is as if you are
+separating your data into separate
+Google sheet uh excel sheets okay and
+that's what this panda group by object
+is so multiple sheets and that is
+exactly why if you run like this then
+you cannot visualize your data just yet
+because there are multiple sheets. If
+you want to see something, you kind of
+have to go into the sheets and then look
+at the uh you know each sheet one by one
+if you want or you have to perform some
+type of operation and then bring the
+data back into kind of like the main
+sheet. Okay, so think about data group
+by uh data frame group by as multiple
+Excel sheets. Okay, so that's uh that's
+how I want you to internalize uh this
+concept. Okay.
+All right. So first of all let's just
+check if uh how many unique continents
+there are in the data sets. I can say oh
+actually I want to put this into a
+variable called drink group
+with the d because that's quite long.
+Okay so I'm going to say drink grouped
+right dot in groups. Okay. So right now
+I have six groups and that's exactly
+based on the six unique continents in my
+data. Okay. So you can internalize this
+as having six Excel sheets. Okay. Each
+sheet corresponds to the data cor uh
+with uh particular continent. Okay.
+All right. So I want to so so the next
+thing is we are going to perform some
+operation on each Excel sheets. Okay,
+there are six sheets in here. We want to
+kind of like asking so what do we want
+to do with each seat each sheet, right?
+So first I want to see what are the
+number of row in each of the Excel
+sheets that I have. So I'm going to say
+drinks group, right? And then I'm going
+to do size.
+Okay. And as you can see, whatever I got
+back, this is actually going to one of
+the each of the six sheets and then just
+asking how many rows are there in each
+of the of the sheets. Okay,
+another way that I can do is actually do
+drink group right dot count and that
+will give me actually even more uh
+information. Okay. Again, when you see
+continent like this, this is actually
+going into each of the sheet, right? And
+then uh extracting uh the number or some
+information out and then put it back
+together based on the sheet name. Okay,
+so the sheet name called AF, you know,
+there are uh some of these columns,
+right? And we're going to count the
+number. So the number is just a number
+of the non-m missing uh data. So they
+are the same. Okay. So usually if you
+just do size make more sense but count
+is a little bit more detail. So sometime
+if you have the missing value then it
+will show up in here too.
+Okay. The next thing is I want to get
+the number of unique value in each
+column for each continent. Okay. Let's
+do that. So drink
+group. Okay.
+And I want to do which number of unique
+value with uh Okay.
+Okay. So I can I can just pick one
+columns in here. So let's let's check
+this one out. So I'm going to say beer
+serving. Okay.
+I guess beer has to be with S. Serving
+with S. Okay. Wait. Nope.
+Beer serving. I misspelled S E R V.
+Okay. And then this one is actually I
+want to go into each of the sheet and
+then uh targeting this particular column
+and what do I want to do with it? I want
+to count the number of unique values in
+here. So n unique. Okay.
+And that's what it is. Okay. So when you
+do all of the the group operation in
+Panda, visualize it as you go to each of
+the Excel sheet. What do you want to
+target? Right now I want to target this
+column in each sheet and I want to apply
+this particular operation which is to to
+count the number of unique item in that
+column in each sheet and then take in
+all the result back into the main I
+guess the main table and then just show
+it like this. Okay, again this is the
+sheet name basically uh corresponding to
+the unique continent.
+Okay. So it's uh it's a lot of things
+that does behind the scene for you. But
+if you kind of master this concept, it's
+actually quite powerful way of uh
+analyzing your data. Okay.
+All right. So another thing I can do is
+I want to you know take the first row
+from each sheet. Okay. I can do that
+pretty easily. So drinks grouped right.
+Again this one going into each sheet.
+What do I want to do with it? I want to
+take the first row from each sheet and
+then sum it and then take it out to the
+main table like that. Okay, again this
+is the sheet name, right? And then these
+are the row the first row in each of the
+sheets. Okay,
+I can also get the last row. Okay, so
+the uh the name is going to be quite
+self-explanatory. So group last. Okay.
+So that will be the last row from each
+of the continent or each of the sheet.
+Okay.
+Or you know for for some reason if I
+want to get the second row then I can
+also do drinks group right dot now I
+never use this one. So nth and then just
+one. So index one meaning it's a second
+row from each of the sheet. Okay.
+Okay. And you know if I want to get the
+mean beer serving again this one you
+have to think about the each of the
+steps right. So first I want to
+go into uh each of the sheets again
+drink group right but I just want to
+target this particular column called
+beer serving in each of the sheets.
+Okay. But what do I want to get back in
+return? I want to calculate the mean
+value.
+There you go. Is that cool? So think
+about the things you need to do in order
+to do this. If you have to do it
+manually, it's actually quite a lot. You
+have to separate the data. You have to
+calculate the the actual operations and
+then you pull out and then you have to
+kind of summarize all the result back
+into the main table. It does everything
+for you with just one line. So that's
+what I kind of that that's really cool,
+right?
+Okay. Uh if you just want to go into,
+you know, particular sheet, you can do
+that too. Okay. For example, I want to
+go to the sheet called AF. Okay. Africa,
+right? I can do that too. So what I can
+do is I can do drinks group, right? But
+I want to get group. Okay. So that would
+be going into the specific sheet called
+AF.
+And if I do that then these are the data
+for the Excel sheet called AF. Right? As
+you can see that the same continent.
+Okay. So if you can as you can imagine
+that if I want to go into another
+continent then I can do I can just keep
+changing this right SA and I got
+something too something like that. Okay,
+pretty cool.
+If I just want to see just the beginning
+or just couple uh you know just couple
+row then I can just do hate too.
+group less groupless.
+Okay. Another thing I can do is I if I
+want to see the group name. So sometime
+you know sometimes I want to see what
+are the what are the sheet names in my
+Excel sheet right? I I try to make a
+comparison to back to Excel then I can
+say drinks group. Okay. And I can just
+say um dot group dot key.
+Okay. Whoop. I think I make mistakes in
+here. During group dot groups with the
+S. Okay. Dot key
+with S2. Okay. I misspel a lot of things
+in here. Okay. As you can see here that
+if I say group key then I get all the
+key or which is essentially kind of like
+the name of the sheets that I you know
+separated out. Right? If I want to make
+all this back into the list like an
+ordinary Python list, I can just say
+list and then I will just uh put the
+parenthesis uh surrounding this. Then I
+get the name of the sheets. Okay. And
+then if I want to get the data for the
+first group in the list which is Africa,
+then actually I don't even need to. I
+just kind of use this data right here.
+So I want to put this one into group
+list. Okay, like that. So I keep all the
+names that I that I know will be valid,
+right? And then I can say uh drinks
+group, right? And then I want to say get
+group and then group list of zero. So
+that will be Africa.
+And now I can say group list of one.
+Then that will be another continent.
+Okay. So that's kind of like an uh uh a
+way for you to uh make sure you have a
+dynamic content, right? You don't
+hardcode the name of the continent, but
+you get the things from the list and
+then you use the uh the item in the
+list. Okay, so that's might be useful if
+you want to make your code a little bit
+more robust. Okay.
+Okay. And then I want to iterate over
+each group and display the group name
+and the first row of the group. Okay,
+let's do that. Okay, again I can also do
+iteration. For example, my uh drink
+groups. Okay, dot groups. Okay, so wait,
+what is that group? Okay, actually I can
+even do this. So I can do four. Okay.
+And then some some things in here. So I
+can do uh I in because drink group is
+actually containing multiple sheets,
+right? So then I can iterate each sheet
+using the for loop. Okay? Similar to how
+I would be able to iterate over the
+things in the list. This thing is kind
+of like a list but a list of a lot of
+things, right? So I can do a for loop
+like this. If I were to uh print it out
+then you can see that there are a lot of
+things in here you know but actually
+what I got from here is actually uh a
+tuple a tuple of two things it's
+actually the name and the data itself.
+So actually the way to do is actually
+separate it out. So I want to do key
+right that would be the name and then
+the group. Okay. And if I were to just
+print the key, you'll see why. It's just
+the name of the sheets. Okay. But if I
+want to kind of see the group uh itself,
+then I can display the group and you can
+see the data like that. That will be
+five datas in here. Okay, that's a bit
+too much. So, let me just do head. So,
+I'm going to do dot head.
+And now you can see there are about six
+groups in here, right? and then
+correspond to each of the continents in
+here. So, Africa and then something like
+that. Okay. Uh I don't usually do this
+that very often, but if you need, you
+know, to extract your data out uh
+explicitly like this, then you certainly
+can. I never done this uh that often.
+Okay. But what what might might be quite
+useful is actually you know if you want
+to get the stats out from each of the
+continent I think that will be something
+that you can do even in your project.
+Okay for example I want to get the mean
+beer and wine serving for each
+continent. Again this one is like going
+into each of the sheets and then apply
+the mean operation on the columns and
+then get the result back and then
+compile into a main table. Okay. So
+let's do that. So I'm going to do drink
+group, right? Going into each sheet,
+right? And I want to uh target only two
+columns in each sheet. So beer serving
+and I want to say wine serving.
+Okay, again going into each sheet and
+then targeting two columns. But what do
+I want to do with it? All right, I want
+to take the mean value of each of the
+columns. Okay, and if you run this,
+you're going to see that the results.
+It's pretty cool, right? So each of the
+sheets will have the mean serving for
+each of the beer and wines. Okay, think
+about, you know, the way that you would
+have to do this manually. That's
+actually quite a lot, right? But this
+one, just one line and you get a lot of
+things done. So very very powerful but
+also I know it's quite um it's quite uh
+convoluted you know you have to kind of
+wrap your head around this. Okay.
+Also I can have you know going into each
+sheet targeting just wine serving and
+then get the stats out using describe
+also this one super powerful too. So
+drinks grouped, right? And then I want a
+targeting for each of the sheet. I want
+to do wine serving.
+Okay. But then I want what I want to do
+with it. I want to get the stat. So I'm
+going to do this try and you're going to
+see what happened. It's kind it's really
+cool this one. Okay. Again, for each of
+the continents, you know, I got all of
+the stats in here separated by each
+continent. You see how cool this is?
+This is like a lot of things done in
+just a simple you know operations in
+here. Actually not simple but very
+concise way of doing things right
+and you can even go crazy on this you
+know uh operation. So I want to have
+like different aggregation statistic
+from each of the continents. I can even
+do that too. So, let me show you this
+drink group, right? And I want to do
+this. I want to target uh beer serving.
+Okay. And then wine servings, right? Uh
+servings,
+right? But what do I want to do with it?
+I want to have my own kind of like
+custom aggregation function. So, I'm
+going to say act. So that's another uh
+kind of useful function and this one you
+can choose your own adventure meaning
+that you can do okay I want mean
+and you get the mean okay so you get the
+mean for each of the column that you
+targeted right but then that's not
+enough I want to do uh min so minimum of
+each of the column I got the minimum
+okay I want the maximum
+I got the maximum. You can see how
+powerful this is, you know, by just kind
+of putting things in here. Okay, what
+else do I have? I have median. Okay,
+like that.
+Okay, and you can even define your own
+function if you want to go into more
+depth in here. So, a more advanced user,
+you can define what kind of operations
+you want to do uh from this. So again,
+you know, no matter how complex your uh
+your operations are, your code is going
+to look like this. It's not going to get
+much complicated than this actually, but
+you get a lot of things back. So that's
+what I really like. Okay.
+Okay. And the last one is actually uh I
+guess the most crazy things. I guess the
+most complicated one. So I'm going to do
+drink groups, right? And I'm I'm just
+going to say aggregate everything. So
+all the column just show me things,
+right? I can even do this. I want to do
+a dictionaries in here. And then I want
+something like this. So the first column
+for the beer serving
+I want min and max. Okay, I got it
+right. So this is just the first column.
+But I can also have the second column.
+It's called uh wine serving. Okay. But
+this one I want different things. I want
+mean and median.
+Okay.
+And you can do that. See right now I my
+the different columns that I have
+actually contain different stats from
+each of the continent. You see how
+useful this is right? You how powerful
+this is. And then I can even have the
+next uh column spirit
+serving right
+and that's going to be something else.
+Okay, so that's going to be mean and
+min. I don't know why I would do this
+but certainly I can.
+Okay, so spirit serving will have
+different aggregation function and then
+you know even country
+I can just count it right. So
+I want to do count. Oh, sorry I make
+mistakes in here. So count. Okay,
+there you go. So basically I can kind of
+like tailor the the results into
+whatever I need uh depending on you know
+like all the specification. So
+definitely I mean this one is definitely
+quite overkill but uh I want I just want
+to show you that you know you can do
+something like this and the code
+actually doesn't look that much more
+complicated than the one we had before
+right so that's kind of the beauty of
+using this type of tool like once you
+learn it then it's kind of this is how
+you would use it you know uh no matter
+how hard your your requirements this.
+Okay. So, keep this in mind. You know,
+if you if you need it, then you come
+back to it. I think it will make more
+sense. Okay. It requires some uh getting
+used to, I would say. Okay. But just be
+aware that this one, you know, pretty uh
+pretty uh pretty powerful tool to to
+use. Okay.
+Okay. So, let me move on to another one
+called apply. Okay. So this one also uh
+will be uh quite powerful if you have
+you know really complex logic uh to to
+to use. Okay.
+Okay. So first I want to run uh this
+cell just to make sure I have panda.
+Okay. And this is kind of like a a mock
+data. Okay.
+Okay. It might be good if I show you how
+would how would this work in Excel too.
+So I'm going to output this one in
+Excel. So I'm going to say df do. Excel
+and just do like apply
+slsx
+uh index equal to false.
+Okay. So for this I just want to show
+you that I can do the same thing with
+Excel. Okay.
+like this. Okay. So, I have two data in
+here. One in Excel, the other one in
+Panda.
+Okay. Like this.
+Oh, I should close the drinks one.
+Okay. Same thing. Right. So, what I want
+to do here is actually I want to make
+another um another column called marked
+with percent like this. Okay. So, I want
+to do this one.
+mark as a percent. I mean why is it
+green? Okay. Right.
+Like that. Okay. And the formula would
+be to I guess divided by 100. Right. So
+what I can do is I can do equal sign.
+Right. And then this one divided by 100.
+Great. Um it's actually uh what is the
+full scores in here? I have to have a
+full scores in here.
+Oh, okay. Okay. Actually, just convert
+into a percentage string. Okay, got it.
+So, this one is actually already in
+percentage, but what I want to do is to
+append things in. Okay, I I totally
+forgot what I want to do. Okay, so the
+the command would be concatenate. Okay,
+so concatenate like this. And then I
+want to concatenate this one with the
+dollar sign. Okay. And now I got 78 and
+things like that. Okay. Pretty cool. I
+can do that in Excel.
+Okay. I want to do the same thing but in
+Panda. Okay. How would I do this? Okay.
+So first you have been you have seen
+this before but very very briefly. Okay.
+So what I want to do is actually I want
+to create uh you know the formula first.
+Okay. So think about this. The formula
+would look something like this. All
+right. Concatenate. If you want to do it
+in Excel it will be like concatenate
+formula. Okay. But here in Python it
+would be a function. Okay. The function
+is like a formula in Excel. Okay. So I
+can make a function called make percent.
+Okay. The name doesn't really matter.
+Okay. But what matter is actually this
+function is going to accept one
+argument. Okay? And you can think about
+this argument as whatever you pass it
+inside this concatenate function right
+here. So like this guy over here, right?
+When you do it, you have to say, okay,
+this function is going to take in the
+input data, right? Same thing when you
+define function in Python, right? this
+function you can imagine that it's going
+to take in some input which is the
+column that we want which is the mark
+column but what do you want to do with
+it you can do something with it and then
+you can return it okay so something that
+I can do right away so I want to return
+okay whatever that function that
+whatever that value is and then I want
+to add in the string uh which is the
+dollar sign uh the percent sign okay
+but I know that This value is going to
+be number. If I add number with string,
+it's going to give me error. So I have
+to make sure that this thing get
+converted to string.
+Okay? So I want you to kind of see the
+similarity between whatever I show you
+here
+and and here. Okay. So this particular
+function, it's the same thing as I would
+do here in Excel. kind of the same
+thing.
+The same thing
+so
+okay.
+Okay. So once you are convinced that
+we're doing the same thing, the next
+step is to apply this operation into
+whatever columns that you want.
+Okay. So, what I want to do is I want to
+pick the column called marks, right? So,
+I'm going to do uh
+DF, right? DF with marks. So, that
+picking the column with the score,
+right? And I want to apply. Okay. So,
+that's the name of this topic apply.
+Right? What do you want to apply it to?
+We want to apply a function called make
+percent. So that formula per se.
+Okay, that's it.
+Okay. Voice control. Nope. Nope. Nope.
+Okay.
+And you can see that whatever I got it's
+actually uh the results that are
+identical to whatever this is right I
+want you to convince yourself that
+whatever happening on the left it's
+actually the same thing as whatever
+you're doing in Excel. Okay.
+And again whatever uh the stuff that you
+got in here it's just the result of the
+uh the formula right but again this is
+just a preview. So you haven't you
+haven't uh overwrite your data yet.
+Okay. Or you haven't create a new column
+in your original data yet. So if you
+want to create a new column then you got
+to do assignment. Okay. So I'm going to
+do assign df with the name of the new
+column called mark percent.
+And that is actually going to be the new
+column that appears on your data. Okay.
+And there you go. You got it. Okay.
+I think the confusing about using apply
+is that this apply is a special
+function. I think I kind of mentioned
+this one uh before. I just want to say
+it again. this apply it's actually a
+function that takes a function as an
+argument right it's not a function that
+take just a normal variable inside
+because as you can see that make percent
+this is not a normal variable this is a
+function so this apply function need a
+function as an argument okay and just
+want to make sure that you understand
+this like when I use this function
+I don't call it like this. This one will
+be wrong. This is wrong. Okay. I cannot
+have this parenthesis right here. Okay.
+If I use it like this, it means that I'm
+calling that function right away, which
+is not what apply wants. The apply
+function need just the function name so
+that it can goes into each of the cell
+and apply that make% function into each
+of the cell. So it needs the name of the
+function. It does not need the function
+with the call. Okay. So so make sure you
+get that distinction or else you're
+going to get some error that it's going
+to be like you're going to you don't
+know why what's that the error. So
+that's going to be quite a headache for
+you if you don't know this distinction.
+Okay. So make sure no function call in
+the apply function. Okay.
+All right. So let let's move on. You
+you'll see uh you'll see more example.
+Okay. So, I'm going to create a new
+column called pass. Okay. Which uh if
+it's true uh if the score is larger than
+70 and then if it's uh I think if it's
+less than uh I guess I remember. So,
+it's passed if the score is 70 or more.
+Okay. In group A and 50 or more if it's
+in group B. Okay. So, that's uh that's a
+bit complicated. Okay. Again, if I want
+to do it here, which I don't uh I don't
+think I can do it here. I forgot how it
+works in uh actually in Excel. But
+uh there's another column called path in
+here. Okay. And if the students are in
+group A, uh the path criteria is 70. If
+it's in group B, the pass criteria is
+actually 50. Okay. And if I were to do
+an Excel, which I think I will fail
+because it's kind of too complicated for
+me. It's actually going to be like if
+right and then uh
+group
+equal a
+true false something like that. Okay,
+that works. Okay,
+if it's in group A, it's kind of sorry
+it's kind of small. I don't know how to
+to blow this thing up.
+If it's in group A, then I need I need
+one more um loops in here. So if right
+and then uh
+uh mark in
+larger than 70
+pass
+fail.
+I hope that works. Okay, that works.
+Okay, it's not bad. So I can do Excel
+now. Okay, and then another ifs in here.
+If uh mark
+uh but now it has to be larger than 50
+pass
+fail.
+Wow. Actually I can do Excel now. Okay.
+So that will be uh the the you know the
+formula for Excel if you want to do
+whatever I described. So depending on
+which group you are uh the criteria for
+past sale is actually different. Right.
+And now actually I can just uh kind of
+drag this down and got whatever it is.
+Okay. So as you can see that if uh if
+you use Excel then uh the condition can
+get pretty uh pretty complex very easily
+right and then now you know this one is
+a bit hard to maintain but you can see
+that in Python you know when you write
+in as a function in Python it's actually
+uh quite easy to understand to do the
+same things in here. Okay.
+&gt;&gt; So, let me show you again. I'm going to
+create a new function. Okay. Again, this
+one will be a formula, right? And this
+formula is going to accept um the uh
+somethings in here. But in here, it's
+actually called row. Okay? Because keep
+in mind that in order to do whatever the
+formula is, right? We are going to
+accept two things. So, the group and
+also the marks, right? And that two
+condition is going to give me the
+answer. Okay. So right now I cannot just
+accept the value. I want to accept the
+actual row so that I can extract uh
+whatever f whatever information I want.
+Okay. Let me show you this. So first the
+row is actually the series that contain
+all the data in each of the row. Okay.
+So if I want to extract the group right
+I can just do row group. Okay. And where
+does this come from? This one is
+actually the name of the column.
+Basically the group column which I have
+to do the capitalized letter like this.
+Okay. Next up I want to do marks. Okay.
+Equal row and then marks like this.
+Okay. And this marks right here is going
+to come from this column right here.
+Okay.
+And then once I got this information
+everything's easy now because I can make
+uh um the condition uh using the if loop
+that you have learned you know at the
+very at the very very beginning of the
+class. Okay. So for example if group
+equal a right I can return uh mark
+larger or equal 70. Okay. But then else
+right, I can return marks equal or
+greater than 50. Okay. Again, this
+particular logic is the same as what I
+would do in Excel. But the fact that I
+use Python functions actually give me a
+lot of, you know, like ways to express
+myself in a more readable way like this.
+Okay, it works. It works too. Okay, let
+me show you. Okay. So once I define the
+formula like this then I can apply this
+one back into my um I guess my data.
+Okay. So I can do df. But right now you
+know what I don't want to do just I
+don't want to pick any a particular
+column because I want to pass all the
+rows into my function. So this apply
+function is actually going to come from
+the whole data frame. Okay. So this is
+actually different from previous uh
+previous code where I have to pick a
+column first and apply it. Right? This
+one I apply to the data frame itself.
+Okay? And I'm going to do path apply
+this particular function into it. And in
+order to make sure that I got the row
+into my function, I have to say x is
+equal to one.
+Okay. And that will give me uh whatever
+the results that I would that I would
+have in Excel if I actually do this.
+Okay, it's actually good. Pretty good,
+right? Actually, this one should be true
+or false. So, I mean I should do true
+false
+like this.
+Okay, something like that.
+Okay, so true, false, true false similar
+exactly like Excel. But as you can see
+that if you have more complex logics in
+here then you know this apply function
+is actually going to be quite useful
+because you can define your function as
+complex as you can in Python and then
+you kind of you know use this function
+into your apply later. So that's kind of
+the way that I would do. So I use this
+one very very often actually. This one
+uh kind of turned out to be quite useful
+for me. Okay.
+Okay. Okay. So, I want to show you what
+happened with the real data. Okay. So,
+I'm going to show you this uh student uh
+met. I don't remember what it is, but
+let's check it out. Okay.
+Okay. So, this one is actually uh uh the
+student data. Okay. And it has a lot of
+things in here, a lot of columns, a lot
+of rows. Okay. Okay. So, not that much
+about 400 rows and but in a lot of
+columns. So, this one might be a good
+way to uh experiment with the apply
+function. Okay. Because once you start
+to have the data with lots of column,
+you're going to find it very very uh
+cumbersome in Excel. For example, if you
+like for example do this, right? I want
+to apply like use some formula but I
+want to use the column back right about
+here and you know do something with the
+columns in the middle it's going to get
+more tedious and then you're going to I
+mean it's very easy to make mistakes if
+you you know like if you have to refer
+to everything by just like the letter as
+a number like this right so this is
+where apply is actually quite useful uh
+if you use panda because you can refer
+to all the column with the name and
+you're going to see why, okay? Later.
+All right. So, first I want to kind of
+do some basic uh data inspection. So,
+just do information df raw.info.
+Oh, I I need to load it in first. Okay.
+And then I want to do info. Okay. All
+right. So, the data is pretty good. Uh
+about 400 uh 395 entries and there is no
+missing data at all. Okay. So then we
+can kind of go on. Okay. All right. So
+uh for the purpose of this exercise, so
+slice I want to just make sure that um I
+have a little bit less number of column.
+So for just for the illustration
+purposes. Okay. So I'm going to slice
+it. So I'm going to say that I'm going
+to df row lock. Right. I'm going to
+slide all the row and the columns going
+to go from school to the guardian.
+Okay. So that means that I have less
+number of column just to kind of show
+you everything in one page. I think
+that's why. Okay. So I'm going to get df
+stu as my new variable and then stu.
+Okay. And this is why because you know
+if I have too many columns it's kind of
+hard to show you in one page. Okay.
+Okay. And now it's the apply time. Okay.
+So I want to create the function uh that
+will capitalize the string. Okay. So I
+want to capitalize uh this particular
+columns right here. So this is mother's
+job and father's job for each of the
+student. Okay. So let's do that shall
+we? So first I want to make sure that I
+define my function first. Okay. This
+function usually I use a name that makes
+sense. So this one called capitalizer.
+So you know capitalize things. Okay. So
+you can do something like this. Uh in
+Python if you have a string okay the
+string have a method called upper.
+That's it. That's all you need to do.
+Okay. So this one is a bit simple. Okay.
+But you you'll see a more complicated
+example later on. And now I want to
+apply this capitalizer to my columns.
+Right? So I can do this df stu. And I
+just pick uh the first column called
+mother's job. M job. Okay. Is the J
+capitalized too? Nope. Okay. So the
+lower J. Okay. And I want to apply
+uh the formula called capitalizer.
+Okay. And that's it. If I just run this,
+you will see that I have what do I have
+here? Oh, I forgot to return. I have to
+return it. Okay, there you go. I got,
+you know, uh, the capital light version
+of this columns, right? And if I want to
+rewrite it back into the original data,
+I can certainly use assignment in here.
+So, df stu and then m job. Okay. Write
+it back into the original data. Okay.
+There you go. Okay. I want to do the
+same thing but with the uh father's job.
+So f job. Okay. So I can do the same
+thing. DF right stu
+f job dot apply. Okay. And then
+capitalizer
+like that. Okay. Again this one
+capitalized version of it. And I want to
+write it back into uh my original data.
+then it will be dfstu
+and then f job.
+There you go. Okay. And if I will just
+do uh just check the couple lines real
+quick then dfstu.head
+it will show me that I should have a
+capitalized version of the column. Okay.
+Again very easy to do, right?
+Okay. Okay, let's try something a bit
+more complicated, shall we? So, I'm
+going to say I'm going to create a
+function. Okay, that will return true if
+the age is greater than 17. Okay, so
+this one uh is for uh determine if you
+can drink or not. So, 17 uh it's a legal
+drinker age. Okay, so I'm going to again
+I'm going to pass in uh a function,
+right? It's called if legal drinker and
+then the value. Okay. So again I can
+just kind of use the if loops in here if
+you want. Okay. So imagine that this
+value should be uh the age which is a
+number. So you can kind of imagine that
+the value is the age. Right? So what do
+you want to do with the age? You want to
+see if it's larger or less than 17.
+Right? So you can do if vow it's larger
+than 17 then I want to return true. But
+then if it's uh if not right I can
+return false something like that. Okay.
+Okay relatively simple function right
+again I want to apply this formula back
+into my columns right so I can do df stu
+dot apply okay and I will just say this
+function goes into uh the formula goes
+into this column. If I were to run it,
+then I get the I get the errors. Why?
+Oh, because I forgot the H. Okay, so I
+need to select the H column and then I
+will do this. Okay, again I got true and
+false, right? And this one I can create
+a new column called legal drinker. Okay,
+so DF still legal drinker.
+Okay,
+like that. Okay. And let me just kind of
+do the hit uh functions in here.
+There you go. Now I can have another
+column that determine if this student
+can drink or not. Okay.
+Pretty cool, right? So the the the fact
+that I like uh what I really like about
+this kind of operation is that you kind
+of you don't you know what is going on,
+right? If you use Excel then sometime
+you have lots of columns and now it's
+kind of hard to know which column is new
+which column is old because all you see
+is just the results of everything like
+you don't see kind of like the the um
+the process of you know changing the
+data. So very very useful for big data I
+guess.
+Okay. And let's do something a little
+more complicated. So this one I'm going
+to say that there's going to be age and
+sex. Okay. So I'm going to use both age
+and sex to determine couple things. So I
+want to group the student based on uh
+these two columns. So if it's uh if it's
+less than 18 and it's female then uh
+it's underage female right and but then
+if it's uh you know older than 18 and
+then you be adult for example. So now
+the the logic is going to get quite
+complicated if you have to do it in
+Excel. So this one might be a good
+example of using this type of tools.
+Okay. Again if you need multiple things
+from you know like if you need things
+from multiple columns then whatever goes
+into your function will be no longer be
+just a value because I want the whole
+row. That's why I create I you know I
+wrote the word rows in here just to
+signify that whatever you're getting
+from this function it's going to be the
+whole row not just a value. Okay. And
+whenever you get the row then you can
+extract whatever value you want out from
+the row by just specifying the columns.
+Okay. So I can do something like this. I
+can say my row I want to extract
+whatever uh from the column called sex
+right and I want to put that in a
+variable called sex okay and actually I
+want to do age equal whatever the
+columns age from that particular row
+okay and then once I did this then I can
+just go on with my logic right I want to
+do like a lot of uh nested if statement
+and I can do that too okay so I'm going
+to say if age is less than 18.
+Okay.
+And else, okay, do something with it.
+And else just do something with it like
+this. So, usually I want to do something
+like this, right? I'm going to go
+through uh the first uh condition first,
+right? If age is less than 18, but then
+if sex equal uh male f, sorry, a female
+first. Okay? Then I want to return
+underage
+female.
+Okay. But then else that will be male,
+right? So I'm going to return under age
+male. Okay. But then if the age is less
+than actually is larger or equal to 18
+then I will do one more time. So if if
+it's female then this one will be adult
+female
+and if else okay else okay that will be
+male so return adult
+male like that okay see this one I think
+you know it's very it's I mean it's more
+complex right but it's relatively easy
+to understand what it's doing and then
+you can go ahead and apply apply this
+formula back into the row. Okay, so when
+you when you uh apply this back into the
+row, you got to do the apply on the data
+frame itself. So right now I'm going to
+do df stu dot apply meaning that I want
+to apply this onto all each of the rows.
+Okay, so I'm going to apply
+categoricalize by age and sex. Okay, so
+it's kind of long, right? And then I'm
+going to make sure that the row goes
+into my function which is x is equal to
+one. Okay, if you put x is equal to
+zero, we're actually going to input the
+column which is wrong. So I will x is
+equal to one. So that's going to be all
+the rows go into the function one by
+one. Okay. And if I run this one, you're
+going to see that I have adult female
+adult underage female and things like
+that. Right? And then I can just you
+know rewrite or create a new column in
+my original data using assignment again.
+So DF still and then the new name would
+be category
+like that.
+Okay. And let me just show you how it
+looks. So DF stu okay which is kind of a
+lot. So let me just pick just one
+particular column called sex age and
+then category
+dot head.
+Okay, as you can see that works
+perfectly.
+Okay.
+Okay, I think that's should be it.
+Okay, in the kind of like the last
+section of this topic is actually to go
+even further than just a data frame. You
+can actually use apply with the group
+by. So that's like a level another level
+deep into the group by. Okay. So you can
+think about it like this. Once you use
+group by, it's almost like you separate
+your data into multiple sheets, right?
+But then you want to apply certain
+operation into each sheet and then bring
+the result back into the main table to
+display it. Okay, so this one it's super
+powerful but in the same time super
+confusing for the newcomer. So it's
+okay. Just take your time with it if you
+need it. Okay, but super powerful if you
+want to do it. Okay, but let me show you
+how it works. Okay, so first I want to
+separate my data into groups like this.
+Okay, so the groups the columns called
+categories, right? So I want to do df
+stu
+dot group by and then by equal category.
+Okay,
+something like this. Okay.
+So, first of all, I want to just check
+real quick, you know, what, you know,
+constitute each of the sheets. Okay. So,
+I'm going to just do the size. So, okay,
+I need to uh I need a new variable
+called dfstu
+group.
+Okay, something like that. Okay. And
+again, you can think about this variable
+as a collection of sheets separated by
+the category. Okay. So how many how many
+rows are in each of the sheets? Okay, so
+df stu. Okay, group
+dot size. So first let's check real
+quick. Okay, so right now I have four
+groups, right? And then each of the
+groups or each of the sheets contain
+this many rows inside. Okay.
+And then maybe I can just check the uh
+number of unique values in here. So df
+stu group dot n unique.
+Okay. I think that one is a bit too
+much. But again it goes into each of the
+sheets and then collect from each of the
+column how many uniques items are in
+there and then display it back into the
+main table. Okay. So that's what it is.
+A lot of thing go behind the scene in
+here. Okay. But what I want to show you
+is actually this one. Okay. So I want to
+create you know an operation that
+calculate the average age of student.
+Okay. Where the father is teacher uh and
+then uh vss the one that father is not a
+teacher. Okay. So for example something
+like this is uh it's pretty uh
+convoluted right but what I want to do
+is actually I want to separate the
+student by um the fact that there are
+the father is teacher or not first okay
+and then I want to go into each of the
+sheets and then uh apply the average age
+operation into each of the sheets. Okay.
+So that's kind of like involving group
+by okay and then you have to do the
+apply of the particular operation into
+each of the sheets and then bring the
+result back into the main table. Okay.
+So, that's that's a lot, right? That's a
+lot, right? Um I'm not going to go to
+this in detail, but usually uh I ran
+into this situation from time to time.
+Okay? And the way that I would do is
+actually to kind of do things in a in a
+more linear way first. Okay? So, first I
+do something like this. So before I even
+try to apply anything into my group, I
+want to kind of separate things out into
+just one group and then do the operation
+that I want first and then kind of use
+it in my apply function. Okay, so first
+let me show you this one. Okay, so for
+example, I use my kind of like the group
+the the group by uh objects, right? And
+I want to extract the key out. So it
+will be the group list. Okay, first I do
+the group list. Okay, if I were to print
+the group list,
+I will have something like this. Okay, I
+have four groups. Okay, not not
+surprising because you only have four
+things in the in that particular column.
+So, okay, what I do next is actually I
+want to get the group just I just want
+to get the first group. Okay. So this
+one I want to get the group that has you
+know like the first uh occurrence of
+this which is I guess adult female in
+this particular example. Okay. If I were
+to just kind of look into this data in
+here you can see that this one is the
+group uh that has the same category
+called adult female. Okay. So I just
+take one group out and then I want to do
+something with it. Okay. So, first I
+want to create a filter you know that uh
+that kind of describe how uh that check
+whether the father job is teacher or
+not. Okay. So if I can do this then I
+can just do df field teacher right. I
+can do this one. Let me show you this.
+If I do df field teacher then I will get
+only the row with father job equal to
+teacher. Okay. But then if I do the
+other way which is tuda that's the
+opposite of teacher. Right. Now I can I
+can filter the other row which is
+something else that is not teacher.
+Okay. Something like that. Okay.
+All right. So what I can do next is
+actually I can extract this logic where
+I'm going to calculate the age of the
+student whose father is teacher by using
+this particular operations right and I'm
+going to create another mean value of
+the age of the student that whose father
+is not the teacher okay and what I want
+to do is I'm I'm actually want to uh
+return whatever I have in term of a
+series because that will give me kind of
+like the things that goes out into the
+main table. Okay, so let me show you
+what happened here. Okay, so this is
+what actually comes out from one of the
+sheets. Okay, so the first sheet, this
+is what I do. Okay, but here's the
+thing. Actually, what I do after I did
+all of this by hand, okay, and then
+prototyping things like this, I just
+comment all of this again one more time,
+okay? And I copy all of this and I put
+it in here like this.
+Like that. Okay. And all I do is
+actually change this thing into DF.
+That's all I do. Okay. And actually I
+should return this one too. Return like
+that. Okay. And you can see that I
+prototype things in here and I use that
+as the apply function in here. Okay. And
+what I do next is actually I'm going to
+do STU student group no dot apply. So
+again this one I'm actually going to
+apply my logic into all the sheets you
+know not just the row not just the
+column but the whole sheets. Okay. And
+I'm going to do average age by of
+teacher. Okay.
+Oh
+can I do this one?
+Oops. Okay. Um,
+I get something in here. Oh, actually
+this one's wrong. Sorry. I need to do
+this one.
+Uh,
+actually eliminate this one. Okay.
+Sorry. I only need I only need this.
+Okay. I don't need the first two row.
+Okay. Let's do this. There you go. Okay.
+So, once I do this, then I can see that
+I can go into each of the sheets, right?
+and then um apply my operation and
+calculate the age of student whose
+father is teacher and not a teacher.
+Okay, so you know this one is kind of
+trivial, right? But then the the log
+like what I'm showing you is that you
+know I can design my own logic you know
+to whatever I want with the apply
+function and I can apply this logic to
+you know various uh type of data right
+in here I apply to the sheet or the data
+frame I show you that I can apply to the
+row and I can apply to the column so
+there are many ways that you can do it
+and you know it's uh if you get you know
+kind of famili familiar with this
+concept. It's actually quite powerful
+ways of uh of managing your data. Okay.
+Okay. I think that's a lot for today.
+Okay. I know that you guys are very very
+tired. So I think this is done uh all
+for today. So thank you for coming. I'll
+see you next week.

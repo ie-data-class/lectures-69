@@ -1,0 +1,2343 @@
+Okay, good afternoon. Welcome to uh the
+second class for uh for some my session.
+So today we we will be continuing our uh
+basic Python. Okay, so refresher for uh
+those of you who haven't used it for
+some times. Okay, so last time we go
+over some variables uh basic variable
+like integer, float and strings and some
+of the basic manipulation especially the
+things that already had um you know the
+length uh concept in here. Wait. Um, did
+I did I go did I went through this
+already? Yes or no? No. Okay. So, I
+already go through just the uh just the
+variable I believe just the first file.
+So, this one is the second file. Okay.
+So, the collection is uh a d a type of
+data that can be useful when you work
+with data a lot of data and especially
+in this class you're going to be dealing
+with data with lots of row lots of
+column. So and it it's particularly nice
+to be able to keep a lot of things into
+like a single name and you can uh you
+know manipulate a lot of data uh with
+with a relatively ease if you use the
+concept of collection. Okay. So the
+first type of collection that you should
+be you should uh you you must have used
+it before list in Python. Okay. So I'm
+going to create a list in Python that uh
+contain fruit right. So, for example, I
+can have the name fruit. Where is my
+iPad? Wait, something's wrong.
+I put it here and it's gone. Where? My
+What? Wait. Uh,
+I went here. I think I walk here.
+Sorry. I have a I have my sheet and then
+uh it's gone.
+I had my cheat sheet in my iPad in it's
+Oh, right here. Actually, this is uh
+right here.
+Without my cheat sheet, I cannot type um
+the I forgot the name. Okay. Okay.
+All right. So,
+Okay. Without my sheet, I cannot type
+the name.
+Okay. So, here I want to type fruits.
+Okay. The name is fruits. And I should
+turn off the AI. Okay, fruits equal.
+Okay, so so normally you would say fruit
+equal to like integer, float or string,
+right? But then if you want to make a
+collection of items, then a list would
+be a a square brackets, right? And then
+inside you will have item uh separated
+separated by comma. Okay, for example, I
+have three fruits in here. It would be
+apple, right? Again string is uh
+enclosed by the uh quotations right and
+then you will have banana right uh you
+can come up with anything you want and
+cherry okay and again I can run it right
+in order to run it then you need to make
+sure that your kernel is selected
+correctly remember that in Python there
+are engine that runs the file right for
+the uh the normal uh py python file You
+have one engine for the Jupyter notebook
+like this. You have another engine we
+refer to as the kernel. Okay. So in here
+we're going to choose the correct
+kernel. And the way that I had you set
+up is that it's that kernel location is
+going to be sitting at your user
+location. So if I select my Python
+environment, I'm going to choose the one
+that has this tuda. Remember that I told
+you that this tuda mean that this is the
+the the user folder the home folder. So
+we're going to choose the one and then
+followed by the venv. So that's the uh
+the default location for our Python uh
+interpreter basically. So uh again I'm
+going to shoot this one because this one
+is for me. For you it should be your
+username basically. Okay. So just
+confirm with me that you can actually
+run this one. You can run this then it
+should have you know like some sort of
+indicator that is running. Okay. And
+again if I go to uh view right terminal
+and new terminal like last time I want
+to be able to inspect the variable in my
+memory. So I'm going to go to the tab
+called Jupiter. Okay. And again you can
+see that I have fruits which is the the
+name of the variable but this time it's
+the list. Okay. And then it has a a
+concept of size you know even tells me
+that there are three things inside it
+right and then this is the value okay so
+yeah nothing uh out of ordinary right
+see similar to how string works right if
+you have string for example I say uh
+name equal nit run right
+and I run it you can see that the string
+also have size right and last time. I
+think we we we spend some time uh
+talking about if you have something with
+sides then you can select some item in
+it using the index notation right with
+the colon and things that you are
+choosing except the last one. The thing
+that I always say that is quite
+unintuitive right same thing if you have
+list right fruits in here and it has
+size that means that you can also select
+the item in it with the same uh kind of
+notation that we went through last time.
+For example, if I want to have the
+fruits, the first fruits, right? Then I
+would say fruits, right? And then
+followed by the square brackets, right?
+And then the index inside, right? So the
+index of zero, that means the first
+item. If I run this one, then you can
+see that I have apple. Okay? So fruits
+with the index of zero, that's the first
+item, right? But this one saying that
+this one I want to print the second
+fruits, right? So the index should be
+one
+like that. So so I guess I have this and
+that. Okay.
+Again this one is not that confusing but
+what's confusing is if I want to choose
+two things remember if I want to choose
+maybe the first and the second fruit
+inside then the thing that we talked
+about last time come into play. Right?
+So I guess I'll I'll just replay uh I
+talked about it again. So if I want to
+choose the first two fruits, then I
+would say that I want to select the
+first one, right? The first one until
+the second one. So I mean I guess
+naively you would think that I would
+have to do something like this zero to
+one. So the first to the second item,
+but this one actually going to give me
+just one item, right? Because the way
+that Python or the way that the indices
+selection work is that it's like the
+first to the second except the last one.
+So you kind of have to go overshoot a
+little bit. And I want to say that it's
+going to go from zero to two, which if
+you read from the indices standpoint, it
+it means that I want the first item to
+the third item, but then I eliminate the
+last one. That's why I will end up with
+two things. Okay? Like that. Okay? Which
+again I think you know for me this one a
+little bit unintuitive and I came to
+accept it. I I wouldn't say that I
+understand it completely but I kind of
+accept the way it is. Okay.
+Okay. I went ahead of myself so I'm
+going to leave it as this one because
+the the instructions say just print the
+second fruits. Right. Okay. So the next
+thing is I want to add the new fruits
+into it. Okay. So there are many way of
+doing it. Okay. But the the most common
+one I would say would be to use this
+this construct. It's called fruits,
+right? And then dot a pen. Okay. And uh
+take a notice into this particular way
+of writing. Okay. I say fruits and then
+dot and then there's something
+happening. Okay. And this one we'll come
+through it uh we'll we'll we'll go
+through this concept maybe today or next
+week or next time. Okay. So fruit is
+actually not just the ordinary kind of
+like uh thing, right? It's actually an
+object. Uh just keep in mind that Python
+is actually an object oriented
+programming. You you might have heard of
+something as OOP. Okay. Uh the way that
+OOP work is that everything every data
+types in here is actually an object. And
+what I mean by object is that it's an
+entity with action. It can do some
+action. It's like it's like us. We we
+are an object or entity that we can do
+action like I can walk I can run same
+thing this this list right here is
+actually an object that has some action
+and that action is append things inside
+okay and actually you can inspect more
+action that it can do for example if I
+go back here right and then I just do
+dot you know that VS code is smart
+enough to suggest me the action that
+this object can do. Okay, you can do
+other thing like insert like pop,
+remove, reverse, source and the name is
+pretty self-explanatory, right? You can
+reverse the list by using the action for
+example. Okay, so I'm going to choose
+the action called append. So the first
+action and you can see that if the
+action is valid then the color changes
+to yellow. If I were to mistype it, for
+example, I might add some s in it, then
+suddenly the color is gone. So that's
+something to take a notice for for VS
+code only. I think if you use uh Google
+collab, then the color might be
+different or it it could this is not uh
+spec this is not universal, but but VS
+code is pretty smart about it. Okay, so
+I'm going to delete the s. Okay, and I
+just mentioned that this one is an
+action. Okay. Uh the formal way of
+defining action is called function.
+Okay. So uh but right now I'm going to
+call it action. And in order to do
+action you have to do parenthesis in
+order to make the action happening.
+Okay. So I have to do this. Okay. And it
+will become clear when we talk about
+function because action it just
+function. Okay. But right now I have to
+do this parenthesis to make it do
+something. And inside I can put whatever
+I want to add into it. So I'm going to
+app pen and add the fruits. And this one
+is going to be orange.
+Okay. Like this. Okay. And right right
+away you can see that if I uh execute
+this particular action, I can see that
+my orange okay goes into the list. Okay.
+Okay. Uh for those who wants a little
+bit more detail, this action is actually
+called mutable action. mutable meaning
+that it's actually modify the object
+itself. Okay, there are other actions
+that called immutable action and it
+doesn't uh modify the object itself but
+it as instead is returning a copy of the
+new object. Okay. Uh if we ever ran into
+this problem I will let you know. Okay.
+But there are quite uh debates among
+which action is actually more safe.
+Usually immutable action is safer and
+especially for data scientists we don't
+want anything that's mutable because it
+can modify our original data which we do
+not want okay and the library that's
+actually spec specifically for data
+science they are very careful about
+action that uh mute that can mutate the
+original data okay I will mention this
+one uh later but I would say that this
+action is quite dangerous Okay. Not
+here. Not here when we can see the the
+data. Okay. All right. Um there are many
+ways you can do but append would be uh
+the most common. Okay. The next stop of
+the collection is called dictionary.
+Okay. So dictionary is another way of
+defining of of of defining a collection
+of items but this time the the item will
+come in pair. If this is called key and
+value. Okay. Let me show you. Easier to
+just show you. Okay. So, I'm going to
+create another collection called person.
+Person. Okay. This time it will be
+dictionary. So, I'm going to use the
+enclosing uh curly curly braces. Curly
+braces. Okay. Hard to say. All right.
+So, in here I can define items as a pair
+of two things. It's key and value. Okay.
+For example, I can name the key name.
+Okay. And I can name I can give the
+value which is Alice. Okay. And keep in
+mind that whatever I just put in here,
+this is one item, one element. Okay. And
+I'm going to separate the item by the
+comma. So I will put the second item.
+The second item is H. Okay. And then
+key. And then the value. So 30. Okay.
+And keep in mind that this one I have
+two items. Okay. And then the third item
+the key will be city and the value is
+going to be New York.
+Okay.
+All right. So if I were to do this and I
+uh execute this uh this line then you
+can see that I have a variable called
+person. Okay. It is a dictionary. So
+this person is a dick.
+That's my joke. Okay. And uh again
+because it's collection so it has a size
+of three right because you know keep in
+mind that this time each item comes in
+pair key and values. Okay. So it's
+different from the list which is just a
+single value. Okay. And then the value
+is as you can see here. Okay. And again
+it's a dictionary because it's almost
+like when you open the dictionary which
+I don't think you ever done that now but
+if you open a dictionary then you will
+see a key which is the word and the
+value which is the explanation right
+that's kind of like where this name
+comes from. Yeah.
+Okay. So if I have something like this
+then again if something has size then I
+can access it item right? But dictionary
+is a little bit different because when
+you want to access the item, you don't
+use index anymore. You don't use number.
+You're using the key. Okay. So if I want
+to print the person's age which is 30, I
+want to have I want to ex access this
+value, right? I don't need to use index
+anymore. I can just use the key. So uh
+the notation is similar in terms of I
+use person and then I use the curry uh
+the square brackets for uh the index the
+indexing right but if it's for list then
+I would type in the number zero one two
+something like that but for dictionary
+uh I have to use the key right and again
+we code is smart enough to show me the
+possible key because it already know you
+know how this person is defined so it
+already know that I have, you know,
+potential key that that I can use uh
+three of this, right? It's pretty cool,
+right?
+So, I'm going to use age. Okay, so
+notice that my key is actually a string.
+Okay, it's not a number. It's a it's a
+it's a string. Okay, and if I were to
+execute this, I guess I should print it
+out. Okay, I can print it out like this.
+Print, right? Person's age.
+Then as you can imagine that I do have
+30. Okay. So so that's the way it is.
+I want you to try what about if you put
+the number inside. What happened? You
+can try right now. If you use person and
+then in the square brackets you use like
+zero or one. What happened? Try that.
+&gt;&gt; And tell me what happened.
+Right? It doesn't work. Okay, it doesn't
+work. Okay, so dictionary access the
+value by key, the number does not work.
+Okay, so let me let me let me hammer
+this point one more time. So if I were
+to print person of zero, then it would
+just give me error. It say that I don't
+have the key called zero.
+But you know what? We can fix that. But
+not not really fix it. But we can make
+the error goes away because there is
+nothing that prevent us from doing this.
+Okay. I can do this.
+If I were to put in another item like
+this
+zero. Okay. And then just whatever
+I can do that too, right? See this? I
+say that the last item in this
+dictionary has the key called zero and
+the value is whatever. Okay. And if I
+were to do this then I can run this with
+no problem. See whatever. Okay. So so
+keep in mind that the in it's possible
+for the dictionary to have the index of
+like zero and one as a number but it's
+just that you just have to input it
+manually. it does not come automatically
+like list because that's not what it
+that's not how it works. Okay. But there
+are people who actually construct
+dictionary that has key as a number and
+that's uh up to you I guess.
+I guess
+okay and uh I want to add a new key
+value pairs. Okay. So if I want to add
+the key value pairs I can take I can
+just do it here or if I want to do it
+later I can also do it too. I can say
+that person and then another key which
+is uh in this one I have profession. So
+profession okay I'm going set it equal
+to engineer okay
+and again this thing this particular
+line will modify the original data too
+because if I go back here then I can see
+that after I run this my profession I
+already have this
+data happening okay again this this kind
+of statement also uh mutate the data
+too.
+Is it too small? Okay. The I I can you
+can tell me if the text too small
+because I all I do is just do this. See,
+I can always do this too. You want me to
+do this? It's pretty good, right?
+&gt;&gt; Yeah.
+&gt;&gt; Okay. And and the command is control and
+uh plus and minus.
+&gt;&gt; Control plus and minus.
+&gt;&gt; Control plus and minus to uh you can do
+this into in VS code too. Uh for Mac it
+would be uh Apple I think Apple or
+control I'm not sure. I have to try but
+for Windows it's control and minus and
+plus. Okay.
+Okay.
+So, uh in your I guess in this class and
+in most of your Python programming list
+and dictionary would be the most common.
+Okay. The less common type of collection
+would be the next one. It's called tapo.
+Tupo or tapo I think you can pronounce
+both. Okay. So, tupo or tapo. Okay. So,
+tupo is almost like list but it has some
+uh restrictions. Okay. Okay. So let me
+show you. I want to create a tapo tupo.
+Okay. Call book. Okay. Let's see book
+right and to create a a collection a
+tapo collection then I would use the uh
+just the parenthesis. Okay. And inside I
+want to have uh a name of the book. Uh
+in my example I use the name. This is
+too long. Oh I just type it. The Great
+Gatsby,
+second name of the movie, right?
+And the author of that book is called F.
+Scott. You don't have to type the same
+thing as me. Just type whatever. Okay.
+Fit Fitzgerald.
+Okay. So, that's actual uh author of
+that uh of this book. Gatsby. Okay. And
+then the date of publication is 1925.
+So, it's pretty old, right?
+Okay. And I can do this. If I were to uh
+run this statement, then I would have
+another collection called book. And it
+says that it's a tpple, right? And also
+again it has a sides. So again the uh
+the way of accessing uh the data it's
+similar to the list and also the value
+is here. Okay.
+Same thing. I mean not same thing but
+very similar to list. Okay. So if I were
+if I want to print the name uh the
+author's name, right? I want to print F
+Scott Figgerro then this is uh second
+item then I can use the index notation
+that's going to be index of one. Okay,
+index of one is the second item. So I
+would say print book but then I could do
+one inside. So right so for for tpple
+you can use the in the numeric index
+like uh the list. Okay, if I were to run
+here, then I can add I can have Scott
+Furo uh as expected. Okay,
+right here. Okay, so nothing out of
+ordinary yet. Okay, so verify with me
+that you can create the new tpple and
+you can access the items inside. Okay,
+very uh similar to list.
+When it comes to reassignment, that's
+when tpple is different from list. Okay,
+so check this one out. If I'm going to
+add a new element to the tpple like the
+list, remember in the list I'm going to
+use the method called append. Okay,
+let's see what happen if I were to if I
+were to do the same thing. So I'm going
+to do books, right? And then append.
+Okay, as you can see right away that the
+color does not change to yellow. Okay,
+and that's a telltale sign that actually
+this object over here does not have the
+action called append because you cannot
+do that. But I mean if I want to do it
+anyway, you know who going to stop me,
+right? So I'm going to do it. Okay, so
+I'm going to do append and uh inside the
+parenthesis I'm going to add something
+else like whatever, right? Then what
+happened? And again it's going to yell
+at me saying that wait you cannot use
+this one right you cannot append
+anything to the uh tpple okay so okay
+fine I cannot add things into it but I
+want to change things inside let's see
+if I can change things inside right so
+I'm going to say that fine I don't want
+to do this but I want to see I want to
+do this boop zero right I want to change
+it to something else
+right in list I can do this you you have
+to take my word for it. For list, this
+is fine. For tpple, check this one out.
+It it was uh I get I get yelled at
+again, right? But this time it says that
+tapo does not support item assignment.
+Okay, so the the error says what it is
+right now. Okay, what it's saying is
+that right now I want to assign this
+thing into the first slot and tupple
+does not support assignment. So
+essentially if you create a tpple you
+cannot modify it. That's the
+restriction. That's the different from
+list. Okay. And you might be wondering
+like why are we doing this? Like what
+why why would this be useful? Okay. And
+I would say that it would probably not
+useful to you right now and maybe for a
+while. Okay. But you will come up you
+will come across tpple very very uh
+quite often actually because tpple is
+kind of the default data structure that
+got returned from the library. Once you
+start using library and you execute some
+command asking for some information if
+it can it will return tpple to you.
+Okay. So you typically don't create it
+yourself because sometimes that
+restriction is quite demanding but if
+you use library which I think we will
+use it today too then you will get tpple
+as a return data out of that library
+very very quickly uh very very soon. So
+that's why I want to introduce it here
+that you treat it like a list. You just
+don't reassign it. That's all that that
+that's what that's the whole point,
+right? But wait, but see the last
+instruction I want I'm saying change the
+year publish, right? This is kind of a
+contradicting what I just said, right?
+Because I'm I'm just telling you that
+you cannot change you cannot reassign
+tpple, right? But I was telling you the
+last thing, change the year. So, how can
+I do that? Right? See, you cannot
+reassign. That's true. But there's
+nothing preventing you from recreate the
+whole thing. You can always recreate the
+whole thing again. So, let me show you
+this. Okay. So, if I were to copy the
+whole thing, right, and put it here. And
+if I were to change it like 1980,
+this is actually fine. Okay. So, I'm
+going to comment this one out. Okay.
+because this one will give me error. So
+you have to comment this one out. Okay,
+but there is nothing to prevent me from
+actually just recreating the new the
+entire tpple, right? So this one is
+allow, right? See, I don't reassign
+thing. I just create the whole thing. So
+this one is okay. Okay, so I hope that
+you uh uh make a distinction between
+modifying the value. It's called mutate
+the value uh as opposed to just
+recreating the whole thing. That's
+different. Okay, this one is just re
+initialize reinitialize the variable.
+But what what's the restriction is is
+actually you cannot mutate the variable
+but you can init reinitialize it. Okay.
+So that's we can do.
+Okay. And that's it for the tpple uh
+sorry for the collections. Okay. So we
+we just go through this quickly because
+at least I think you have heard about
+list and dictionary and that's what uh
+usually uh you should uh probably
+experience it through your Python
+course. Okay. Okay. So next up we're
+going to go through uh control
+structure. Uh again I believe you have
+been through this before so I'm going to
+go through it relatively quickly. Okay.
+So again, if you want to do some logic,
+then if else if and else would be your
+go-to choice. Okay, so I'm going to
+write a little programs that can do that
+can take your user input. Okay, so uh
+nice trick, nice trick. If you haven't
+heard of this, you can have something
+called input. Okay, input is a function.
+We'll go to that soon. Okay, it's a
+function. This one is actually going to
+accept the user input. Okay. So if you
+type like this and you hit enter again,
+you have to select the kernel. Okay.
+And it's going to ask for user input.
+See something right here? That's where
+it is. So if you run this cell, it's
+going to ask for user input. And then
+you can actually input something inside
+and press enter. Okay. So try that.
+Right. So I'm gonna put something in
+here. Right. And then hit enter. And I
+got something in here. Okay. So try
+that. If I execute this particular
+block, I have to type something in here
+on top. Okay. Type something in here and
+it just appear right here. So that's
+accepting the user input. Okay. That's
+called input command. Okay. So what I
+want to do is I want to uh oh and again
+if you type in some strings in here then
+it will be kind of like a little
+instruction for the user. So I say enter
+a number. Okay. If I if I run this
+statement then I will also have a little
+instruction in here so the user know
+which what I should do. So let's say I
+input 10. So I a number like this then I
+do have a number. Okay. So uh string
+inside it just an an instruction to the
+user.
+Okay. So what I want is actually I want
+a number but notice that if I were to do
+like this then whatever appearing at the
+bottom it's actually string because
+there are this little uh quotations in
+here. So that means that even though the
+user input a number, it's treated as a
+string. So what I want to do is I want
+to make an integer out of it. So I'm
+going to say int and then surrounding
+whatever the input is. So notice that I
+can change the variable uh as from
+string to integer by using the int
+command and then you know enclosing the
+input statement. So right now if I were
+to run this thing again and then I type
+like 100 or 1,00 then the return type or
+whatever showing here it's actually a
+number. It's no longer string. You know
+you don't see the quotation anymore.
+Okay. So that's uh that's the reason for
+doing a lot of uh enclosing parenthesis
+because I want to I want to change uh
+whatever the input is into number. So
+right now if the user uh typing a text
+then it won't work. Let me show you
+this. If uh if I run this and then I
+type in the text it doesn't work because
+you cannot convert the text into
+integer. So right now uh this program is
+a little bit fragile. Okay. But but uh
+just just do just type in the number
+shall we? All right. So uh I'm going to
+say that whatever the user type in it's
+going to be equal to num. So right now I
+I um store the user input as a number
+inside a variable called num. Okay, then
+I can do something with that number.
+Okay, I'm going to say if number larger
+than zero. Okay, and then I'm going to
+it's going to be followed by the colon,
+right? And right after you're going to
+see that if you do the enter new line
+then the the editor automatically indent
+for you. So this is something I mean you
+probably have encountered this before
+right. It's creating a new block right.
+So if loop saying that it restrict
+certain condition to go through a
+certain block and when you define the
+certain block of code you have to indent
+it so that it has some separation from
+the main code. Okay. So this one the
+indent is automatically and intentional.
+Okay. So right here I'm going to say
+print. Okay.
+And then I'm going to say that positive.
+Okay. So I can have the program that
+print positive when the number is
+positive. Right? And I can also do
+another else if right else if num is
+less than zero. and again followed by
+the colon right that signal the
+beginning of the new block and then once
+I hit enter the indent is intentional
+and automatic I can print something else
+like negative okay and then I can do
+else right and then followed by the
+colon and then if I do another new line
+then it's automatic indentation
+again intentional right I'm going to say
+print
+zero.
+Okay, so I hope that you have been
+through this type of um construct
+before. Although if you haven't typed it
+too much, then you could make some
+syntact syntactical mistakes. But you
+know, essentially this is what it is,
+right? So you uh define a logic where
+different type of condition uh leads to
+different type of execution. Okay, so
+you can try around. You can try if you
+uh run this uh run this block again then
+you can input something positive it will
+just say positive right and then if you
+do negative
+it will say negative and if you do zero
+just say zero okay and that's the uh the
+if loop for you okay
+that's
+if
+That's the
+Another
+one.
+Okay. And if you feeling um more
+adventurous, you can do something else,
+right? You can have more lines of code,
+right? You can you can print something
+else, right? Print. Yeah. So take a
+notice that as long as it's indented, it
+will belong to that same blocks of code,
+right? No.
+See? So uh I don't have to do just one
+line, right? I can just keep you know uh
+the code in the same indentation and
+that's going to be the same block of
+code that get executed. For example,
+this this two line it's going to get
+executed when the number is larger than
+zero. So you can have a very very long
+blocks of code as long as you indent it
+correctly. Then the uh uh then then you
+can uh you know just defining whatever
+sub sub programming subexecution task
+uh to your heart's desire. Okay.
+All right. So if if loop very very
+common. Another thing that will happen
+quite uh uh quite uh very not uh very
+common is for loop. Okay. So for loop is
+when you have to do something repeatedly
+and uh computer is very good at doing
+something very repeatedly. So let's do
+that. So I'm going to print a number
+from from 1 to 10 using the for loop.
+Okay. So the constructor is four.
+uh come up with uh called a dummy
+variable usually I it can be anything
+right in something something okay
+and then I want to make sure I want you
+to be aware that whatever I put in here
+it has it has to has a special kind of
+behavior it's called iterator okay
+iterator is something that can split the
+value uh sequentially That's called
+iterator. Okay. And one iterator that
+you always going to use you know during
+the first uh you know your your learning
+of Python is called range. Okay. So
+range right here.
+Range
+this is kind of like a function that
+returns iterator that um you can specify
+you know what kind of sequence you want
+you want it to do. Okay. So uh the
+easiest one would be if you do from zero
+okay to 10 okay so very very uh I guess
+very uh intuitive right I want to go
+from zero to 10 okay and again it's
+going to be followed by the colon and
+that's the uh indicate indicator of the
+the the block that is going to be so if
+I do the new line it's going to indent
+automatically So whatever's inside you
+can do uh things repeatedly. So what I
+want to do is that I want to print I oh
+I miss I misspell right and what's going
+to happen is that it's going to go
+through this loop you know uh the number
+of times and each time it will execute
+this line although the i will change
+according to whatever the iterator is
+splitting out. Okay,
+if you run this, you will find that it's
+not doing what the instructor uh
+instruction was saying, right? It only
+print up to nine, right?
+See,
+it only goes to nine. Okay? And you
+might be wondering, wait, I just say
+going to one to 10, right? 0 to 10,
+right? So, why don't you print the last
+one? And again, it works the same way as
+when you select things inside the string
+or list. Okay? So, it's gonna select
+from the first one to the last one minus
+the last one. So, it should take the
+last one out. So, again, the same thing.
+I'm going to select from zero to 10, but
+it's going to take the last thing out.
+So, you only get nine. Which again is
+very unintuitive, but I just came to
+accept that that's the way it is. So if
+you want to print zero to 10, you're
+going to see you're going to type zero
+to 11. Okay.
+Okay. And if you want to blame blame the
+guy who came up with this, okay? Don't
+blame me. I don't know. This is how it
+works, man. Okay.
+Okay. And as you will see, okay, range,
+it's not the only thing that you can put
+in here. Okay. Anything that can split
+the value in sequence called iterator
+and put it in here and it will loop.
+Okay, anything if I can if I can came up
+with it. H
+another thing that can split things in
+sequence is list. Let's try list, shall
+we?
+Instead of doing this Oh, okay. I think
+I'm getting ahead of myself. Okay. Okay.
+I'll I'll go through that later. Okay.
+Oh, actually I don't have anything else.
+Okay. So, let's do this. Okay. Another
+thing that you can do is list. So, let's
+check this one out. For I in range, not
+range, but list.
+Print I. Okay. But right now, I will say
+fruit,
+not fruit, but apple. remember
+banana
+and cherry. This is a list from last
+time, but this one actually works
+because lift also can function as the
+iterator. It can split things in
+sequence. So try that and see what
+happened.
+I think you can do
+Okay. And as you will see that it's
+actually printing the actual things
+inside the list. Is that pretty nice?
+And we use this a lot. A lot actually.
+Okay. Uh, again, this one is fine, but
+if you want to make things even more
+readable, maybe you should change I
+because I know that I is a fruit, right?
+So, why don't we just change it to make
+it like English? So, I'm going say fruit
+and print fruit. Okay, so this one even
+more readable. Okay,
+you know what else is iterable?
+Dictionary is also iterable. So actually
+any collection is iterable. Okay.
+Iterable. So let me show you dictionary
+this time. Okay. Okay. So I'm gonna I'm
+gonna do this. Okay. But this time I
+will do four. Okay. I just I first.
+Okay. In. And now I will do dictionary.
+So but dictionary is kind of a long. So
+I'm going to define dictionary first. So
+person equal remember I'm going to do uh
+name, right? and just do uh Tom and then
+age of 30 and city right city New York.
+Okay. So just come up with whatever
+dictionary you want, right? And I can
+also for I inperson.
+I think it will I think it will give me
+error.
+But I want you to try first.
+But I just try first. I think I I think
+I will get error. Okay.
+Okay. Let me try.
+I don't think I can do this.
+Whoop. I can. Okay. So, I was wrong.
+Okay. But but there are a little uh fine
+print uh model. But let me
+let me explain. Okay. Okay.
+So right now actually works uh but not
+the way that I expected okay because you
+know what when I iterate over the
+dictionary each of the item there are
+two things inside right there are key
+and values so right now it's actually
+iterating over the key right
+it's actually iterating over the key
+that's why I get name age and city right
+what if I but if I what if I want this
+guy I want Tom 30 and New York right how
+do I do this right actually there there
+are uh better ways so this person if I
+do dot you will see that there are many
+actions that it can do I want the action
+called value this one
+this guy right here but then when you
+have action you have to execute that
+action so I'm going to do parenthesis
+and check this one Now person do values.
+There you go. Done. So the action called
+value is giving us the iterable that you
+can split out the value in sequence.
+Okay.
+And you can as you can imagine that
+actually a better way to split out the
+key would be to use another action
+called keys. We can find it too. Let's
+check this one out. Go back here.
+Where's my key?
+Right here. Key. So the key is another
+action that you can call. Don't forget
+the parenthesis. And it'll give you the
+iterable that you can use to show the
+sequence of keys like that. See? So
+normally I would expect something like
+this. But I I I wasn't aware that if you
+just do just a person also the same as
+the key, right?
+But what if I want two of them? I want
+both, right? Actually, there's another
+action that give you both. Okay, let's
+check this one out.
+Where is it?
+Dot
+this way. Items. If you do dot items,
+then it will give you both. Okay, let's
+check this one out. Both. Okay. And then
+don't forget to execute that action. All
+right. There you go. I get both.
+Okay.
+And to be even more uh to to relative to
+the collection part that we just
+learned, you know what? You know what I
+just got? I just got something that is a
+collection but it has the signal uh the
+notation of a parenthesis and that is
+called tpple
+and again I was saying you that you will
+encounter tpple very early I didn't
+think that it will be this early though
+but yeah this is the first thing that
+you get from uh from uh use uh inquiring
+the dictionaries item you get tpple okay
+and again you don't even need to do I
+mean the The the whole point of this is
+that you can use it. You don't really
+need to create the tapo but you just got
+it from for example iterating through
+dictionary you get the tpple. Okay. And
+again if you want to print things out uh
+you know in a separate item then you can
+do the indices notation like you can do
+I of one right
+sorry I of zero and that will give you
+name you can do I of one to give you the
+key the value right. So again it's a
+collection and you can access the value
+using the index notation
+something like that right and just to uh
+kind of take hammer the point home even
+more actually the string itself is
+actually iterable okay I can say that uh
+for i in a bc
+I can print I and it will work Okay,
+even the string itself is actually
+iterable like the actual item character
+in the string can be iterates too. Okay,
+so there are a lot of things that you
+can put into the for loop as long as
+it's iterable. Okay,
+and you don't know this unless you seen
+it. So yeah, you have seen it now.
+Okay, I you need the colon too. Okay.
+Don't don't forget the colon.
+Okay. And uh lastly uh the woo. Okay.
+And to to tell you the truth, I never
+use woo like almost ever in my I guess
+the uh many many years of programming in
+Python. Nope. Okay. So yeah, you
+probably won't use it that much. Okay.
+But it's there for you know in case you
+need it. So while loop is uh it's a loop
+that can do you know keep doing it
+repeats until some certain condition is
+false. Okay. So usually I can do
+something like count equal five right
+and then if I want to print then I can
+say while count is larger than zero
+right I can say print the count. Okay I
+mean you can read it like English right?
+while as long as count is larger than
+zero just keep printing it right but
+then you should have a condition where
+this thing is eventually it's going to
+be false so if I'm do count uh equal of
+a short hand which is uh minus equal one
+so decrementing the count the count
+value every time and then eventually uh
+the loop will stop okay like that so uh
+the reason that I usually don't use the
+while loop because you know in in my
+career as like a data a working in the
+data science you know the number of
+things that I want to loop is always
+known so it's better to use for loop
+because in the while loop you can run
+into the situation where the loop never
+stop due to your error and I just hate
+that okay so I never use it okay but
+it's there if you uh ever need it for
+some reasons okay
+uh We spent an hour. So,
+uh we should have uh function.
+Okay. I'll give you five minute breaks.
+Okay. So, let's uh let's continue, shall
+we? Uh I'm going to go through the next
+one is function.
+&gt;&gt; Function.
+&gt;&gt; Okay. function mean uh listen to me you
+know
+&gt;&gt; okay all right so function it's uh
+something that I referred to just uh
+previously about the action actually the
+formal name is function okay so the
+function is a way for you to define a
+block of code that you can execute
+whenever you want okay and that's very
+convenient to make things concise and
+you know reusable okay so let's uh
+create a simple function that says hello
+world. Shall we? Okay. So, in order to
+create the function, you will use the
+keyword called defaf. Okay. And the name
+of the function you can create your name
+anything you want. Uh I say greet,
+right? Uh the followed by the
+parenthesis like this. Okay. So that's
+how the function definition work. And
+you end that definition decoration with
+the colon. Okay. So similar to how would
+you do the if else loop right for loop
+and while loop you're going to end the
+the the first line with the colon and
+after that the indent is automatic
+right and then uh you're going to type
+in anything that you want to execute
+within that block of code right so I'm
+going to say print uh hello world right
+and like that okay and that's it that's
+all you need to do in order to define a
+function Okay.
+And again if I were to run this again
+you have to select the right kernel.
+Okay.
+Then and if even if I inspect uh the the
+variable tab you will see that there's
+nothing coming like there's there's
+nothing in here right there's nothing in
+here. But even though I just execute it,
+right, it's nothing in here. And and
+that's normal because this tab doesn't
+really show the function. It only show
+the variable. What you just did up here
+is called function definition. It's
+actually in your memory though, but it's
+not shown in this particular tab. So
+don't be don't expecting to show here.
+But if you executed it, it's already in
+your memory. So you can use it. Okay. So
+how do we use it? So right now if I if I
+run this then if I inspect uh you know
+what's happening down here then nothing
+get print out and that's because this
+function or action hasn't been used yet.
+If you want to use it you can use it in
+the main uh blocks of code. I'm just
+saying uh maybe I'll just create a new
+block right and then I'll just say greet
+and then followed by the parenthesis. So
+this is similar to how I would say like
+this is the action and if you want to do
+the action you do the parenthesis it's
+called the function call. Okay I'm
+calling that function. If I run this
+then I say I get hello world. Okay so
+again I run this on the second block you
+know it's not on the first block right
+but I already run the first block. So
+the program already know that there is
+this particular definition in here. And
+then once I run or execute that function
+on the second block then I get hello
+world. Okay. So notice this behavior
+though I want to um what I just keep in
+mind I want you to keep in mind that if
+I were to clear the whole memory and I
+can do that. Okay. If you want to clear
+everything then what you want to do is
+this button right here restart. Okay. So
+this button clear everything. So, why
+don't why don't we clear everything and
+I'll show you this behavior in case you
+run into the problem. Okay. So, I'm
+going to restart and then it's going to
+warn me that if I do this then
+everything's gone. Uh, and yes, I want
+everything to be gone. So, I hit
+restart. Okay. And now keep in mind that
+even though you know I have all of this
+print out actually means nothing like I
+have nothing in my memory. Okay. And if
+I were to come here and just execute the
+second blocks of code, I get error. And
+it was saying that it doesn't know what
+greet is. Okay, does this make sense?
+Because you haven't really run the first
+block, right? The first block define
+what function greet is. And now if you
+run it, then you can use it. But if you
+clear everything and you came straight
+to the greet part, then it doesn't know
+what grid is. So you have to run the
+definition first even though it doesn't
+really appear on the uh variable pane.
+Okay. So make sure if you see something
+like this then you're aware that you're
+missing the running of the function uh
+definition. Okay. And again I can also
+clear the output right. I can clear the
+output and then I can do it again. It
+doesn't it doesn't do anything right? As
+long as if I don't come here and run the
+first block. And now I can execute it.
+Okay. So that's something. So I mean for
+me when I run you know like a file like
+this it's always the it's always a good
+practice to run from the top to bottom.
+Okay. And after some time you will find
+that this button is particularly useful.
+This one
+run all. This button is extremely useful
+because if you hit this one it always
+going to re-execute everything from top
+to bottom. So anything that you change
+up there and you forgot to run it, it
+will just re-execute it down. So I this
+is my friends. I run this all the time.
+Okay.
+&gt;&gt; All right. That's the first thing. All
+right. So uh there what what about uh
+function that is actually smarter than
+this? Right. So this one is okay, but no
+matter how you run it, it's going to do
+the same thing, right? So let's do
+function is a little bit smarter. Okay.
+So this one is a function that adds
+number. Okay. So I can do def right add
+number. Okay. And then something
+something something right.
+So in here it's a little bit different
+because if I want to add number then I
+should give you know whatever number I
+want to add in into the function right.
+So right now if I just say you know just
+add a plus b right then it's going to
+yell at me because it doesn't really
+know what a and b is right. So I have to
+tell Python that you know this A and B
+will come from outside. So you can think
+about whatever here is like inside right
+a and b has to come from outside. So
+we're going to put a and b in the
+function definition. uh meaning that I
+expect this A to come from outside and A
+is going to be this A right obviously
+and this B also is going to come from
+outside and this B is this B obviously
+right something like this
+okay and uh maybe first I'll just print
+a plus b first you know like this okay
+all right so that one works right okay
+if I if I run it then yeah I can
+definitely
+uh you know there's no problem right
+okay and what if I use it what happen if
+I try to use it uh if I just do add
+number and then don't do anything to it
+just kind of you know run it as I would
+do uh previously then what happened is
+it's going to yell at me now see it's
+going to yell at me saying that wait you
+defined the function expecting two
+things from outside but when you
+actually running
+It's not matching, right? You need to
+supply it two things. Okay? And these
+two things has to be the actual value,
+right? You cannot just do a and b is in
+here. This one doesn't work because what
+is a and b, right? You don't know what a
+and b is, right? So from outside you got
+to do like real number like one and two.
+If you run it, you get three something
+like this. Okay? So uh there are name
+that there are ways to call all of this.
+Okay. The first thing is a and b in here
+it's called function arguments. Okay.
+And what you put in one and two is
+called parameter. Okay. So there are
+like formal name for it. So function
+arguments and then the parameter. Okay.
+That's uh if you ever you know uh hear
+me calling this name. So keep in mind
+that's uh that's the argument and
+parameter. Okay.
+&gt;&gt; Okay. And there is nothing to prevent
+you from adding more arguments. So
+argument meaning the one on top. I can
+do ABC if you want.
+Okay. If I want three arguments, I can
+do ABC and I can use C anywhere I want.
+For example, I can do A plus B plus C,
+right? But here, if I come down here and
+I only have two things, then it will
+yell at me saying that what you define
+as the argument doesn't match the
+parameter that you're given. Okay, so it
+has to match. Okay, so I have to do one,
+two, three, something like that. Okay.
+So just keep in mind that whatever you
+define you know when you use it you got
+have to make it uh compatible. Okay.
+Okay, so this one is good and all but
+we're going to make it even more useful
+especially for function to do
+calculation because you know printing
+things out it's not that useful right we
+want the results back to the main
+program so that we can use it for
+further processing and visualizations
+So we don't want to print but what we
+want is actually return. I want you to
+return your calculation. So instead of
+printing which is kind of useless right
+I want to return a plus b plus c. So
+that would be a more uh useful construct
+for the calcula function to do
+calculation like this. Okay. And again,
+if I were to do add number right now, it
+does not it would it would feel the
+same, right? It just returns it just
+print six right here. But that six is
+actually different because this is six
+because the last fun the last line is
+actually returning a value
+not because it's printing out. So in
+Jupiter whatever you put on the last
+line it will print it out if you return
+the value. But the different is like
+this. If I if this thing is actually
+returning a value, I can capture it in
+another variable. So I can always say
+result,
+right? Resolve equal. So I can do that
+because now the function is actually
+return a number back. So whatever
+returning from this function will get
+adding to the result. So this is a
+different I can capture the results from
+the function. So that's that's what I
+mean by returning type. Okay. And then
+again if I do this then it will stop
+printing out the value because this
+statement does not return anything. But
+I can always just type result you know
+uh at the last line so that you know I
+see whatever it is and again result is
+another variable that I can use later
+on.
+So keep in mind that if I don't return
+anything, actually this one will do
+something too. If I do like this, what
+do you think will happen?
+You should try what will happen if I do
+this. I don't return anything. I just
+print it out. But then I keep all of
+this uh variable similar to what I had
+before. What will happen?
+Okay, it the code will run, right? It
+will run. But now it's different because
+the the the value of the resource is
+different. Let me show you this. If I go
+to the uh view and terminal,
+right, and I go to Jupiter, see this
+one? None.
+See what none is? None is nothing. Okay,
+does it make sense?
+Now my result is nothing. And it might
+even mean if you write a code and your
+result is nothing. I think that's the
+bug in your code. Okay. And that's a
+pretty uh uh easy to easy to uh
+encounter bug though when you uh write
+the function and you forgot to return it
+and then you set it into another
+variable unknowingly this thing will
+become none because it doesn't return
+anything. So something easy to miss.
+Okay. So keep in mind that you had to
+return something. You want to capture
+the value. So I change it back like
+this. If I run it again, this is
+something that I want, right? Okay. So,
+keep in mind,
+okay, so this is good enough, but I'm
+going to step the games up. uh a little
+bit just to make sure that you know how
+the function is usually written in uh in
+a more formal manner. Okay. So let's say
+that I have another function okay called
+describe
+pet. Okay.
+And then uh first of all I would say I
+have pet name and I have pet type. Okay.
+And for just for simplicity sakes I just
+want to print it out. Okay. So print.
+Okay. And then I would say first I want
+to show you uh maybe a good place to
+show you the f string. But from now I'll
+do this. I have a right plus plus
+meaning that you do string concatenate
+right. I have a pet type, right?
+Plus dot.
+Oh, sorry. Name uh name
+plus and then pet name.
+Okay. And then plus and then dot.
+So in a way I'm trying to construct a
+sentence out of the two things that I
+have. Okay. And keep in mind that I have
+to have a space because then if I join
+then uh my pet name and the article will
+have uh will be next to another right
+and again I have to have this space uh
+before and after uh the word name so
+that it's uh it's separated by space.
+Right? So it's a little bit uh
+convoluted I would say but manageable
+for now but I just want to show you that
+it works first. Yeah.
+Okay. So let me use it. So describe pet
+right I'm going to say pet name is going
+to be equal to my dog name Sunny
+&gt;&gt; right and pet tai would be a dog
+something like that. So if I were to run
+this, yeah, I have a dog named Sunny. So
+yeah, works. All right, works.
+Okay. So it works and all but this is
+actually not the way that you I would
+recommend you uh define this function.
+Okay. So if you define a function like
+this then I have to remember that the
+first parameter is going to be the doc
+name the the doc the pit name and the
+second parameter is going to be the
+type. I have to remember that if I were
+to use it incorrectly then what
+happened? You're going to see this. So
+comment this one and I'm going to do
+another one. But then let's say I forgot
+I just say dog first and then sunny.
+Right? And you're going to see right
+away that now my um the output is
+incorrect, right? So I mean this is for
+just two arguments, right? But in the
+real function uh in the library for
+example, there are maybe like 20
+arguments that you have to use and it
+will be impossible to remember the order
+of the argument of the parameter, right?
+So a better way is actually to use the
+keyword argument. Okay. So, let me show
+you this.
+So, instead of typing just regular
+things like this, I can do this. I can
+say that pep type equal
+and I can say pep name equal.
+See this? So, this is another way of
+doing. So, let me just do it. So the way
+that I do not recommend typing this is
+just input the the parameter like this.
+Okay. But I would recommend just putting
+in the name of the argument in here. So
+if I do this then my output is correct
+even though the order of the information
+is actually reversed.
+So actually uh the name of the uh
+keyword arguments has to be the same. So
+uh for example this one this pet name
+and this pet name it has to match right
+again pet type and pet type has to
+match. So, if you were to go back to
+your function and you change it, let's
+say you I don't know, for some reason
+you have s in here, you can see that
+this one doesn't work anymore. Actually,
+this one doesn't. Okay. So, I don't want
+to change it too much. But if you go if
+you change all of this, you have to go
+back here and change it, too. So, that's
+another thing to keep in mind that uh
+all of this name it has to match. Okay.
+Okay. This is good and all, right? But
+what happen if I do this? If I don't do
+all of them, right? Describe pet and
+then pet name equal sunny.
+Okay, I just do one parameter, right?
+What happened? Do that. Okay, so again
+this one kind of uh relates back to what
+we just talked about uh that if the
+function arguments require two things,
+you have to put two parameters in here.
+So right now this one is only one thing.
+If you if you're missing some of the
+parameter then yeah it will throw you an
+error saying that you haven't give them
+enough information. Okay. So this is all
+right but then there are many many
+situations where you don't want user to
+input everything because a lot of things
+are default by design. Okay. So for
+example maybe you know 99 of people in
+the world owns a dog. So then the type
+is mostly just dog right so then you
+don't want user to be typing dog if uh
+if there are just the uh you know like a
+very common uh input right so I can do
+this I can say that pet type equal dog
+so notice the difference here now I put
+the value inside the argument the
+function decoration itself okay and this
+is called the default value meaning that
+even door though the user doesn't tell
+you the type right it it's going to
+default into this doc automatically so
+right now I can run this thing and it
+will use the default value here okay so
+that's that is extremely useful when you
+define a function or maybe not you but
+as the author of the library that you're
+using one function can have tens or 20
+argu arguments, but most of them are
+default. So all you need to do is just
+to use the one that you want. The rest
+just leave it as the default. So make
+your code very very readable. Okay? And
+there is nothing to prevent me from
+override that default. If I happen to
+own a cat, then yes, I can just say pet
+type equal cat. maybe something else
+like uh Mary like see I can override the
+default whenever I want. So this is a
+very uh common pattern when you use the
+library which is if you look at the
+documentation that function will have
+tons of arguments but whatever you're
+using in reality it's just a little bit
+of things that you just want to override
+that's all. Okay so extremely useful um
+pattern to to notice. Okay.
+Okay. So once you uh learn all of this,
+now it's time to uh put things into use
+a little bit. Okay. I want you to try
+and this time I want you to try without
+the AI. So try without the AI first.
+Okay? And see if you can uh if you can
+come up with a way to solve the problem.
+Okay?
+I mean if you use AI, you can just get
+the answer right away. So let's let's
+attempt to do the first thing. So again,
+this is the data. Okay? So uh right now
+if you see all of this character, you
+should you should be able to see that
+it's a collection of some sorts, right?
+But it's the collection uh embedding
+into another collection. All right.
+First of all, the outer collection is
+what?
+If I collapse this, what is this?
+It's a list. See? So the outer
+collection is a list, right? What's
+inside? There are stuffs inside. This is
+another This is one uh item inside the
+list.
+This is another item inside the list.
+It's a
+tpple
+with the parenthesis. So it's the list
+containing a tpple. Okay. But what's go
+inside the tpple? There are
+number string and what about this curly
+braces with key and value pairs?
+dictionary.
+So see this data this data data uh this
+data structure contain list of tpple of
+a bunch of things including dictionary.
+Okay so I mean this is quite overkill
+you know normally you don't have to
+design something like this but for
+practice okay so we're going to we're
+going to use this data and you're going
+to try to manipulate it as follows.
+Okay. So, first can you think of a way
+to write a function to average the
+grades? Okay. I want you to try first
+without the AI. Okay? And then I will
+show you how I would approach it, you
+know, and then after that you can use
+AI. Okay? But try without the AI first.
+What I want you to do is write a
+function that if I do average and then
+the student is the the whole thing the
+list right it can uh it can take sorry
+it's a stu take the student tpple okay
+so the student tpple is this one right
+here this one this is a student tpple
+right here right and then it return the
+average grade so each student has three
+uh courses right math English and
+science
+I want you to average all of this. Okay,
+so the function takes in the student
+tpple.
+Tupple is a parenthesis, the pink
+parenthesis. Okay, and it will average
+the grades of the three courses. Okay,
+attempt first. Okay, you don't have to
+finish it, but attempt first. And the
+most important thing is how you would
+approach it. And I want to show you how
+I would approach it. Right? And then
+after that you can ask AI because it
+already give you the answer. Right? But
+first approach it's the most important.
+Okay.
+Press
+another.
+couple minutes.
+Okay. So normally you know if you if you
+first you know learning you know
+programming and stuff you know there are
+many things that you know it's it's it
+might seem hard to get started right now
+because I seen most of you usually have
+couple lines but haven't uh you know
+come up with kind of like a way to start
+yet right so this is how I would
+approach it because this thing I mean
+this is uh multi-step problems right and
+um there are usually when I tackle this
+type of problem. I'm trying to go for
+the kind of like a the simple puzzle
+pieces, right? So, what's the simplest
+thing that I can do without all of this
+complicated uh constructs first? I think
+function is quite complicated. I'll get
+rid of that right away. Like I don't
+want to start my solution with function
+because I see most of you start with def
+average, right? I I would recommend
+against that because function is
+abstraction. When you want to work on
+your problem, you want to be as explicit
+as possible. You don't want to abstract
+anything. So I recommend not using
+function. And again, if you read it a
+little bit more, then you will see print
+all average grades. That means you are
+trying to loop it too because if you
+want to print everything, usually go
+through the loop. And again, looping is
+also complicated. I would advise again
+starting with loop. So trying to do just
+one thing. So uh break down the problem
+into first I want to calculate the
+average grade of just one student how
+would I do no function no loop if I were
+given just maybe the last guy Tina right
+how would I calculate the average grade
+okay so I want you to try again but this
+time can you start from this
+you just copy this one
+and do this student
+equal that.
+And from here, can you attempt one more
+time with me? Can you calculate the
+average grade of this student for me?
+Forget about function. Forget about
+anything that the that the problem is
+asking. I just want average grade of
+this one person right here.
+How would I do this?
+Okay.
+For example, if I uh give you some hint
+here. So, I think some of you got it
+because some of you tried to do this,
+right? because you notice that wait
+student is a collection right and then
+you want to access some item so maybe we
+can figure it out we can just try it
+like okay what about zero right if I do
+zero I actually have to run you have to
+run the first the first block first okay
+to get the or actually then you have to
+do it okay so if I do student of zero
+wait I get um I get 20 wait oh that's
+the first item right if I do student of
+one then I get the name, right? But if I
+do student of two, what happened? Whoa,
+I get all of this.
+See, I I come to the right place, right?
+I I got the number. So, actually, so
+this one is a bit complicated because
+it's the nested structure. But
+essentially, if you say student with
+index two, what you got out is
+dictionary, right? But I just want the
+number. So then it's the way of
+accessing the value in the dictionary,
+right? As I was mentioning, we don't use
+the indices anymore. We use the key and
+the key is math, English or science. So
+maybe we'll just try with this. Okay.
+And with the key and you know what VS
+Code is even smart enough to suggest
+that these are the key that we can use.
+So yeah, why not do math, right?
+And right away, see, I got 81.
+And now, if you got this, then you can
+work backward, right? Okay, I got the
+first number. How do I get the second
+number? How do I get the third number?
+And now I can calculate the average,
+right?
+Okay. And we don't even talk about
+function yet. We don't care about
+function right now. We just want to get
+the average of one student,
+right? So,
+That's super.
+Okay, let me show you a little bit
+further. Okay, so if I want to get the
+second number, then maybe I can just
+copy this one like this and then I would
+just say English, right? And I would
+just say science,
+right? Ah, so right now I got three
+number, right? And now I can start to uh
+do some averaging, right? Okay, so maybe
+I can do average equal, right? And this
+one.
+H. Let's do this
+words.
+Hey
+It's
+by three.
+All right. So uh without taking too much
+time because we have some stuff to go
+through but see this is how I would
+approach this problem. So I just want to
+uh boil it down to the simplest
+construct that you can have. So the the
+the simplest thing that you can do with
+the average value without like
+completely hard coding it then would be
+something like this. You have student
+two meaning you access that that
+dictionary and then uh three uh
+different courses sum together and then
+divided by three that would be your
+average right okay I got one student
+right now it's time to wrap it up in a
+function right because now the function
+is just the top that has a definition
+and whatever the input that we need and
+the rest just go into the block and
+that's quite easy to do once you have
+this one making this into function it's
+just a matter of get rid of the input on
+top and then make it into the definition
+so so right now I don't need the input
+because the input will go from will come
+from the function okay I don't even need
+to print them out right and actually I
+don't really print this one so actually
+maybe I need to print it but all I need
+to do is just to def right and then
+average grade which I mean I should not
+have the same uh name as this. So I'm
+going to change it back to rest or
+something right and then I want the
+input of me to be student and then the
+rest I'm just do that okay so that would
+be something that I can build off but
+see the beginning the beginning is
+important like how would you boil it
+down to the simplest problem possible
+okay so you'll have more more time to
+practice like this and I think it's
+important for you to not use AI right
+Okay.
+So,
+we can test this one too because now if
+I were to give my student so let me let
+me use this one. Okay. I want this
+student up here down here and I can call
+my function. So, average grade of
+student then I get my average grade now.
+Okay. So, something like this. Okay. And
+then once I get the function to work the
+way that I want, the rest is to make it
+into the loop if I want to print all the
+grades from the student. And this is
+this one I would say that required a
+little bit more thinking. But now you
+get the the building block, right? So if
+I want to loop this thing again, I want
+to make sure that I can access the
+student, right? So, so first I show you
+that if you have a list of stuff is
+iterable, right? So, I can loop through
+everything in this list. Okay, let me
+show you this.
+I can say for right I
+in student. Okay, I think student with
+S, right? Yeah, student with S. Okay.
+Okay. And then when I loop something, I
+usually just try to print them out
+first, you know, just to check if it's
+the the right one or not. So I'm going
+to print I and again if I print print
+it, then yeah, it's a topple of all the
+student, right? So the rest of the
+things that I should do is actually to
+execute this line
+right here.
+Change this to be I. And now I got all
+the grades.
+Okay.
+Yeah. But I I I agree that I mean I've
+been through this a lot. That's why I
+kind of know how to approach the the
+problem like this. But you do have a lot
+of problems to work at. So for uh for
+example with this then you can kind of
+see the the the next one and the one
+after it. Right? So if I have time uh
+which uh I start to not have time I will
+come back to here okay so that you know
+uh how I would approach maybe I'll just
+do another one for you okay but this
+time I'll just show you right away how
+to do it okay so
+the next one is to create a list of
+tpple okay with student ID name and
+average grade for all student again if I
+were to get a list I don't want to get
+the
+I want just just create one thing only
+right if I want to get one tpple okay
+with the student name and student ID and
+average grade and let's say if I were
+given again this guy right here if I got
+one student see I always start with one
+student so one student okay like this
+and I want to create list
+like okay tpple okay
+uh tpple this uh uh student or student
+tpple. How about that? Student tpple,
+right? I want it to be equal to the
+student name, student ID, uh student ID,
+student name, and average grade, right?
+So, the name is here. So, I want to get
+this thing in here. So, I think we've
+been through that before. The second
+item in the tpple can be accessed by
+student of one. Okay, I can even print
+it in here so that I can keep track of
+what it is. Okay, so print student tapo.
+Okay, if I do this first, wait. Yeah, I
+get Tina. Okay, so this is good, right?
+The next thing I want is uh wait, I got
+student ID. So, student of zero, right?
+So, that's the first item.
+Okay, now I got student ID, I got
+student name, but I need to have an
+average grade, right? So the average
+grade is something that we had on top
+because on top we already have the
+function that if you input the student
+it output the average grades right so I
+can just use it so I'm going to do
+average grade okay and then followed by
+the student itself okay and that way oh
+actually I forgot to return yeah this is
+quite important I need to return uh rest
+okay if I don't return I I I cannot do
+this. Okay. So, I have to return it. But
+again, if I can do this, then yeah, this
+is how I would get one thing, right?
+This is just one thing, one tuple,
+right? But then the the instruction was
+saying that I need all the students. So,
+that means that I need to do the same
+thing, but I need to loop it. So, I'm
+going to put this thing into the loop.
+Okay? And that will make things easier
+to to reason about. So in order to loop
+then I don't need this thing anymore but
+sorry actually I'll just do like this
+right I want to loop through the
+student. So again for i
+and I'm going to I'm going to call this
+one student because it makes more sense
+in students. Okay. And inside here I'm
+going to copy this one in here. And
+that's it. I can do it now. So I can
+print
+student
+okay something along that line and then
+I can get the answer. Okay. Um yeah
+which I don't think I don't think I want
+to print this one out. So let's let not
+let's not print it out. Okay. Okay.
+&gt;&gt; Okay. Something like this. Okay. So this
+is part of your homework too. Okay. So
+as you can see in your mango, I put in
+kind of two more examples of something
+like this for you to practice on. Again,
+I mean I cannot enforce you not to use
+AI. So if you use AI, it will print the
+answer out right away and the answer
+will be super super optimized too. Like
+the code will be super nice as you can
+see that the answer uh the this is the
+way that I write it, right? I write it
+like this, right? like this
+like this right um if I use AI actually
+I I already I actually use AI in my uh
+in my solution so let's check it out my
+solution looks like this
+um right here
+Yeah, this is what the AI answer looks
+like. Okay. So, I mean it's super
+optimized and I mean the even the uh
+even the
+this is the one with the um the second
+answer like so I mean for me if I know
+you're that you're a beginner beginner
+and then you give me like this I would
+know that you will use AI like I know it
+but I cannot enforce you right but I
+want you to learn so for your own good
+okay do not use AI just yet try first,
+okay? And I and I and I can I I can
+promise you that you learn a lot, okay?
+So, don't use AI just yet. But if you
+get stuck and you ask AI,
+uh you should try to understand, but
+this one is pretty optimized. I mean,
+it's in your um you can download your my
+solution. So, don't worry. But, you
+know, and again, uh you mean I guess for
+your homework, right? I I I I cannot
+enforce you. Like so if you send me the
+correct answer, I I'm entitled to give
+you the full score. So that's that's
+okay, right? But in your project, if you
+show me your code and it looks like
+this, then I will ask a lot about how
+you would come up with this. So be
+prepared to explain your code, okay? In
+your project, okay? So I I expect you to
+understand it, okay? So do not just copy
+and paste your code and show me it,
+okay? So that that's uh that's my way of
+trying to force you to learn. Okay.
+And see like this is the AI answer for
+the third problem. Like yeah like what
+is this enumerate like if you do see
+this you should try to understand what
+it is. Okay.
+Okay. So, I have half an hour. So, let
+me continue, shall we? Okay. Because I
+have so many things to to I want to
+cover. Okay. All right. So, the next
+stop it would be classes. Okay. This is
+going to be fun.
+Wait, have you learned about classes in
+your Python class?
+&gt;&gt; Yes. Yes. Okay. That's much better.
+Okay. No, no, it's okay. I'll assume you
+don't know about it. But as but this
+thing is very confusing for the first
+time. If it's the second time, I I'm
+sure it's better. Okay.
+Okay. Again, I mentioned to you that
+Python is an object-oriented program.
+That means that everything is a class,
+an object, right? It's not just a piece
+of data. A class or object it's some
+it's an entity that contain other
+things. One of them is action. Action is
+actually a function. Okay. Another thing
+is that object contain data. Okay. It's
+called attribute. Okay. So there are
+many names uh referring to whatever the
+object contain either data or attribute
+or function or action or methods. So
+there are many names and I'll I'll refer
+to them uh you know interchangeably you
+know uh from now on. Okay. So let's say
+uh in the in the object oriented
+programming there are two concepts that
+you need to understand and distinguish
+between the two which is class and
+instance of the class. Okay first thing
+the class. Okay. So the class is like a
+blueprint. Okay, blueprint meaning it's
+a plan for creating something but it's
+not actually that something. It's not
+tangible. It's just a concept. Okay, so
+let me create a class called my class.
+So I'm going to say class my class. And
+the convention is to use the capital
+letter for the name of the class.
+And again it follows by the semi the
+colon. Okay. And if you hit enter, then
+it's indented automatically as usual.
+Okay. And in this class, I am free to
+define whatever this class will
+encapsulate.
+The encapsulation is a concept where you
+define something that contains something
+like action or the data, right? So this
+one I'm gonna contain X.
+Okay? And this X is going to equal to
+five. That's it. That's the most that's
+the simplest blueprint that you can do.
+Okay. And again, this one is not even a
+thing yet. It's not tangible right now.
+Okay. If you want to Woo, that's uh
+that's my clue to quit, but I still have
+time, right? Yes. Okay. I have a couple
+minutes to go. 20 minutes at least.
+Okay. So if I want to get something
+tangible from this blueprint then I have
+to create what's called the instance.
+Okay. So there's a class an instance of
+the class. Okay. And I want to show you
+this again might be might make you
+understand this more clearly. So if I go
+to my uh terminal and then go to uh
+where's my Jupiter terminal? Okay. Let
+let me run this one once. I have to run
+it.
+Yeah. Okay. Notice that if I run this,
+there's nothing happening here, right?
+There's nothing on my variable. It's
+like function. Like when you run the
+function definition, there's nothing
+appearing here. It's not it's not a
+variable. It's not tangible. Okay. But
+what happen if I create an instance of
+the class? Let's say I do this. I come
+back here and I say P1 equal my class.
+But not just this one. I'm going to do
+this when I do the parenthesis. I'm
+saying that I want to in uh create an
+object or an instance of this class.
+Okay. And notice that once I execute
+this block,
+see I got something that I can look at.
+It's tangible. It's an actual variable.
+Okay. And this variable has a particular
+type called my class. Okay.
+So again the type of the variable is
+actually the class definition and
+actually this one apply to even like
+string float list dictionary everything
+in Python come from the class
+definition. Okay.
+Okay. So I might go too far but see
+right now my P1 is a instant of the
+class. So it has to have this thing
+inside because the class encapsulate
+data and action. Okay. So I can always
+access whatever my X is. So if I do P1
+and then I do dot, do you see this?
+VS code is smart enough to know that
+inside P1 there is a data or I should
+say more formally attributes called X.
+Okay. And what would that X be? Right?
+You can try that. If I hit enter, then
+you get five.
+Okay.
+I hope this is expected. Okay, because
+we just defined up there that x equal to
+5. Okay, something like this. Okay, and
+another thing that you can do is I can
+create another instance of the class
+called P2. Let me just do this. I'm just
+doing another block, right? P2, right?
+Equal my class.
+And if I were to run this then you see
+that I get another tangible object
+called P2 right same type. And if I were
+to print or even just type P2 dot then
+again P2 has X. And what would that X
+be?
+You know what what what else can it be
+apart from five? They all have X equal
+to 5. Okay. But check this one out. What
+if I do this P2X=
+10?
+I can do that too. I can reassign X.
+Okay.
+And if I do that and I print P1.X,
+might as well just print P2.x2. Okay.
+What do you think will happen?
+I want you to try first and see if it
+makes sense or not.
+Okay.
+I don't know if you expect this, but you
+get five and 10. Got it. Did it Did it
+Did it make sense or did it not make
+sense? It's like whatever. I don't care.
+This is too late at night. I think
+that's the last one, but never mind.
+Okay. Um the reason that you get five
+and 10 is that whenever you create an
+instance of the class, it owns that
+variable like P1.x that's whatever
+belongs to P1, right? And then when you
+create the P2 object, it has its own X,
+right? It X equal to five, right? So
+when you create both of them, both X
+equal to five. But then when you start
+to reassign or change the variable of P2
+X right that's only local to P2. So P2
+own its own X. When is X change doesn't
+mean that P1.X will change because it
+has separate things because it has its
+own thing. Okay. So that's why you can
+have this kind of occurrence. Okay. So
+it's very nice to uh to program with
+classes because you can define a lot of
+things that your instant would own. For
+example, a model in machine learning
+usually had lots and lots of parameter.
+So each model that you define will have
+its own copy of the parameter and you
+can change one without affecting
+another. It's pretty nice and it works
+for all of the things that you're going
+to do uh all the library that you're
+going to use based on the class
+definition. So you don't create it per
+se but you are going to use it. So uh
+that's why I'm uh telling you right now.
+Okay. Um so another thing is
+constructor. So that's kind of the big
+thing in here. Okay. Uh so right now my
+class is very very uh simple and every
+object that get creating from it will
+get the x that equal to five but that's
+too limiting right I don't want my class
+to always have x equal to 5 I want x to
+be more flexible right so that's the job
+for the constructor okay so the
+constructor is a special function that
+get called when you create that class.
+Okay, so let me show you. It's might
+look a bit complex, but to tell you the
+truth, that's just what it is. Okay, you
+have you just have to know it and that's
+all. Okay, so I'm going to create
+another class called person. Okay,
+okay, but this time I don't want to do
+so let's say person will have name and
+age, right? If I were to do this name
+equal to Tom, then that means that every
+person that I ever created from now on
+will get the same name, which is kind of
+bonkers, right? So I want person to be
+more flexible. So I want a constructor.
+A constructor is a function that has a
+specific name called underscore in it.
+Underscore
+like that. That's that's required. Okay.
+So don't ask. It's called the magic
+function. Okay, there are many type of
+magic functions in here. One of them
+it's a constructor. Okay, in here you
+are getting one special argument called
+self.
+And I'm not sure about you, but when I
+first learned about class, the self
+concept is one of the most confusing
+confusing thing ever
+as I as I as far as I remember. I don't
+know if it's for you or not, but let me
+try to explain what self is. Okay. Wow,
+that's dramatic. Okay, self is whatever
+that new object is. Remember this is the
+definition, right? Definition is used to
+create a tangible object.
+When you call this function, right, you
+get access to the newly created object
+and you can do whatever with it. That's
+the job for the constructor.
+And by me and and what I mean by doing
+whatever is to set whatever the value
+that you want. Okay. So after the self
+okay I'm going to say that I want name
+and I want age. But keep in mind that
+whatever whatever I put in here after
+the cell this one is going to come from
+outside. Okay. So this is very useful
+because I can set this thing from
+outside. Okay. Okay. So in here uh this
+is very very typical. It might looks
+weird but all you have to do is just do
+it. Okay. So I'm going to say the newly
+object called self like newly created
+object dot the attribute of the data
+called name is going to be equal to
+name. Okay which is super confusing
+right? And also the self which is a
+newly created object is going to be
+equal to h. Wow. What what is this?
+Okay. Let me let me explain. Okay. First
+this function gives you access to the
+newly created object. Okay. And you are
+setting that object attribute or data or
+X from the previous uh I guess
+equivalent to that X from the previous
+example self.name is called we each
+person is going to have attribute called
+name and age. Okay. But then that value
+is going to be equal to whatever this
+is. Okay. This is the same thing and
+this is the same thing. Okay, it's
+confusing because it's spelled the same
+but actually there are different things.
+Okay, so the red one is the the notation
+for that particular data. So it's called
+attributes. Okay, it's like X from the
+previous example. But this one on the
+right, this is the actual value like
+five like 10. So this one come from
+outside. Okay. So with this contract
+each person will get his own name and
+age that you can set from outside. Okay.
+Again you don't need to create your own
+class in this class class. Okay. But
+it's good to know where it comes from.
+Okay. So that when you call that
+constructor call that class you know
+what you're doing. That's all. That's
+all. I hope you uh you're aware. That's
+all. Okay. So let's do this. All right.
+So once I create the person and I can
+start sorry when I create the
+construction for the person sorry class
+but a rule for the person I can do the
+instance of this class. So I'm going to
+say per P1 equal person. Okay. But this
+time I cannot just do this because if I
+do this I will get error. See, it's
+going to say that wait. Okay, I need to
+run this one. Run and then run this.
+Okay, it will say that right now I'm
+missing a name and age, right? And
+that's exactly what I do here because
+I'm saying that if I want to create a
+new person, I need this information from
+outside. But then when I actually
+creating that, I didn't give them
+anything. So I need to input two things
+from out uh so that it can do its job.
+Okay. So I need to do name which is Tom.
+Okay. And age is 30. Okay. And now I can
+do this. And then once I do this then
+the cool thing is that P1 dot now you
+can see that the VS code is smart enough
+to know that there are two information
+or attributes uh relating to this object
+and I can access it however I want.
+Right? I can do P1.h I can print. Okay.
+P1.8. H I can print P1 name. Okay, I can
+do that, right? And I can even create
+another person with different
+information like Sara age 20. I can
+print P2.name
+P print. Okay, P2. Okay, I can get its
+own, you know, information.
+And I can even change things
+independently, right? I can change the n
+the age of Sara
+to be 100. And then if I print P1.h and
+I print P1
+dot P2.h then again each person get his
+own uh data basically get his own
+personal information and I can change
+one without affecting the other too.
+Okay. So that's that's uh that's
+basically what you're doing afterward
+when you start using the library. Okay.
+Unknowingly. Oh yeah. Unknowingly.
+I know.
+Okay, I have seven minutes. Okay, I can
+go through one more concept which is
+called methods. Okay, and that's going
+to tie into whatever we learned at the
+beginning hopefully. Okay. So in
+addition to uh the data which is called
+the attributes person or class can have
+action. Okay. We talk about action a lot
+right? Class can have action. Okay. So
+let's do some action.
+Okay. So in here uh let's say method.
+Okay. So I'm going to copy. Let me just
+copy because take some time to write.
+Okay. So I'm going to copy it here.
+Okay. So again the same person class
+right but this time I want person to be
+able to do some action and exactly what
+that action is is a function so I'm
+going to say def right but now I have
+another function called my fun okay fine
+my fun okay I think I I want to change
+it to say hello I think makes more sense
+okay in my example I have something else
+so okay Again action is function. So
+this function I want this person to be
+able to say hello right and again this
+one I also get a special access to self
+again. Okay I can do self in here. Okay.
+Okay. And it's kind of it's kind of
+weird but all the function that you
+define in the class will get access to
+the self keyword. And self is actually
+the uh the access to its own object.
+Right? And the the reason that I that I
+want this one is this. I will show you
+this. Okay. So if I want to say hello
+then I want to do this print, right? I
+will say hello, right? But then I want
+to say my name too, right? If I if I
+want to say hello, my name is Tom,
+right? And let's say the person is going
+to be named Tom and I hardcode this like
+hello my name is Tom, right? You can
+imagine that like all the person that
+you're going to create afterward is
+going to say the same thing which is
+wrong, right? Like each person has his
+own name. So this is where the self
+keyword becomes useful because each
+person has his own name, right? So I
+want to access the person's name and I
+can access through the self keyword. So
+that self actually points it back to
+that particular object. So I can access
+that object's attributes. Okay. So I can
+say like my name is but now I want to do
+this plus self dot name and you can you
+can be sure that whatever that name is
+it's going to be the same as this one
+which come from this one where we put it
+in when we construct that person okay
+and with this construct it's pretty cool
+right you can see this I can say P3
+equal to person I want to create name
+equal to Tom and then uh age 30 whatever
+but then I want to do P4 equal person
+Sara right and then I want to do 20
+right and now if I do P3 dot say hello
+remember this
+this is very similar to what I say in
+the beginning where I was telling you
+that each object has an action right
+list can you you can do dot append
+dictionary can do dot item
+This is exactly the same thing. P3 can
+say hello exactly because we already did
+it in the class. And that's what Python
+do behind the scene. Same thing. Okay.
+So I can say P V P V P V P V P V P V P V
+P V P V P V P V P V P V P V P V P V P V
+P V P V P V P3 say hello P4 say hello
+and now each person is going to say his
+own thing like that. Okay.
+Okay. This is kind of fast. So next time
+I'll revisit this concept again. Okay.
+Thank you. But don't forget to do the
+homework. And I realize that the
+homework might be a bit too much. So I
+will reduce the amount. So stay tuned.
+Okay. So right now I think it might be
+too much for you guys. So I'll cut cut
+down half of it. So you you just need to
+do half of it because if I give you too
+much, you're going to do AI anyway. So
+might as well just give you just enough.
+But I want you to do it on your own.
+That's my take on it. Okay. See you
+after the midterm. Okay. Good luck with
+the midterm. And the midterm does not
+include my stuff. Only include Ajan
+stuff. I think she might have told you
+this, but my stuff will not be in the
+midterm. Okay. So, have fun and good
+luck. Okay.
+Okay guys, we need

@@ -1,0 +1,582 @@
+Okay. So, uh before we go, uh I'd like
+to uh pro uh progress a little bit
+further on the things that we left off
+last week, which is the uh processing
+with Panda. So, as much as we can, you
+know, I don't want to take it take too
+long. Okay. So, we're going to go back
+to uh I guess the data processing, which
+is where is it?
+I cannot find it anymore. So, that's
+okay. If I cannot find, I'll just
+download it again.
+Okay. Uh if I were to go back to my uh
+leave this one. Leave. Leave. Okay. So,
+we're still here. Okay. So, this is our
+big topic, right? So, maybe I'll just
+download the code one more time. So, if
+you don't have the code, just download
+it. Okay. You can look through the
+solutions. I'm just going to do both.
+this one
+and I'm going to do this one. Oh,
+actually I opened the wrong folder.
+That's why. Okay. Yeah, I always confuse
+the this two folders. Okay. So again,
+what we are doing right now, right now
+it's this one where we have, you know,
+all the uh the panda stuff. Okay.
+Okay. Right here. So, make sure you cut
+this one open.
+And we're doing the merge data. Got it.
+Got it.
+data processing with Panda. Yeah, this
+one we're uh here.
+Oh, not this one. Over here.
+Oh.
+Oh, not this one. Okay. I always confuse
+Okay. So, we're here.
+&gt;&gt; [clears throat]
+&gt;&gt; Okay.
+Pack four. Okay. Whatever.
+&gt;&gt; Okay. English, please.
+&gt;&gt; Oh,
+&gt;&gt; right here.
+&gt;&gt; Right here. Right. You just download
+again.
+So last time we went to topic five. So I
+need topic six. Today we're going to go
+to topics number six.
+&gt;&gt; I thought you extract everything. Right.
+Did you
+can just do it again. Just extract it
+again. Right. This one solution. You can
+just look through the solution.
+&gt;&gt; Okay. So download this file. Extract.
+And then uh just go through the example
+with me.
+Okay. All right. So, I'm going to keep
+going. Okay. Due to the interest of
+time.
+Okay. 30 minutes should be fine.
+[clears throat] Okay. So this one it's a
+topic that I really think that is quite
+useful because as I was telling you that
+merging data it's something that we have
+to do a lot once we get to go to once we
+have more than one Excel files or
+spreadsheets. Merging data is always a
+pain and you have to do it with Excel.
+It's going to be VLOOKUP. I'll show you
+how how to do it in Excel too. Okay. So,
+first let me uh uh start with the uh uh
+toy data right here. So, I'm gonna run
+actually run the first cell. Okay.
+And see if I can uh import panda. Okay.
+And right here we're going to have the
+data. Okay. So, usually you don't have d
+you don't start with data like this.
+Usually, you read it from the
+spreadsheet file. But actually, I'm
+going to do backwards. So I'm going to
+create it first and then I'm going to
+write it into the Excel file. Okay. So
+right now this is uh these are the the
+tables. Okay. And then I'm going to save
+it to Excel. Okay. So I'm going to do it
+backward. Okay. So because I want to
+show you how it's done in Excel and how
+it's done in Python. Okay. Uh keep in
+mind that this method is actually a
+little bit more advanced than usual. So
+usually you just do Excel, right? But
+now this is a way for you to create
+multiple sheets in one file. So uh so
+it's a bit more uh complicated because
+we need to open the file first and then
+write the sheets and then close the
+files later. So that's why we have like
+a little bit more syntax. Okay, but uh
+this is not the point in this exercise.
+But just want to let you know that you
+can write data in multiple sheets, no
+problem. Okay. So, if I uh open my
+photos again, you should see merge raw
+and see what it looks like.
+There you go. As you can see that there
+are multiple sheets in here, which is
+kind of neat, right? So, I can do that.
+So, uh let me just make it bigger. Okay.
+Like that.
+Okay. Actually what I want I want to
+save into a new a new a new name because
+I want to make sure that this one don't
+get so two or something like that. Okay.
+So uh so first of all when you want to
+join data there are many ways. Uh a very
+first way that you want to do maybe you
+are you might want to do this. So I have
+data number one which has subject first
+name and last name. Right? Check out my
+data number two. I have subject, first
+name, and last name. Right? So maybe I
+want to do this.
+There you go. Right. I want to just put
+them just on top of one another. You can
+join them like this. Okay. If you want
+to join them like this in Excel or in in
+Python, all you need to do is just one
+command. Okay. So I'm going to do it's
+called concatenate. Okay. So it's going
+to be PD, which is the panda concat.
+Okay.
+And if you want to concat things then
+you you need to give something in a
+list. Okay. So I'm going to do list.
+Okay. And right here I'm going to have
+data one which is my first table and
+then data two which is my second table.
+And that's it. I got the data that look
+just like the one I had in Excel.
+Okay. Like that. Same thing.
+Okay. So PD concat. Okay, let me show
+you my uh Okay, like here. So,
+pd.concat. Okay, but then make sure that
+your data is in a list
+and this one is going to join uh in
+terms of like the column directions
+basically.
+So, for those who did this,
+what happened if I do this?
+You can try this one real quick. Right.
+I want to I have the same copy, but I
+join them more than once. Okay. If I run
+it, it's longer. There it is.
+Okay. I don't know why I want to do
+this, but it's possible. So, you can
+just keep joining things. Okay.
+Okay. So in Excel once you join the data
+right your um your index automatically
+get uh I guess incremental right as when
+I say index I mean row index right this
+number that I highlighted it doesn't
+change like it has to keep like this
+right but in panda it doesn't work like
+this if I have my data that has index
+with uh zero to four right when I join
+with the the data you can imagine that
+you can see right away that I have
+duplicate index because both data have
+the same indices okay this is not a
+problem because we can always just reset
+it because again this one it just it's
+just a numeric right I just want to
+increment it so what I can do is first I
+think I need to keep it so I'm going to
+say all data
+all white all data data equal. That
+means that I keep uh the join results in
+my uh variables, right? And then I can
+do all data dot reset index. So this
+this is going to reset uh whatever this
+index column to be uh incrementing one
+more time. As you can see that right now
+my index is incrementing. Okay. But you
+can see something uh a bit uh strange
+because right now I have new column
+called index. Okay. And panda is very
+very specific about not deleting your
+data. Okay. So it's treating your index
+as a valid data. So it was like you know
+what if you don't tell me to delete this
+I I will not delete this because it
+might be useful to you. So when I reset
+index, it's gonna copy this column into
+your data and then name it index because
+it just you know maybe you want the old
+index. Okay, so that's what is happening
+right here. You have a new column called
+index and this is your old index data.
+Okay, but if I don't want it anymore or
+it doesn't really matter then I can say
+drop equal to true. that means that I
+don't care about the old index indices.
+Okay. And right now you can see that I
+don't have that index columns anymore.
+Okay. So this is uh my usually
+recommended methods. Okay. And if you
+just want to reset the index then maybe
+you can just simply just replace the
+data. So I'm say all data. So again do
+the assignment so that I don't really
+care about what my index is right just
+want to reset it. So if I do this then
+my data is uh uh re rewritten. Okay.
+Okay. Very uh very straightforward,
+right? So what happen if I want to do
+this? I can do that too. How about how
+about this? Okay. Remember I have data
+one and data two, right? I can do this
+too.
+I don't know why I would want to do
+this, but I can join the other
+directions too. Okay, actually it
+doesn't work like this. It's going to
+work like um let's try it. Let's try it.
+But you can choose the direction of
+joining. Okay, I don't remember the top
+of my head what it's going to look like,
+but let's see. So, PD concat, right?
+Again I want to do the list of data 1
+and data 2 but I want to do x is equal
+to one. Okay so x is equal to one is the
+other directions. Okay. Yeah that's what
+it is. It's kind of weird right? You can
+do that too. And then you can see that
+the name of the column is actually uh
+duplicates. Yeah you should fix it. But
+it's it's not uh uncom I mean it's
+possible to do something like this.
+Okay. I mean, if it's uh if it's a
+different column, then maybe it makes
+sense, right? You want just want to
+join. But then usually that's not how
+you join because the order matters,
+right? Sometime you don't your data
+might not be the same order. If you join
+it like this, it's just going to kind of
+paste it into one another. So, it's
+typically not something that I do. Okay.
+Okay. But um the a more common way is
+actually to join the data but keeping
+some of the uh with some of the
+reference column. Okay. Uh let me show
+you this one. Okay. There are many ways
+for you to join. Okay. And whatever this
+thing the intersection area is the
+column that has the same data. It's
+called the uh reference columns. Okay.
+So for example, if I look at my data, so
+maybe not this one anymore, right? I
+have subject ID, first name, and last
+name, right? But check out my last data,
+data three. Let me just copy it over
+here, and you'll see what happened.
+Okay, so this is my data number three.
+Okay, it has the same basically the same
+name, right? It actually the name
+doesn't matter. It it can have different
+name, but it has the same type of data.
+Remember, right? So, if I have the same
+subject ID, then I might want to relate
+what the test ID is. That's how you
+would typically join the data with some
+of the intersecting or reference column
+like this. Okay. So what I want to do is
+I want to do this right let let's do it
+by hand first okay so uh I need I need
+some space can I have some space please
+okay so I want uh subject I want test
+IDs in here right
+okay so keep in mind that this one has
+to be I mean I want I want this column
+to join here right but I don't want to
+just copy like this this would be wrong.
+Like you don't want to do this because
+you need to go back into the the subject
+ID first. So this is one, this is one.
+Uh so this one is going to be 11 like
+that, right? And again, you can see what
+I do. Two and two. So this one 12,
+right? And again, because it's the same
+order. So 13, 14. But check this one
+out.
+This is five, but there's no fives in
+here.
+What would you do?
+Okay. And what would you do is
+determined by the type of join.
+Okay. So, usually if you have the
+perfect column one to one mapping, it
+doesn't really matter which type it is.
+It will be the same results. But once
+you start to have one to many or missing
+then this choice of joining will matter
+in the results that you have. Okay. So
+that's why I'm telling you this one
+because the name is actually used
+throughout uh many many context like
+joining the database in here even in
+like PowerBI the join type matters.
+Okay.
+All right. So, let's uh let's do
+something. Uh first, let's do inner
+join. This guy right here. Okay. When
+you do the inner join, what you want is
+I will only pick the subject. Okay. Let
+me delete this one.
+I will only pick the subject that
+intersects. The rest I don't I don't I
+don't care. Okay. So, right now the
+subject ID that intersect is okay. one
+to four, right?
+Okay, this one and this one does not
+intersect. So, I just ignore it. Okay,
+so my results is I'm going to first just
+use the subject ID that intersect both
+of the table. So, I will just I will
+only need this four. Okay, because this
+one I don't I don't I don't I'm ignoring
+it because there's no matching over
+here. Okay. And then I will match only
+the one that I have in here which is
+going to be uh test ID.
+Okay. And then you know the rest is
+going to be like that.
+This is how you do inner join. So inner
+join will guarantee that you don't have
+missing data because you don't have the
+missing link but you might you will have
+potentially less number of rows in your
+joint. Okay. Let's see if I can do this
+join in Python. Okay.
+And usually it's just one line for
+everything that we do. Okay. So I'm
+going to do uh PD dot merge. Okay. So
+merge is like joining data. Okay. What
+are we merging? We are merging data one
+and data three. Okay. Data one and data
+three. Okay. And there will be an
+argument called on. Okay. So on is the
+columns that you want it to uh the
+reference column basically. So this one
+will be the subject ID. Okay.
+The column that I'm trying to match them
+uh together. Okay. And then this is
+where you specify the type how equal
+inner. Okay. So that is the inner joint.
+Okay, like that. And if I just run this
+one, you'll see right away that I only
+have one to four as we discussed
+earlier.
+Okay, there are another syntax that I
+actually like even more. This one is a
+little bit more is a little bit more
+verbose. This one better. So I want to
+do data one dot merge with data three
+and the rest the same.
+Okay. So, I actually prefer this data
+this uh type of syntax because I don't
+know it just it looks cleaner to me.
+Although it's the same thing. Okay. But
+I just but at this one I like it because
+I always start with the one that I want
+and the other one is the additional
+appendix basically. So I mean this one
+makes sense to me although it's the same
+thing. It's the order right? So
+it's up to you. Okay.
+Okay. So how about left join? Okay.
+There are other ways for me to do. So
+this one as I was telling you that it's
+uh it's actually removing my data,
+right? So left join is like this. I will
+keep the say let's say when you say left
+joy you have to have uh the the the
+specification so this one is your left
+this one is your right so if you do left
+join meaning that this one the same I
+will take whatever my reference column
+all of it doesn't matter if it has the
+match or not okay and again I have to
+take this one too because once I have
+the row index so I'm taking all of my
+left table right and I'm matching the
+one on the right into the left one.
+Okay. So again, as I was telling you
+that 1 2 3 4 is matching. So I have this
+one with me with the test ID, right? But
+what happen if I don't have the match?
+It's going to be blank. Okay. So left
+join preserve the number of uh entries
+in the reference column. Doesn't matter
+if you don't have the match. If you
+don't have the match, you have missing
+data. This is actually what I did in uh
+the sales and customer. I do left join
+because I don't want to lose the the
+sales uh data, right? Doesn't matter if
+customer doesn't join. I want the sales
+data to have all the rows. Okay. So, uh
+let's let's do the left join in Panda,
+shall we? Again, I'm going to do data
+one. I'm I like the second syntax uh
+better. So I'm do dot merge and then I'm
+going to do data three on equal
+okay uh subject ID right and then how is
+equal left
+that's uh that's the specification in
+here
+like that okay if I run it you will see
+that there is nan in here
+you
+So you I for me left join is something I
+use all the time. My go-to join is left
+join. Usually when I join I don't want
+uh I don't want the the the algorithm to
+delete data for me. I usually I want
+left join because I do want to preserve
+something on the left. And if I have n
+I'll deal with it later. that that's my
+approach. I don't like uh the the row
+being deleted without my I guess my uh
+consideration.
+Okay.
+All right. So, what about right join?
+Actually, let me just show you. So,
+we've been to inner and left, right?
+What about right? Right is just the same
+thing, but you do you start with your
+right table first. Okay. So, if I wanted
+to write join, it's almost like I'm
+starting with uh wait, no, not here. I'm
+starting with this one first. So, I'm
+almost like copying this one like this.
+Yeah, maybe maybe I'll do it here. Yeah.
+And then I'm matching this one. So, I I
+want to do first name and last name
+first. Okay. And then I'm matching one,
+two, three, four with one, two, three,
+four. Okay. So, I'm going to have this
+guy here. Yeah. But then I don't have
+six with me, right? So I'm just going to
+leave it blank. So what you should have
+when you do right join is you're going
+to have one, two, three, and six. You
+don't have five. Okay, that's it. It's
+just uh it's just opposite directions
+basically. Okay, so let me do that in
+Python real quick. Okay, so I'm going to
+do data one dot merge data three. Okay.
+And then uh on equal subject ID how
+equal right.
+There you go.
+But then it's actually preserving the uh
+the column order a little bit. But that
+that's it. You can see that it's uh it's
+na end in here.
+Doesn't matter.
+Okay. And we uh we cover right joint.
+Right. The last one is outer.
+So outer is like the greediest way.
+Okay. So when you do outer meaning that
+you are taking all of the things that
+possible like this one. Okay. We have
+this one. Sure that's fine. But then
+actually we do have extra, right? So I
+want to have make sure that I have extra
+in here. So it's almost like we don't
+want to delete anything. So if we don't
+have if we have extra, we just put it
+here too. Okay. So what happened is uh
+the first four is going to be the match.
+So the first four will have the test ID
+like this.
+But then for actually the first four,
+right? But then for ID number five, you
+only have first name and last name, you
+don't have the test ID because there's
+no match. It's okay. Just leave it
+blank. And again, if you have for then
+for the subject ID six, you only have
+the test ID, but you don't have the
+name. So, as you can imagine, it's
+almost like the combination of
+everything that we did, right? So, this
+one sometimes I use it too if I care
+about whatever this is, you know? But
+usually what you do when you join is
+that you usually you have something you
+care and you have like a appendix of
+something you don't care right it's as
+long as it's matching that's fine. So
+usually left join is when I use the
+most. Okay let's see if I have left I
+can do the same thing in Python.
+Okay.
+So uh data 1 dot merge
+data three on equal subject id
+and then how equal
+it's going to be outer
+and there you go. You can see that there
+are two places where uh it cannot join
+right but it's going to leave data blank
+like this.
+Rest
+in peace.
+I do.
+Okay. So, and lastly, I should show you
+how to do it in in Excel, right? Maybe
+you need to use it at some point, right?
+So, let me show you how to join in Excel
+just for a kick before we go. Okay. So,
+usually in Excel, I don't know how to do
+outer join. I usually I do left join.
+Okay. So, if I want to do this, I want
+to do we look up. I don't know if you
+have ever used this one or not. Okay.
+So, we look up inside it's going to say
+what value am I looking at? So, subject
+value, subject ID, reference column,
+right? And then what table do I need? I
+need this table. Okay. And then actually
+this table has to be constant. So I'm
+going to do all the uh dollar sign in
+here. And then I want to do and what uh
+column do I need to input uh as the the
+extra information? I will say it's going
+to be two. Okay, two meaning that it's
+the second column that I need. Okay, and
+then it's going to say uh false.
+Okay, false meaning that it will only do
+exact match. And there you go.
+Okay, so if you do we look up in Excel,
+that's all I that's all I know. I only
+know we look up. It's going to only do
+left joint for you. I don't know how to
+do outer join in Excel. Actually, I do
+not know. And I don't even know how to
+do inner join in Excel because you do
+inner join this row has to go away. I
+don't know how to make it go away. So as
+you can see that it's pretty limited.
+And the thing that I always hate a lot
+is imagine that if my table is large
+like if this is large I have to do that
+drag all the way right and if I were to
+forget this dollar sign it's going to be
+it's going to be uh problematic. Let's
+let me show you if I forget the dollar
+sign and I usually forgot you know
+usually I do this. Okay. And if I were
+to drag it up, right, you'll see that
+it's actually wrong. And why it's wrong?
+Wait. Uh, hold on.
+I for I I'll do the I'll forget the
+dollar sign one more time.
+Okay. And if I do this, it's actually
+wrong. It's actually right, but should
+be wrong. Right. Hold on. If I do this.
+Yeah. Check this one out. Right. If I
+move down, my tables actually move down,
+which is pretty which is wrong, but it
+it just happened to be uh okay in this
+case, but I forgot this all the time.
+So, I really really hate VLOOKUP for
+obvious reason. Okay. So, Python is your
+friend for this. Okay. All right. Thank
+you for staying with me. See you next
+week uh online. Okay. Next week's going
+to be online. Sorry, guys. I'm not in
+town. Okay. See you. Thank you.
+This is weird. So weird.

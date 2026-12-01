@@ -1,0 +1,342 @@
+Hello. Uh, in this video I would like to
+show you how to install Python in Mac.
+Okay. So, we're going to go to our
+beautiful website called cmu.toid68.
+Okay. And in here uh I have uh revised
+the instruction from Mac. Okay. So,
+first of all, we're going to install
+something called brew. So, Brew is the
+package manager for Mac. Uh, and this
+one you have to do it through the
+terminal. Okay. So, I'm going to search
+for terminal.
+Okay. And this is what it looks like.
+Okay. Do not be scared. Okay. It's not
+that hard. Okay. So, first I'm going to
+Okay. Uh, make it bigger. And I'm going
+to copy this command. Okay. And simply
+just paste it in here and enter. And I'm
+going to type in my password PD.
+Okay. And
+uh and enter one more time to install.
+Okay. Done. Okay. So, right off the bat,
+um, if you can do this, if you can type
+brew, okay, B rew.
+And it doesn't yell at you. So, right
+now, this one, it works for me because I
+already configured this one. But if it's
+uh if it's like this, then actually,
+you're good to go. Okay. You can you can
+skip uh number two. Okay. But if you
+happen to type B rew and it does not
+work, okay, it yells at you like no uh
+command doesn't understand what it is,
+then you need to add brew to your path.
+Okay, so check check this with me. Okay,
+so normally if I test with a newer Mac
+laptop, usually the first command works.
+Okay, the first command, if you copy the
+first command and type it in and you
+paste it in here, uh, usually it works.
+It doesn't yell at you. But right now,
+it's actually yelled at me saying that I
+don't have this directory. And the
+reason is that I'm using quite an old
+Mac. This is one, this one is five like
+five years ago. So, it's too old. It's
+using the old system. So, for me, I got
+to test with this. This one will work
+for me. Okay. So, the second line, let
+me show you this.
+See, it works for me. No uh no error
+message. Okay. So, if the first line
+works for you, you're going to copy this
+one over here. Okay. But for me, I need
+to copy this one because this one works
+for me. Okay. So, it depends on which
+one you are used. Like I'm sure I'm sure
+the newer Mac uh this one is for you,
+but for me it's going to be this one.
+So, I'm going to copy. Okay. And I'm
+going to paste it. And then I hit enter.
+Uh but I don't want to hit enter right
+now because I already did. So I don't
+want to create uh duplicates in my
+settings. Okay. So I'm going to just do
+Ctrl C just to cancel. But for you, you
+should enter. Okay. And uh you can
+confirm with me by using this command
+less. Okay. So this one's going to
+confirm that you have something that
+looks like evol uh something in here in
+your uh Z profile. So that's kind of
+like your configuration for the
+terminal. Okay. So let me show you this.
+If I type this less uh zprofile
+uh see this line
+actually I don't have that line. So
+maybe I delete it just for you guys. So
+let me just do that because I remember
+now I actually delete it so that I can
+show you for real. So I'm going to show
+you for real this time. Do that. Okay.
+And now if I do this command again, you
+can see that I have this one in my Z
+profile. So this is good. Okay. So this
+one means that you already have this
+line in your uh configuration. So every
+time you load the terminal, you're going
+to have brew available. Okay. And if you
+want to exit this, you have to use Q. So
+Q is the exit to the normal terminal.
+Okay. So once you're done, you can close
+the terminal and then just open the new
+shell like this.
+And then if everything goes according to
+plan, you will be able to type brew
+like this and then it will not yell at
+you. Okay. Uh I have test with a couple
+Macs already. So I'm pretty sure this
+one would work. Uh if it doesn't work,
+can you let me know so that I will make
+this uh guide even more uh robust. Okay.
+So once you're done then we're going to
+install uh UV. So UV is the Python
+package manager. Okay, let's do that.
+Okay, I already installed it. That's why
+it's not installed it for me. Okay, so
+good to go. Uh next up, we're going to
+install Python. So I choose 3.12 for you
+because I have tested and then it looks
+good. Okay, so let's do it.
+Okay, so here's the thing. Okay, I have
+test this command in the newer Mac. It
+works. But for me, it does not work
+because I need permission. I have
+permission error. Okay, so if you have
+permission error like I do, then you
+need to do this command instead. Uh
+you're going to append the command with
+sudo, which mean you are the root the
+administrators. Okay, so I'm going to
+use the pseudo option like that and I
+have to type my password. Okay, the
+newer Max doesn't seem to have this
+error. Okay, that's it. See, I have
+Python 3.12 in me. Okay, and I have
+another thing I need to do because it
+was saying that wait, this path in
+particular is not in my path. Okay, so
+this warning saying that if you uh if
+you don't take care of this, then you're
+not going to be able to use Python 3.12.
+So, we don't want that. Okay. So, we're
+going to add this thing to your path.
+Okay. This this particular uh line to
+your path, which I mean if you if you
+don't have to use pseudo right here,
+then you don't need to do anything. So,
+only if you get this warning. Okay. So,
+what I'm what I'm going to do is I'm
+going to prepare my command a little
+bit. So, this one. Okay. This one is the
+command that I want, but I need to use
+my path. Okay. So, I'm going to copy and
+then I want to use uh notepad. Okay, let
+me see if I can find it or just
+something temporary for me to work at.
+So, I'm just going to paste it here.
+Okay, so I want to change this this
+thing right here. So, your new path. So,
+this one needs to be uh the one that is
+suggested here. So, I'm going to copy
+this thing. Okay, copy. And then I'm
+going to paste it in here so that I can
+have uh the new path. So, like that.
+Like that. Okay. Uh, and then I'm going
+to copy the whole thing. Okay. Or maybe
+I should find like a notepad or
+something so that it's uh it's clear to
+to look at. Okay. Let me let me let me
+try one more time. Sorry. Uh, is there
+like a notepad in here? Notes. Maybe
+notes works. Yay. Notes works. Okay.
+Continue. Sorry, guys. Okay. I I just
+need some notes. I don't need to be
+doesn't need to be complicated. Okay.
+Ah, let's try again. So, I'm going to
+I'm going to use this one. This line.
+Okay.
+And there you go. Can I do that? Okay.
+And can I make it bigger?
+Nope. Okay. Thank you, note, for making
+my life very nice. Okay. Zoom in. Oh,
+okay. I can zoom in. So, uh chip dot.
+Ah, okay. So that that that works much
+better than I uh this is what I want.
+Okay. Ah okay. So it's a bit long. Okay.
+Uh can I make it okay? Let me just zoom
+out a little bit.
+Ah okay. So the part the things that I
+want to change is actually this guy
+here. So notice that the the thing Oh,
+sorry. This one here. So notice that
+it's after the colon until the the the
+quotation. Okay. So you're a new pad. So
+that's one. This is what I want, right?
+So I'm going to copy this thing again.
+There you go. And let me just paste it
+in here. Okay. So this one, okay, goes
+in from colon to the quotation. Paste it
+in here. And the whole thing. Copy.
+Paste it back.
+There you go. And after all of this, if
+I do this
+less again. So I'm going to check if if
+that line is actually in my C profile or
+not. So I'm going to do that. And here
+you go. I got the line in my Z profile.
+So I'm good to go. Okay. I can hit to to
+exit. Okay. Again, I don't have to do
+this with the newer Mac, but for this
+particular older one, it's uh I I guess
+I have to do it. Okay. Uh the rest
+should be the same as far as as I'm
+concerned. So we're going to create the
+virtual environments. Okay. So I'm going
+to go here and do that. Okay. And this
+one is probably going to say that I
+already have it. Do you want to replace
+it? Yes, I want to replace it. Okay. Got
+it. Next up, I'm going to activate that
+environment. So source that thing. There
+you go. Okay. And after that the fun
+part this is where you install all the
+packages. Okay. So copy paste and you
+should see lots of you know uh progress
+bar and that's is where things got
+installed.
+Okay, see done. Okay, so this is uh I
+guess the hardest part. The rest is
+going to be easier because next up we're
+going to install VS Code. Okay, if you
+have RU in your computer, then install
+VS Code is simply just a matter of copy
+this line, paste into your uh your
+terminal and you're done.
+But if you want to uh go to the website
+VS code and then download the uh like
+what is called the image file and then
+drag to your application folder. Uh, so
+that's fine too.
+Okay, I need to uh type in my password
+one more time.
+Okay, I'm done. Okay. So, I'm going to
+open VS Code. I should be able to do it.
+Yes.
+Uh code
+code
+visual
+studio code. Yes. Okay.
+Open.
+All right. It's coming up. That's good.
+Okay. So the next thing once we got VS4
+open, we want to install extensions.
+Okay. Python will be the first one we're
+going to do. So when I go to this and
+search for Python.
+Okay. My Mac is uh struggling to to keep
+up with all of these new things. Okay.
+Python. Uh one 200 millions download.
+That should be the one we want.
+Okay, done. Next up, Python
+environments. And I just noticed that
+Python and and Python environments comes
+together. So, you don't need to do it uh
+again. Next up, Python indent. Let's go.
+Python indent
+there. So, this one's good. 16 millions
+download. It's not bad. Trust the
+publisher.
+Okay. Next up, Jupiter. This one is
+quite important. Okay. Jupiter.
+There you go. 100 millions download.
+That sounds about That sounds about
+right. Okay. Done. Rough. It's a
+formatter. Okay. So, ref.
+Here you go.
+And then trust. So, this one has 3
+million download. That's That's good.
+That's still good.
+Okay. Once you're done with this, there
+is one setting that's quite important.
+This one. So, the the rest this one is
+not that important. So, I want to set
+the the virtual environment path. I'm
+going to go to settings and settings.
+Okay.
+And in here, I'm going to type venv.
+Okay. And I'm going to look I'm going to
+take a look at this one. Venv path. I
+want to type tuda. Okay. So if you don't
+have tuda in your keyboard, you can copy
+this tuda. Okay. So tuda mean that means
+that it's at your home folder which is
+where you have installed uh your python
+and other packages. Okay. So that one's
+the required one. The rest the other one
+is for quality of life. Okay. Save
+format onsave. It's a good uh this one
+is a good uh option to enable. That's
+all. Okay. And once you're done then
+let's test it because actually you're
+good to go. But just make I want to make
+sure that it works. Okay. So let me just
+uh I can close this. Okay. So first of
+all I'm going to create a new folder.
+Okay. And I'm going to drag it into VS
+Code. So to center my workspace. Okay.
+And close this one. I'm going to create
+new file called test py. Okay.
+Okay. And then I'm going to write just
+print hello world. Okay. Print
+hello world.
+Okay. And if I want to run this, I
+should be able to run it. Uh but first
+might be nice to take a look at where is
+I mean which Python this uh VS code is
+using. So right now if I click at 3.12
+which is the Python version I want to
+choose the one that has uh VE andV. So
+right now actually I'm not using the
+right one. I want to choose this one in
+particular the one with your username.
+uh probably or the one with Venv folder.
+So that's the one you want. So if I do
+this, I save uh control S sorry command
+S. I can run it and it will use the
+right one. Okay, which is good. I got
+hello world. Okay. Uh this is actually
+fine uh with other other Python uh other
+choice to be able to run this. But if
+you choose the other one, you might not
+be able to run the notebook file. So
+testi
+ipy nbv. So this one is pretty pretty uh
+uh particular for for the one that we
+just installed because it has the
+Jupiter kernel installed. Okay. So you
+need to choose. So uh so so this file is
+actually a different type of engine. You
+have to select the kernel this time. Not
+not here. You have to use the kernel.
+And I'm going to choose the same one.
+The one with venv. Okay. And now I
+should be able to print hello world
+and then play and done. Okay, hopefully
+you can get this to work. Okay, so I
+don't have the newer Mac so I cannot
+show you the newer one. Uh but hopefully
+it works for you. All right, if there's
+anything just uh just message me. All
+right, thanks.

@@ -1,0 +1,1629 @@
+Okay. So, uh first of all, happy new
+year. Okay. So, uh welcome to the the
+second part of the course industrial
+Yeah, I just I just had a misspelling
+industrial industrial data analysis. And
+then al also I'm quite excited because
+this is the first time that I had a
+chance to teach you guys which uh it's
+kind of interesting that I never had a
+chance until you're you know like the
+second third year second semester which
+is uh you know on on the later part of
+your of your journey. Okay. But we'll uh
+we we'll go through some of the stuff
+that I want to tell you. Okay. So let's
+first uh visit this uh this link right
+here. So I want to go through some of
+the administrative stuff first. Okay.
+So, uh throughout the the link, right,
+you will see that uh for example, my
+lecture will will be into version. It's
+will be in HTML or PDF. So, for me, I
+like to do the HTML version because I
+can present it better, but you can
+choose whatever you want. Okay? So, just
+click on either link should be okay. So,
+all right. So, industrial. So, this one
+I didn't misspelled. Okay. All right. So
+the se the first half you has been using
+uh basically uh excel right. So in in in
+the second half I want to show you
+another tools that the the data
+scientist has been using so quite
+extensively right this is python okay
+and we will do we will be doing pretty
+much uh similar things that you did uh
+during the first half but with python uh
+it's actually quite expensive in terms
+of its capability. So I want to show you
+that you know in addition to using
+Python to do like just the basic uh you
+know like data processing data
+visualization you can also do Python
+with machine learning and AI which is
+you know uh quite uh I guess quite uh
+famous or a buzz word nowadays right so
+uh all of this will be using Python and
+I think it's a good software to learn
+for for the you know like 21st century
+engineer you should know Python uh I
+mean you already know it I'm
+But you should get more hands-on
+experience using Python. Okay. Because I
+I think it's uh it's very very good
+tools. Okay. Okay. So we will be
+covering the following. Uh I'm going to
+teach you basic Python. So because I I
+don't want to assume that you guys have
+used Python uh extensively because you
+have learned it in the course. That's uh
+not a lot of time. So I'm going to go
+through the basic one more time just to
+make sure everyone on the same pace. And
+then uh we're going to do data analysis
+using Python. So this one we'll be
+revisiting the concept that you uh that
+you had in the first half but we'll be
+using different tools. Okay. And you
+will see that you know accomplishing the
+same thing but different tools will have
+some you know the the advantage and the
+drawbacks. Okay. That there is certainly
+some drawback with using Python
+especially the learning curve but you
+know there are huge benefit in terms of
+automation and scalability. Okay. All
+right. So and then we're going to do
+some data visualization and then again
+with Python your option is quite quite
+large. There are many ways to do
+visualization. Uh and then I I'll show
+you some of of the things that I have
+used uh even in my in my own work. Okay.
+And also uh the new tool to tools for me
+is called looker studio because sometime
+using Python it's just for you alone but
+once you want to present your your data
+to somebody else in in a interactive
+manner sometime using you know a
+specialized software like looker studio
+it's actually make more sense and make
+you look really really cool when you
+presenting your work to your boss or
+whatever. So I want to spend some time
+uh showing you my new toy ler studio.
+Okay. I I've been teaching this for the
+uh the first year student but you guys
+missed it so I'll make up for it here.
+Okay. And then with Python uh AI and
+machine learning is a big thing in
+Python. Okay. So uh Python has a large
+ecosystem of tools that you can use to
+do for example the classification,
+regression and clustering. So these are
+all machine learning. Okay. uh it's it's
+relatively straightforward to do too and
+I want you to get some hands-on on it.
+Okay. Uh we don't have time for deep
+learning and that's a huge topic. Uh if
+I were to teach you an AI class that
+would that would be something that that
+I will cover but I guess in this class
+it will it will be too much but deep
+learning is also a huge thing in Python
+too. Okay. Okay. So uh I'm sure that you
+also care about the grade. Okay. So I am
+responsible for 50% of your grades.
+Okay? Aan the other instructor cover
+50%. And please do not forget the other
+material yet. Right? You have to do
+midterm first and then you can forget
+it. Right? But then for me for my part
+uh my 50% that I will give you will come
+from assignment. Okay. So this one it
+will be through uh the mango canvas.
+Okay. So it just regular assignment. I'm
+not sure how often it would be depending
+on how fast I can go. Uh exam uh it will
+be the final exam, right? So I probably
+it's going to be in this room. Usually
+it will be a a coding exam. Okay. And
+also a project. Okay. So I I'm not fully
+um consolidated on the project idea yet
+but it will be roughly uh a group of two
+and it will be you know like data
+visualization plus machine learning
+project and you can present it uh
+probably it's going to present it to me
+personally but not in front of the class
+because I want to you know just test you
+on some of the stuff that you presented
+to. So uh I'll I'll give you more uh
+information on the project later but uh
+that that's uh that's to be determined.
+Uh but notice that actually the largest
+proportion of the grades come from the
+project you know and and that is
+intentionally because you know in in in
+the world of coding nowadays you have AI
+you have internet right and to test you
+on the the uh the class exam it doesn't
+make any sense anymore right because
+nowadays you should have freedom in
+terms of your time and also your
+resource to you know figure out whatever
+you want to do uh so I think project
+will be something that more uh similar
+to what you will be doing uh uh later
+on. So I want you to spend more time you
+know make sure that you have uh you know
+spend a lot of time on the project right
+so the uh the exam itself and the
+assignment it's you know relatively less
+than the project so so think about this
+right project is the uh the most
+important uh I guess the items in the
+grading okay and also uh you might see
+that uh attendance is missing from here
+and that is also intentional okay I
+guess my style
+Uh I don't put too much emphasis on
+sitting in class because I will be
+recording. So actually I'm recording
+myself right now. So if you don't come
+here, you can listen to me afterwards.
+So for me, uh it doesn't really matter
+if you come here or not. I mean, I want
+you to come here though, don't take me
+wrong. It's fun to see you guys, you
+know, in person, but if it doesn't suit
+your style, I'm not the one who make
+that judgment, right? So uh but you know
+if you don't come here uh you have to be
+responsible for whatever the material is
+going on in your own time and I would
+say that that is certainly more
+challenging than sitting in class. So I
+would encourage you to come here and
+participate with me although that's not
+the requirement. All right. So that's
+intentional right. I'm not sure this is
+a good or bad uh way to teach students.
+That's just my style. Like I never take
+attendance ever for many many for like I
+guess from what I've teaching so far I
+never take attendance unless it's a it's
+a large class. Okay. Right. So that
+that's my style. Right. All right. Okay.
+So the first thing that we're going to
+do today is actually figuring out how to
+get your hands on running Python. Okay.
+So uh there are because Python is the uh
+open source software and there are many
+many ways of approaching it. So it's
+kind of daunting. Okay. So I want to
+show you a couple ways that you can use
+Python uh in this class and also on in
+your own computer. So if you want to
+bring your own laptop next time and let
+me help you uh you know install Python
+on your laptop that will be I'm I'm also
+uh happy to help you too. Okay. All
+right. So I'm sure that uh you learned
+Python on your second year, second
+semester, right? And I'm pretty sure
+that you have used something called
+Google Collab before. Yes. Okay. So
+let's just revisit that. All right.
+Shall we? Uh in order to do that, that's
+probably the the easiest way to use
+Python, right?
+Okay. So that would be go to Google
+Collab. Okay.
+Right. and you can show me. I'm just
+going to walk around to see if you get
+things set up. Right. So, this will be
+uh kind of like the the generic uh
+welcome page for the uh Google Collab
+application in in Google Drive, right?
+And then uh I can pretty much just do
+this, right? File and uh new notebook in
+Drive, right? Okay. Let me know if this
+is too slow because I assume that you've
+done this before, right? So you create a
+new uh notebook in your Google Drive,
+right?
+Something like that. And show me that
+you can print
+print hello world. Ah, okay. So your
+first task is to show me that you can
+print hello world from Google Collab.
+Okay.
+Your first task.
+Okay. So, everyone's uh on the same page
+now. So, very easy to use. Uh although
+for me, I personally don't use this one
+that much because one, it's kind of
+slow. You have to kind of load
+everything through uh network in uh
+network connection. So, it's slower, not
+as responsive and also you have uh limit
+on your storage too. especially if you
+start to generate large files working on
+your own computer is actually the best
+way. Okay. So I want I want to just to
+to try uh doing that here and then you
+can do uh you can do the same thing with
+your own laptop later. Okay. So the
+second way is to install it locally on
+the computer. Okay. And in order to do
+that there are many ways to do which is
+quite daunting uh for the newcomers,
+right? Um if you search around you will
+probably uh come across the Anaconda
+distribution. Have you heard of it?
+Anaconda. It's like some type of snakes.
+Okay. It's Python and Anaconda. Okay. So
+that's kind of like the way that why the
+name is this way. Okay. But Anaconda
+distribution is the uh the packaging of
+Python and also the library that uh for
+for data scientists. Okay. It's there's
+nothing wrong with it and in fact uh I
+already install on the computer a couple
+years ago but now I just delete them all
+because uh nowadays I don't like
+Anaconda because it's getting too big
+you know Python itself is about uh 70
+megabytes right anaconda is 2 gigabytes
+large okay so it's actually if you want
+to use just Python uh installing
+Anaconda it's just way too overkill okay
+so it's too big I don't like things that
+are cluttering your laptop okay so I I
+don't really recommend Anaconda anymore,
+right? Uh the next thing that you can do
+is to actually go to Microsoft Store and
+just install Python. Let me show you.
+But you don't have to do it. Okay, let
+me show you. So I can go to store like
+this. Again, this is for window in in
+Mac. It's completely different. Okay.
+But I can go to Microsoft Store and I
+can search for Python in here
+and see you have many different options
+of Python version that you can do.
+Nowadays it's uh 13. So 3.13. So that
+that's the latest version. Okay. Um
+again this one is fine. I did this
+couple years ago too. Uh I've been doing
+that but then now I changed my mind.
+Okay. Because this way it's kind of too
+bare bone. meaning that you only get
+Python but you get nothing else but then
+if you want other things you kind of
+have to install things on your own which
+is kind of tedious. So this one too
+small. Okay. So you have the too big and
+too small. And hopefully right now I
+have another way which is for me kind of
+like the uh um the compromise between
+the the two approaches. Okay. It's not
+too big but it has some bell and whistle
+uh already built in. Okay. So that will
+be the third way. So the third way is
+actually to have to use something called
+the package manager. Okay. Um the idea
+of package manager is similar to the
+play store on your phone or the app
+store on your iPhone. Okay. So it's just
+a software that manage all the software,
+right? It's the same thing. So we've
+been using package manager in our phone
+all along, but we don't we never use it
+in our computer, right? When we want to
+install something, we always download
+the executable and doubleclick it,
+right? That's kind of like the old way.
+The newer way is actually to have some
+software that install another software.
+And that is this thing is called UV
+package manager. So, we're going to
+install the package manager and then use
+the package manager to install Python
+along with other libraries that we will
+be using in this course. That's the way
+it is. Okay. So this is this one I
+really like because once you go through
+the installation of UV package manager,
+the rest is just super easy and then you
+can just keep adding more software uh
+more library later on. Okay. Okay. But
+the the step to uh install the UV
+package manager will be a little bit
+more involved. So uh bear with me. Okay.
+It's not too hard but you just have to
+follow the step uh quite strictly or
+else you're going to get error. Okay.
+All right. So, let's go. Uh hopefully I
+mean I guess if you are installing in
+this room, you're going to be using
+Windows, right? But if you have Mac uh
+laptop, then it's another link. So, uh
+come get uh come find me if you need
+some help with the installation on Mac.
+Okay, it's a little bit different, but
+let's do Windows first, shall we?
+Okay, so right now it's a lot of code,
+right? you uh all you need to do is just
+copy and paste. Okay, I'll explain what
+you're doing but mostly just copy and
+paste. Okay, so the first thing is uh we
+will be using the PowerShell. Okay, uh
+you know uh you know like before the the
+invention of mouse like people control
+computer with text right use terminal
+and type commands onto the computer.
+This is pretty much the same thing. It's
+called the terminal. Okay. And we still
+use terminal uh nowadays because it help
+uh I guess it's uh it's faster in
+certain way like and also it you can
+automate things. So we're going to
+install UV using the command in the
+terminal. And this terminal is called
+PowerShell version five. Okay. So let's
+open PowerShell first, shall we?
+PowerShell.
+Okay. It looks like this somewhat for
+you. It must might be blue. Okay. All
+right. So, if you open like this,
+you you Okay. So, for me, I configure it
+to look like this. But for you, it's
+very it's probably going to be blue.
+Okay. If you open it like this, I can
+you find it? If you cannot find, okay,
+you can close it now because this is not
+the right way. Okay. I'm just lie to
+you. Sorry. Close it. Okay. And the way
+to open it correctly, I want you to open
+like this. I want you to open with
+administrative, right? Hold on. Let me
+do it again.
+Oh, why?
+Okay, I want you to do this.
+Can you run as administrators? Okay, so
+because when we installing things, we
+need to be admin. Okay.
+Okay. So PowerShell and run at admin
+administrators
+and then yes obviously okay it will be
+somewhat similar although this one has
+you know admin rights to it okay and the
+first thing is we're going to copy this
+thing right here
+this one okay
+because I know that all the computer
+here is the 64-bit Windows so you you
+can skip uh the window 32 uh parts here.
+But if your laptop has window 32, then
+you might want to do this one first.
+Okay? But for now, everyone should be
+using Windows 64. So copy this one. So
+the way that you copy the command and
+paste into terminal is first you're
+going to highlight it. Okay? And you can
+right click and copy.
+Or you can do Ctrl C if you are starting
+to do like coding people. Control C.
+Right. And then when you go to the
+terminal, you can just do right click on
+it. It will just paste things on it.
+Yeah.
+So, copy and then right click on your
+terminal. You will see that your command
+is paste and you can hit enter. All
+right. And it's going to ask you a bunch
+of things. Don't worry, this one's okay.
+You can press A, meaning yes to all.
+Press A.
+Okay. And then enter.
+Okay. If you see red text, can let me
+know.
+If you don't see red text, then you're
+good to go.
+What happened over there? Something
+happened.
+Something happened.
+You need help.
+Okay.
+You need to copy first. Okay. Copy this
+one.
+Highlight.
+&gt;&gt; Copy and right click.
+Right click. Right click. Oh, doesn't
+work.
+Uh, and then enter. And click A. Hit A.
+Hit A on your keyboard. A and then
+enter. Okay, this is fine. This is good.
+This is fine. Okay. So, uh some of you
+get the red text. If you get the red
+text, can you close this one one more
+time?
+Okay. And then open it with
+administrative rights again.
+You have to open with admin admin right.
+Did you do that? Did you do that?
+&gt;&gt; Can you can you close? Can you close
+open our shell right click and then run
+at administrator? Can you right uh can
+you right click again and then hit
+again? Press A
+a.
+Yes, you're good. Okay. So, if you get
+red text, uh please get me. Come get me.
+Okay. No, no. Uh call for me. Okay.
+Okay. Do you need help over there?
+Help over here.
+Okay. Are you done with PowerShell?
+&gt;&gt; Can I see?
+&gt;&gt; Power shell. But you need admin
+administrative, right? Okay. And my
+stuff is in here.
+&gt;&gt; This one. Copy
+and right click and then press A. You're
+done. Okay. So what we're doing uh
+essentially is to allow uh this shell to
+install stuff. Okay, that's kind of like
+allowing the execution of the scripts.
+Okay. Okay. All right. So the second
+step is to actually install that package
+manager. So as you can see that there is
+a code right here. You can copy.
+Okay. And you can paste it in again and
+then just hit enter
+like that.
+All right.
+Okay. Let let me show you one more time.
+Okay. Because I might go too fast. Okay.
+So once you did uh so first you did this
+step, right? The second thing is we're
+going to copy this one
+into your terminal. The same terminal
+that you had it open. Okay. Copy this
+one and then uh paste it in and then
+just run it.
+Okay, I can now help you.
+I can help you.
+Okay, so you to close
+&gt;&gt; you open
+&gt;&gt; and then one more time. It should be Oh,
+actually you're done. Oh, you're done.
+Actually, you're done.
+Uh this one you're going to press A
+&gt;&gt; a like this.
+&gt;&gt; Ah so this one we'll just do it one more
+time. So PowerShell
+run. Okay. One more time.
+Wait. Okay. There's nothing here. We're
+going to copy one more time.
+There you go. And you press A one more
+time.
+Enter. You're good. Next. Can you do
+this one?
+Okay, go ahead and do it.
+&gt;&gt; Okay.
+&gt;&gt; Ah, okay. So, this one. No, no, this
+it's normal. This normal.
+&gt;&gt; Uhhuh.
+&gt;&gt; Power shell. One more time.
+&gt;&gt; Uhhuh.
+&gt;&gt; And then we need that commands.
+&gt;&gt; Okay. A. You're good. So, the second the
+next one would be this command.
+&gt;&gt; You got it.
+Can Can I see Can I see your screen?
+&gt;&gt; Uh, you're done. So, the second command.
+&gt;&gt; Okay.
+&gt;&gt; Uh, this is still the same command. You
+want to copy the new one
+including that uh quotation actually.
+Okay. The second command actually
+includes the the quotation fu. Okay.
+Please copy fu quotation please.
+&gt;&gt; Yes, you're good for you.
+&gt;&gt; You're good. You're good.
+&gt;&gt; So I I I will actually installing your
+program this way. It's actually much
+nicer than downloading the executable
+because it did it automatically. So I
+start to lean into this approach uh more
+and more uh once I start you know
+working on the coding and stuff. This is
+the way to install stuff. Okay. All
+right. So the next step is to close and
+reopen your PowerShell. But this time
+you don't need to have admin rights.
+Just open it normally. No need to right
+click and run as administrators.
+Oh that screen it's
+Okay. So, the
+So, this time I'm going to close the
+PowerShell
+and then I'm going to open again, but
+this time I don't need to open as
+administrators anymore. I'm done. I'm
+done with installing the package
+manager. So think about uh as it's as if
+you already have play store on your
+computer and now you can you can start
+installing thing from the package
+manager itself. You don't need to have
+admin rights anymore. Okay.
+Okay. So test it with me. If you do if
+you do everything correctly, you should
+you should be you should be able to type
+U V and then V.
+Whoop. Actually, just type UV. Okay, if
+you type UV,
+uh where is it? Let me show you again.
+Okay, if you type UV like this and a
+bunch of stuff happening like this mean
+you're good to go. It means that you can
+you can access the package manager. If
+you type UV and then it just yell at
+you, then get me thief. Come and get me.
+Just yell at you.
+Okay. And assume that you guys get
+something like this from your screen.
+Okay. So, we're going to continue. Okay.
+So, the reds is actually quite easy.
+Okay. So, let me show you this.
+Okay. So, first we are going to create
+uh sorry, first next we're going to
+install Python. So, it's going to be
+this command. UV Python install and 3.12
+is uh it's the Python version that I
+that I like to use now. Okay. There
+there's the 13th one, but the 13th one I
+haven't checked it yet whether it's
+compatible with all the packages. So, uh
+the the 3.1 tool is probably the the
+best one to use for now. Okay. So, this
+is how you install Python like this part
+UV Python install. This is like going to
+app store and install whatever apps you
+want. This is how you do it. Okay. So,
+I'm going to copy something like this.
+Okay. And then just paste it in like
+like this.
+Although I already did in my computer so
+I don't want to do it again. Okay. So,
+but you should do it.
+Yes. Okay. And that's easy, right?
+Okay. Um, uh, check with me one one more
+time. Okay. After you install Python,
+um, Oh, not yet. Not yet. Okay. So, the
+next step is actually you have to create
+what's called the virtual environments.
+I will explain this to you maybe later
+on, but trust me on this. You know, you
+want to create the virtual environments.
+I will explain later. Okay? But now just
+do this with me. We're going to do UV
+that this the next one. Okay. So UV Venv
+and Python 3.12. Okay. So just create
+that again. I already did in my computer
+so I don't want to do it again but just
+do that. Okay.
+I don't want to do it again.
+Okay. If you kept error, let me know.
+&gt;&gt; Okay. So, this one. Ah, you have typo.
+&gt;&gt; This one.
+&gt;&gt; You're done.
+&gt;&gt; Everybody has errors.
+Good.
+&gt;&gt; Okay. If you do this correctly, confirm
+this with me. Okay. If you open file
+explorer like this. Okay. Just just want
+to check if everybody's on the same
+page. Right. I'm going to go to um drive
+C the C drive. C drive. So, open uh
+window explorers. Go to the C drive. Go
+to the user folder
+and then for you it should be coml zero
+something coml lab followed by the
+number lapcom on coml lab.
+&gt;&gt; Yeah lapcom. Okay. So everybody user
+should be called lapcom 0000. So click
+into that lapcom 0000 folder. Okay. So
+from me it will be admin. Okay. And
+confirm with me if you have this folder
+on your window explorers. This guy right
+here.
+If you see this folder that mean you are
+at the same at at the same pace with me.
+Okay.
+&gt;&gt; Okay. Let me do let me show you one more
+time for for all for everyone. Okay. So
+first um so so right now I want you to
+check whether you already install it
+correctly the the the virtual
+environments. Okay. So I'm going to go
+to window explorer
+this guy right here right and go to the
+C drive
+and then users users and then now it
+would be for you would be lapcom uh 00
+that's will be the user of this computer
+and confirm if you have a folder called
+venv
+so that is essentially where uh that
+python virtual environments is installed
+And the nice thing about this is that if
+you if this start to get bloated or
+corrupted, you can just delete them and
+recreate the virtual environments again.
+It's very temporary and then um and then
+you can just scratch uh just just delete
+everything and nothing's break. You can
+just recreate things uh as fast as you
+can. So uh that that's the nice thing
+about using this type of uh structure.
+Okay, again I will explain this to you
+later on. Okay. Not now. All right.
+Okay. We're almost done. Seriously.
+Okay. Next stop, we're going to do this.
+It's called activating the environment
+because right now if you type Python in
+your terminal, I don't think it will uh
+it will start. Okay. So, I want the
+computer to know that if you typing
+Python on your terminal, it will come
+from this particular folder. Okay. So
+this is called activating the
+environments. Okay. So why don't we copy
+uh this one onto your terminal like this
+again uh like this just copy it in like
+this.
+Okay. And the tuda it's actually
+required. Okay. The tuda meaning that
+it's the home location of the current
+users. Okay. So as you can see that uh I
+I want to access the file that's called
+activate.p PS1 and the location is on
+your home folder which is the folder
+that I that I have you click on right
+and then venv folder is the location of
+the virtual environments right and then
+it goes into that activate ps1 and if
+you click on it then you're going to see
+that the the prompt changes a little bit
+okay it has some some uh something in
+the parenthesis right and now if you
+type python it actually works now you
+can you can do it with I type Python
+like this and then just hit enter. You
+can try that. It's actually worked,
+right? This is Python for you. And you
+can start, you know, coding in here.
+Although not recommended because it's uh
+not enough space, but you can certainly
+type some like type the Python commands
+in here. For example, I can type hello
+uh print, right? Hello world.
+And if I hit enter, then it would just
+execute my commands like you would like
+you just did in your Google collapse,
+right?
+All right.
+So I would say that this is another way
+that you can run Python code. Although
+as you will see that we will use a
+better editor. This is the worst editor,
+right? If you only have one line access
+everything in one line. Not too much uh
+not too much flexibility. Okay. Okay. So
+the next thing is how do we how do we
+exit this? Uh the command is exit but
+then with the parenthesis. So, if you
+want to exit out into your regular
+terminal, then you would do exit with
+the parenthesis. Okay, there you go.
+See, I'm back into my terminal, right?
+That that's something that you can
+check. Okay.
+&gt;&gt; H you need H. What age?
+Why is that H in here?
+Okay,
+next step. not done but this part is
+kind of fun to watch thing kind of move
+around right so this one I'm gonna
+install what's called the packages
+because Python own alone it's actually
+quite minimal in terms of the
+functionality so we want to add more
+functionality to it and Python has huge
+ecosystem so think about this as like a
+plug-in into Python so that it can do
+more stuff okay so and again if you use
+UV then it's super easy because you can
+install this any plugin at one command
+and you can see things kind of move
+around. Pretty pretty cool to watch.
+Okay, so why don't we just copy this one
+and then you can paste it in like that.
+Again, I don't want to hit enter because
+I already did. Okay, I don't want it.
+And then you can hit it on uh and you
+and you can see that thing start to move
+around and installing stuff. Okay, and
+it's installing into that. Venv folder.
+That's how it's doing. Okay.
+Okay. It's pretty quick, right? Yep.
+Okay. Next up uh is VS Code. Okay. like
+I like I just told you because we need
+somewhere we can write code in a more
+efficient way and using the terminal is
+the kind of the worst way to do right so
+VS code it's the software that you know
+programmers and you know developer use
+on the daily basis basically to write
+code so we're going to use that too okay
+so I had so I told you it at the
+beginning to open VS code right so that
+it updates itself right so now you can
+close it and then you can start it again
+and then it's going to start the process
+of updating. Okay. So, why don't we why
+don't everyone close VS code right now?
+Close meaning that if you had it open
+like this, right? Just just close it.
+Okay. And reopen it. If you reopen it,
+it will start uh the process of updating
+itself. Okay.
+Now, let me check.
+Can you uh can you open VS Code again?
+Because I I mean you are you already
+have VS Code installed so you don't need
+to install it again. But I mean for your
+own laptop you probably need to install
+from the uh the website, right? But now
+if you open VS Code one more time it
+will just say that it has already
+updated.
+Nope. Or maybe it's already updated. I'm
+not sure. Let me check. You can you can
+also check too what version you're
+using. Okay. So right now I have the
+latest uh version of VS Code and uh I
+guess if I want to see the version I
+should go to help and I should go to
+about. Okay. So confirm with me if you
+have this one.
+I guess
+you
+107.
+Yeah. So you're good. So that's why you
+don't see anything because you already
+have the updated version.
+Uh go to the very but very Yeah. Okay.
+You're good to go. Okay. So I guess most
+of the computer already updated.
+&gt;&gt; Ah so this one
+&gt;&gt; the new one. So this is the new one.
+&gt;&gt; Which one?
+&gt;&gt; Okay. No no this one is just to
+check for the version
+&gt;&gt; about you got 107. Okay. So some some uh
+computer already have the the latest
+version.
+What about you? Okay. Can I can I help
+with code
+&gt;&gt; and check for the version
+help and about
+you're not the latest version you need
+to you need to keep it open. See if I if
+I see this. Yeah. Check for update
+&gt;&gt; for you. 105. You can also update it.
+Usually if you uh leave it on, it will
+update itself. But you cannot. Yeah.
+Right here. It's downloading update. So
+once it's done, you can close and
+reopen. It will install the new updates.
+Okay. And for you, if you help, see,
+it's also installing update. So when
+once it's done, you can close and
+reopen. should be the newest version.
+&gt;&gt; Okay. What about this guy here?
+&gt;&gt; Can I see? Can I see?
+&gt;&gt; Okay. You're good. You're good. What?
+No.
+&gt;&gt; No. No. No. This is fine. This is fine.
+This is what I want. Can I see? Yeah.
+This is good. This is installing
+everything that I want.
+&gt;&gt; Yes. You're good to go. But now, can I
+see your uh VS Code version?
+&gt;&gt; No. No. It's It's right here. It's right
+here. Okay, let me show you
+&gt;&gt; about.
+Okay, 103. This is fine. You just keep
+it open. Right now, I think it's
+installing.
+Okay, restart to update. See?
+And then
+here.
+There you go. 107. Okay. For you? Yeah,
+you're good. Okay.
+Okay.
+&gt;&gt; Can I help you? Can I help you? Okay.
+You need to exit first because you're
+still in Python.
+&gt;&gt; Okay. And I think you need to do this
+one.
+&gt;&gt; You already did. Actually, we can do it
+again.
+Actually, you have not. See, it's still
+downloading.
+&gt;&gt; Okay. So you can you can and then I want
+to check if you already have the latest
+one.
+&gt;&gt; What
+happening?
+&gt;&gt; Yes.
+Oh. Oh. What is this? Okay. Oh, okay.
+This is good. It's installing
+&gt;&gt; this one. Okay. I think you're good
+because it's installing the new updates.
+Okay. You're good to go.
+You need to activate this one. Activate.
+&gt;&gt; Uh, sorry. Come back in. Python is just
+for testing. But you just copy this one
+in. That's all you need. Python just for
+testing.
+That's it. See how easy this is. So
+cool. Okay. Uh VS Code is the next step.
+Can I see what version you have? Go to
+the menu and about. Help. Help. And
+about. Go to the very bottom. Go down
+even more.
+Uh it should Can you scroll? Can you
+scroll? Can I Can I Can I use JLo?
+Okay, it's hiding hidden
+&gt;&gt; right here. About
+&gt;&gt; Okay, so 107. So you're good to go.
+Okay, so everyone
+done.
+Okay, so
+next step. Okay, we're not done setting
+up. Okay, but right now we need to
+configure this VS code further because
+VS Code is kind of like generic software
+for writing any language. But we want VS
+code to be smarter smarter about Python.
+So we need to install the plugin for VS
+code so that it knows about Python.
+Okay. So that that's and and that plugin
+is called extension. Okay. So I want you
+to go to this icon over here. This is
+the VS code extension.
+All right. So click on it and you will
+see a search bar. Okay. Okay. And we're
+going to start installing stuff that
+make VS Code Python aware. Okay.
+This Okay. So the first thing is you can
+go to my list and these are the the name
+of the extension that you want to
+install. For example, if I want to
+install the extension called Python, I
+would just type this in or you can even
+copy, right? I just type this into my
+the search bar, right? Oh, not here.
+Python.
+Okay. And before you hit install, take a
+note into, for example, if I say Python,
+it should be this guy right here.
+Python. See? See the name right here?
+Right. And another thing before you
+install, you should check this. This is
+the number of downloads, right? If it's
+one, if it's two million downloads, you
+can be pretty sure that this is a valid
+extension and not the uh the virus or
+spyware. Sometimes VS code extension
+contain uh malicious codes into it but
+if people download for 200 million time
+that should be okay. Okay. So why don't
+we install it? Uh for me I already
+install you should install it.
+So the first extension it's called
+Python that will make VS code Python
+aware. Okay.
+Uh just hit Rh and then accept. Yeah.
+Yeah. Just uh you can say trust
+workspace too. It's okay. Okay. You can
+trust workspace.
+&gt;&gt; Oh yeah, you're good. Installing.
+&gt;&gt; Yes.
+&gt;&gt; Uh you can you can I think you misspel
+you have internet. Can you check? It
+seems like your internet's gone.
+Can you can you search cook for me?
+Yes. Okay. Lock in again.
+&gt;&gt; Because the locking is gone, you need to
+keep the login page on.
+&gt;&gt; That happens a lot in this lab. Don't
+worry. It's common.
+Okay. Ah, let me let me check. Okay,
+you're good. You installed it already.
+All right. So, if you done the first
+one, then you can keep doing the rest on
+your own. Shall we?
+You have Python environment, Python
+indent, Jupiter and Rough. Go
+just type just search for the extension
+one by one and hit install.
+Okay.
+See, it's so easy.
+&gt;&gt; Not really. Right. Okay. It's relatively
+easy. If you use the other way, it's
+actually
+&gt;&gt; I don't know.
+Uh if if it's already installed, you
+you're fine. Okay. Somebody might have
+installed it.
+&gt;&gt; Fine.
+&gt;&gt; Yes. Install everyone every uh every
+extension that I listed over here. Did I
+listed over here?
+&gt;&gt; Yes. What is this shed?
+&gt;&gt; Oh. Uh that means you need to relog in
+like that. Do it again.
+Jupiter. Good. This one
+actually all the all the extension that
+I that I listed here should have more
+than a million downloads, right? So, you
+can check that as the uh ver
+verification.
+Yeah, that's the one. Okay, you're good.
+Okay. Yeah. Jupiter. Jupiter.
+&gt;&gt; Oh, you could
+Okay. Python. Um, this is Yeah, this is
+the one that I also want to Okay. Are
+you Where are you? Are you you have
+Python already?
+&gt;&gt; Can I can Can I check?
+&gt;&gt; Okay. Python.
+&gt;&gt; Can I Can you click on this one?
+&gt;&gt; Okay, you're good. You do you have
+Python environment? This this one.
+&gt;&gt; Yes. You you got Python in. Can you try
+Jupiter?
+&gt;&gt; No, it has to be the one. Oh, except
+this one. This one. This guy is the
+correct one. Usually, if you see more
+than 1 million download, it should be
+valid. Should be legit.
+&gt;&gt; Okay.
+&gt;&gt; Mhm.
+You can also have the community center
+in it.
+Okay. So, this is fun, right? It takes
+about um an hour already to just install
+Python.
+It takes an hour already.
+&gt;&gt; Uh you can click next here. Okay. You
+can you can close.
+Uh, you probably have to wait
+or better yet.
+&gt;&gt; Just restart it.
+Okay, hold on. How about this? Um, you
+can take uh maybe 10 minute breaks
+because the other computer is kind of uh
+hanging right now. So, uh we'll meet
+again
+maybe like 5:40 or something. Okay,
+5:40.
+Okay. Uh let's continue because we're
+not done yet. As you can see that we
+still have a bit of setup to do
+unfortunately. Okay. Uh we're going to
+do this part right here. So, we're going
+to have to set up VS Code a little bit
+more so that it's aware of where we
+install our Python. Okay. So, I know
+that this kind of overwhelming, but you
+have to do it once and you're done.
+Okay. So, we're gonna go to the VS Code
+setting. Okay. And to do that, you're
+gonna go to file and preferences and
+setting.
+Okay. Let me let me show that again.
+File, preferences, and setting. This guy
+right here.
+This guy.
+Okay. If you click on that uh particular
+menu
+preferences setting, you should see a
+new page coming up right and we're going
+to search for uh this keyword right
+here. So you can search for V E V E NV.
+Okay. Like this.
+Okay. If I search for V and V. Okay.
+You should have um uh a setting that's
+called venv path. Okay. And this is
+where we're going to tell Python that
+you know we already install Python. It's
+in our home folder. And you see my
+setting right here. It's called tilda.
+So tuda meaning look into your home
+folder and you should see it. Okay. But
+unfortunately your keyboard does not
+support tuda because tuda in your
+keyboard changes the language. So you
+don't have access to tuda. So you can
+copy and paste my uh the character from
+my slides. Okay. So you should do this.
+You're going to go to my slides and
+you're going to copy this guy and you're
+going to paste them into the setting.
+unfortunately. So, uh for me, I always
+disable that language switching with the
+tuda because it's always annoying
+because I use tuda for programming a lot
+and it's kind of in a way. Okay. So, can
+you copy this tuda and you paste it into
+that settings right here? So, make sure
+that your setting has this tuda in here.
+If not, then you will have problem
+detecting Python environments later on.
+Okay. All right. Once you're done, uh
+can you do another setting? It's called
+uh format.
+Okay. Can you just type format in here?
+And then there is the setting called
+format on saved. So this one is
+convenient because it's going to format
+your code automatically once you save.
+So why not, right?
+This one is optional, but we'll just do
+it anyway.
+Just do it anyway.
+And that is the end of installation.
+Yay. Now it's time for testing if it's
+actually work first. Okay.
+Okay. So in VS code uh when before we
+going to before now you can close the
+other terminal like terminal doesn't
+matter right now just close it close
+everything except VS code okay you're
+done you're done
+see I only have my VS code open okay so
+before we write any code we want to tell
+the VS code that we are in particular
+folder uh we call it workspace you can
+call it folder doesn't really matter.
+So, can you help me uh create a folder
+on your desktop, please?
+So, maybe I'll just create a folder and
+just call it I don't know data or
+something, right?
+Okay. And then if you open VS Code and
+you drag, you know, side by side, right?
+You can tell VS Code where we want to be
+by just dragging like this.
+So this is called setting the workspace.
+Okay. If I let it go, you know, let it
+go. Right. Um you'll see the name of the
+folder uh appearing on your explorer
+bar. So there is a explorer panel right
+here. And you're going to see that this
+is the name of your folder. So that
+means that we are in the right location.
+We're in the right workspace. Okay, if
+you want to exit this workspace, you can
+you can do that too by going to file and
+you can close folder. Okay, so if you
+close folder, then you are nowhere and
+then before you work, you put the folder
+that you want to work on into VS Code.
+It's called setting up the workspace.
+Okay, so let me show you. If I if I hit
+file and close folder, then I'm nowhere.
+This one just not anywhere, right? So, I
+want to make sure that I'm in the right
+location. So, I drag my folder in here
+so that I'm in the right location.
+Okay. Next up, we're going to create a
+Python file. It's the file that has
+extension py. So, why don't we do this?
+Okay. Okay, if you click hover your
+mouse around here, you should see this
+particular icon called new file. So
+click on it.
+Okay, and just type something like
+test.py.
+Okay, what's important is the extension
+not the name of the file can be anything
+but py. Okay, and now and right now you
+can start typing your favorite Python
+commands. print hello world, right?
+Okay. And you can save it too. Okay.
+&gt;&gt; Did I go too fast?
+&gt;&gt; Mhm.
+Okay, you're not in the right location.
+File and close folder.
+Now you're nowhere, right? Can you drag
+your folders in here? Oh, you're good.
+So now you're going to create new file
+here. Can you type test py?
+&gt;&gt; Uh where ah drag in here. Let go. Ah,
+and then click here and then test py.
+Uh yeah, you can enter and then just
+type your code. Type the code like that.
+This one called test.py.
+Okay. Enter. And then type the code in.
+Okay. And
+uh once you start typing, you will see
+that there is a white dot happening. Let
+me show you this. If I make change to my
+file, you're going to see this guy right
+here. Okay, this guy, this notation mean
+that you have not saved your file. And
+this is not like now you know the
+program nowadays save like when you
+write code, it never auto save for you.
+You have to save it yourself. Okay. So
+to save the file, you go to file of
+course, right? And saved right here. So
+if you save the file, which is kind of
+a weird thing to say, but if you save
+the file, the file is saved obviously.
+Right now, if I make any changes, then
+you can see the white dot happening
+again, right? And then you should save
+the file, right? And you're going to see
+right away that it gets pretty tedious,
+right? If you write something and you
+have to click like this every time, no,
+like nobody do this. Everyone do Ctrl S.
+So you can start doing this with me
+right now because you're going to be
+doing this all the time. So when you
+type something and you and you're done,
+you can ctrl s like in my generation,
+you know, even micros like when you
+typing document, it never autosave. So I
+grow up with control S
+built into my memory muscle. So but you
+guys probably not you have uh autosave
+feature uh since you were young, right?
+So auto uh control S is your friend.
+Okay.
+All right. So, next up, how are we going
+to run this file? Like I want to run
+this, right? Okay. So, uh if you install
+that Python extension, okay, you should
+be seeing Pythons in here. You see this
+particular icons in here, you can check.
+Okay, if you uh so why don't we uh open
+this particular panel, okay, it's called
+the Python environment, right? There are
+something called the global environments
+and that's something that come with the
+operating systems which we don't have or
+we might we might have it I'm not sure I
+don't care what I want is actually this
+venv so this is something that we just
+installed just you know a moment ago so
+it's the virtual environments okay so
+why don't we expand it do you see
+something like this
+&gt;&gt; it should say uh lapcom 000 it's it have
+your usernames on it, right?
+&gt;&gt; Oh, okay. You need to have Python uh
+sorry, you need to have Python
+environment extension installed. Okay.
+Can you can you check? Can you and then
+can you do Python environments?
+This guy right here. You already have
+it. So, what happened?
+That is so strange. I don't know why.
+Nope, not this one. Has to be this one.
+Let me try again.
+So
+H.
+Okay, one more time. Okay, so I see some
+problem with uh the tab not showing
+which I don't know why. You should save
+it, too.
+H.
+Okay. Actually, if you don't have it,
+don't worry. I will show you another
+way. But do you have it? You don't have
+it? Nobody has it. Okay. That's kind of
+strange. But you have it. I don't know
+why. Okay. So, somebody some people have
+it and some lucky guys have it. Okay.
+&gt;&gt; Wait.
+&gt;&gt; You are unlucky. Okay.
+right here.
+&gt;&gt; Okay. So for you it should be fine. So I
+think need to restart.
+Here
+you go. Okay. All right. I I will show
+some lucky guy first how to do it and
+then I will show the rest how to do it
+the other way.
+&gt;&gt; Not have anything.
+&gt;&gt; Okay. Ah. Okay. So you the unlucky
+folks, you're also the one. Okay. So
+there's only two computer that works.
+I'm wondering why. No.
+&gt;&gt; Okay. So you're the Okay. Okay. So I
+will show the people who got lucky. I
+don't know why. Okay. So for those I
+mean if it I'm sure it will work for
+your computer. Maybe it's too old or
+something that so that doesn't work. But
+for those who work right this one is the
+one that I want to select. So you see
+this one. You see this option
+uh sorry uh right here
+see set as active workspace interpreter.
+So that is the option we want. So you
+can hit start and you're good to go.
+Okay. So right now you tell Python you
+tell VS code that whenever you run stuff
+run from this Python that you just
+installed. Okay. So that that's what it
+means. So for those two guys you're
+good. Okay. for the rest of us. Okay,
+we're going to do this. We're going to
+do the hard way. Okay, so I want you to
+open it's what's it's called the context
+menu. Okay, so you're going to do Ctrl
+P. Ctrl P.
+It's it's a little bit uh involved.
+Okay, control P and you're going to do
+larger than larger than. Okay, and you
+can type uh Python
+interpreter or something. So you if you
+start typing you should see this select
+interpreter uh option coming up doesn't
+have to be the top it will come up
+somewhere can you select it see if you
+start typing like this you will see the
+option called select interpreter
+you see it if you see it then just click
+on it like this click on it see and then
+it will ask you where you want like
+which one do you want and you should see
+your com lab or lab com zero 0 uh on
+here. So for me it's going to be admin
+because my username is called admin. But
+for you you should see uh comlab 0000
+uh entries. So for me it will be this
+guy right here admin. Okay. So again one
+more time Ctrl P and then larger than
+and then Python select interpreter.
+Right. I'm going to select this guy. So
+for me I want admin. for you. Can I see?
+&gt;&gt; Yeah, you're good. Okay. So, you select
+the right one. Okay. And if you select
+the right one, another way to check is
+actually this one right here. You see
+this one for you? It should say comlap
+like at the bottom right bar two.
+Okay. Okay. So, this one setting
+&gt;&gt; probably.
+&gt;&gt; Okay.
+Dude.
+Okay. I need ta.
+You're missing the step right here.
+&gt;&gt; That one. Okay. And we're going to try
+again.
+See,
+&gt;&gt; it's so it's so easy, right?
+&gt;&gt; Okay. Come on.
+&gt;&gt; Okay. Uh so
+V E NV
+and this one. You're missing this one.
+&gt;&gt; So you need this guy.
+That one. And now I can select the
+interpreter. And now it should come up.
+this guy, right?
+&gt;&gt; See? And then see this one. This one is
+the right one.
+&gt;&gt; Open.
+&gt;&gt; Okay. So, some people call CMU. Okay.
+All right. So, hopefully you're done. If
+you're done, then now we can test the
+code. Okay. So, in order to run this
+guy, we're going to click this one. Can
+you hit play button and see if it works?
+If everything's setting correctly, you
+just hit play.
+Okay. And it should show you this one.
+Hello world. You see hello world. If do
+not call me again. That's another thing
+I need to debug.
+Okay.
+No, you're good to go. This one. Hello
+world. You're done. You're done, too.
+Good. Good job. Okay.
+Okay. Right.
+Oh, you're good to go. Yeah. Hello
+world.
+Okay. Can you select this one? This one
+is one.
+&gt;&gt; Okay. See this one? That means that you
+have the right one. So now you can hit
+play.
+See hello world. You can close this one.
+You're good.
+&gt;&gt; Yes.
+Yes. Hello world. Good job. You're done.
+You're done. Hello world.
+&gt;&gt; No, no, no, no. Uh, it's actually in
+terminal. Hello world.
+&gt;&gt; See? Hello world. Okay. It's not in
+output. It's going to be in terminal.
+Okay.
+All right. So, good job. We're going to
+test another one which is uh I guess the
+the the environment that we will be
+using is called the Jupyter notebook.
+Okay. So, we're going to create another
+file called maybe test but this time ip
+nb. I don't know if you have heard of
+this file this file name before. It's
+called Jupiter notebook. Okay. So, check
+this one out.
+This guy.
+If you have not, you're going to be
+you're going to be very familiar with
+this type of file uh in this course.
+Okay. And if you uh open this file,
+you'll see something a little bit
+different, right? If I click on this
+file, you're going to see that it's not
+just a normal text file anymore. It has
+some stuff on it, right? And this one
+actually looks like the Google collab
+because Google collab is actually built
+on the same engine as this environments.
+So for example, I can create add code.
+As you can see that you can have some
+block for code something like that.
+Okay. So why don't we one more time
+print hello world.
+Okay.
+[snorts]
+Okay. and we're going to run it. If I
+hit run right now, it's actually going
+to yell at me because it doesn't know
+where like what which Python do I want
+to run. Although I mean we just we just
+tell it to do, right? But then the the
+file py and the file pyb it's actually
+using different engine. So we code
+doesn't know what you want to run with
+this, right? You can choose different
+one to run with this one then and the
+other one py to run with different
+Python. So it's it's kind of tedious but
+you just have to set it once. Okay. So
+let me just hit escape one more time.
+Just hit escape so that you you close
+out the menu. Right. And the the
+location that you want to click is right
+here. Select the kernel. So this is
+where you tell uh VS Code where to run
+this particular file from. Okay. So if I
+select uh hit select kernel, it's going
+to, you know, show the same uh I guess
+same option that I just had before,
+right? And I'm going to select Python
+environment. And then I'm going to hit
+the one that has admin on it. For you,
+it should be coml or CMU. Okay, I'm
+going to hit this one.
+And and suddenly, you know, my code has
+color, right? Which is a good sign. And
+now you can hit play and see if it
+works.
+which is a good sign like this. There
+you go. Done.
+&gt;&gt; Okay. Can I I will tell you one more
+time because it's kind of complicated,
+right? So whenever I create a new file
+like for for example this file and you
+should save it too. Okay. You should
+save it. Okay. So if I create a new file
+called test 2ipy
+nb, right? This is a new file. So uh VS
+code doesn't know where you know which
+engine do I want to run this from. So I
+need to tell them uh the the engine. So
+I select the kernel again and I hit this
+particular one that I had right and now
+I can start coding like print and you
+can see that the color comes in
+automatically right hello
+right and I can run it like that. Okay.
+So for for the new file that you have uh
+it's going to ask you for the kernel. So
+you should select the right kernel.
+Okay.
+Uh you should allow you should allow.
+Okay. This one you have typo actually.
+There you go. And this is the right
+kernel. You can run it. There you go.
+You're good. Very good. Okay.
+Okay.
+&gt;&gt; Yep. That's the one.
+&gt;&gt; Okay. You you should be fine.
+Very good.
+&gt;&gt; Uh okay. So this one. So sometime it's
+doing this for me. I just restart the
+software.
+But it's if it keeps happening then we
+might want to do something might
+reinstall or something which is fine
+because uh virtual environment is very
+easy to dispose.
+&gt;&gt; Okay. So okay it's detecting the right
+kernel. You should to do this
+or if it's loading just let [music] it
+load.
+Why?
+&gt;&gt; Okay, so this one's not working for some
+reason. Okay.
+&gt;&gt; Okay. Okay.
+Mhm.
+This one's working.
+Oh, the power of restarting. Okay,
+you good? Okay. Okay. So sometime what I
+found in this computer is like it's uh
+thinking too long. Uh sometime
+restarting the software good job works.
+Okay.
+&gt;&gt; Ah
+because you need to do the settings
+&gt;&gt; there's a settings in here
+and
+venv this guy. You need this one. So you
+need ta this one
+tuda.
+&gt;&gt; Mhm.
+&gt;&gt; And that's it. Now
+&gt;&gt; see the magic here.
+&gt;&gt; Okay.
+&gt;&gt; Oh, hold on. Hold on. Sometime uh like
+that computer it's uh it's thing. Oh,
+okay. It's fine. Okay, you're good.
+Are you good?
+&gt;&gt; Yes. Can I see?
+&gt;&gt; No. Oh, this one. Oh, sorry. Uh, this
+one is not what I want to do. Okay. So,
+this one's good. I want to add code and
+print.
+Hello.
+Okay. And I want to select the kernel.
+Okay. And then we're going to choose Oh,
+you don't have the one. Okay. So, I
+think it's your setting again.
+Preferences setting.
+Okay. N V E
+N V. You're missing that tuda.
+&gt;&gt; Uh
+this one.
+&gt;&gt; Okay,
+there you go.
+That's good.
+Oh, you forgot the extension.
+&gt;&gt; Install.
+&gt;&gt; You already have it. Ah, okay. The other
+the other uh possible cause is you
+forgot to do
+this part.
+Also important to make sure this part is
+taken care of,
+right? You have not done that yet. So,
+you haven't installed anything.
+Okay, done. And now I need to restart
+everything one more time. Okay, so I
+saved it.
+Okay, and better just restart the
+software.
+&gt;&gt; [snorts]
+&gt;&gt; See, it works.
+&gt;&gt; Okay. Um, is there anyone who still have
+problems?
+&gt;&gt; Okay. Very good. And it takes about 1
+hour and a half to install Python. So
+that's why maybe it's not a good it's
+not a bad idea to keep you know to sit
+at the same place you know from now on
+if you change the computer you have to
+redo that process again because any
+other computer doesn't have you know
+your sitting right so make sure that at
+least know sit on the same place or if
+you want to change uh just let me know
+I'll do it for you because it's faster
+okay you don't have to go through that
+process again although you might want to
+try at your laptop okay it's kind of fun
+right Okay.
+Okay. Um Okay. So before we go uh before
+we not not going we're not done yet but
+before we end the introduction I want to
+tell you about AI because you know AI
+nowadays very good at uh coding like if
+you you can try you know probably uh
+most of us have tried it right. If you
+tell AI to write Python code, it will it
+will write Python code for you. And the
+stuff the things that I'm teaching you
+right now, AI can write for you pretty
+good actually. So you could end up not
+learning anything in this course and
+still producing good work using AI.
+That's possible because AI is pretty
+good right now, right? Uh but that's not
+why you're here, right? You're here to
+learn. You're here to improve your
+skill. So if you use AI to outsource
+your thinking, that's kind of no point
+of being in a class. Okay. So I want to
+advise you that I mean I mean AI is not
+a bad thing. I use it every day but I
+use it as a tool to guide my learning
+not replacing my learning. Okay? For
+example, if I if I if I want to learn
+new things, I ch I don't use AI for a
+bit. If I get stuck, I ask AI and then I
+try to read what it's spitting at me and
+then I try to incorporate that
+suggestion into my code by myself. I
+don't usually copy AI stuff onto my code
+directly because that's too fast. That
+kind of outsource my thinking to AI.
+Okay? So, I want you to be aware that
+you can use AI to complete all of my
+assignment and project too, but you're
+not going to learn anything and that's
+that's no point of being here. Okay? So,
+uh do not blindly uh so let's not do
+this. Okay? Don't just copy things and
+just you know using AI just to outsource
+your work for you. Okay? And also in the
+exam AI is not allowed. So maybe a good
+idea to try you know working on your
+assignment or project uh without the AI
+first and then use the AI as the
+assisting tool to ask you know when you
+get stuck you ask them and then you try
+to incorporate the change back into your
+code. So actually that's the best way to
+do. Okay. So and I guess in the project
+okay uh I will probably uh I guess I
+guess I I want you to present to me uh
+personally because I also want to ask
+what you just did. So if you use AI then
+you probably not be able to answer me
+because I'm going to go through the code
+that you that you wrote and then I'm
+probably going to test you on the stuff
+that you presented to me. So, might not
+be a good idea to just outsource your
+thinking completely. Okay. Okay. Be
+smart about it, right? You want to
+learn, you want to improve your skill.
+Uh AI right now is probably not helping
+you improve your skill that much if you
+using it in the wrong way. Okay.

@@ -1,0 +1,93 @@
+All right, guys. So, welcome back. Uh,
+so I just want to kind of show you my uh
+silly mistakes that kind of confused me
+while I was uh showing you about the the
+conversion. Okay, so the the error come
+from the fact that um so first there's a
+typo. Okay, so let me just delete
+everything. Like before it was like
+this. I forgot the S in here. Okay, so
+that that's why it doesn't work. Okay,
+so I kind of forgot the S in here. So my
+my bad. Okay. So when I try to uh do
+things quickly, that's when uh the
+stupid mistake like this is kind of uh
+happened. Okay. So again, it doesn't
+work because uh I haven't I put into
+like I put my results into the the old
+value. Okay, it doesn't work, right? So
+again, if I were to make the s in here,
+it should work. Okay, I can convert it
+back into uh the long format. Okay. Uh
+but uh there's actually an additional
+thing that I that I that I found out. I
+I forgot about this for a while. I just
+kind of looked up how to do it. So
+notice that when I uh when I convert
+things uh when I uh change things back
+into kind of like a regular columns,
+remember I was trying I was trying to
+change my customer which which uh
+contain the row indices back into the
+regular columns, right? But then I
+notice that I have this like this extra
+names in here like I kind of want to get
+get rid of it so that it's kind of go
+back into the original data where I
+don't I don't really I don't need like
+this zero one and two that's should not
+be named product right so my initial
+thought should be you know I can I can
+name it because in panda actually the
+rows and the columns is has a name like
+I never I never told you this before but
+I can do something like this I can say
+my uh rating wide uh
+wide dot index dot name equal to okay I
+let let me just show you I can set it
+equal to index you can see what happened
+here okay I do have something uh the
+name index appearing right here and
+actually this this series this data
+right here can have the name called
+index so normally it would be just empty
+array I'm sorry empty string so that
+means it doesn't show to here but you
+can actually name your index. So that's
+another information you can do if if you
+do if you want to do so. But you know I
+want to get rid of this like I want to
+control this. I want to change this one
+into something else. And actually that's
+the call the column name. So I can say
+rating
+y
+dot column dot name equal and I I just
+say call and check this one out.
+Columns with s. Okay. Okay. And check
+this one out. I can rename this thing.
+Okay. So, so essentially, you know, all
+I need is just this one right here,
+right? But you know, I have this kind of
+like the flexibility of naming my uh row
+indices and also my columns names,
+right? The column I would say that
+column indices that if if I want to call
+it uh loosely. Okay. So, if I want if I
+kind of want to get rid of it, I can
+just set it to be like an empty string.
+And there you go. there would be
+something that I um I expect uh my kind
+of like going back into my wide the
+format. Okay. And you know what? Once
+I'm here and I want to see if I can do
+another thing like PD. NA. Can I do uh
+uh there is there such thing here? Can I
+do this uh empty?
+Actually, nope. I cannot do it. Okay.
+Okay. So, never mind. And I'll just set
+it back into something like this. Okay.
+So, something real quick. Uh just kind
+of uh something that I found. I forgot
+about the name for for a while. I never
+used it. So, yeah. Okay.

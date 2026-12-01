@@ -1,0 +1,1322 @@
+Good evening. I guess two of you
+everyone. Okay. So, first of all, thank
+you for coming on time. I I really
+appreciate that. You know, I see you
+guys all the time. So, great job. So, I
+like you to uh keeping punctual. I think
+that's a good quality for you know not
+just engineer but you know any
+professionals that goes on to you know
+work in a company you should be
+punctual. That's a good quality of you
+guys. Okay, so today we are going to
+we're still in this uh this topic right
+here. So processing data processing with
+pandas because that's kind of the big
+thing that I want to uh uh I guess uh
+explore. Okay, so again we're still
+using the last uh the same file from
+last time. So last time we only go
+through just one of them. So the file
+looks like this. So C1 and C2 237. So
+that's kind of the big topic that we're
+going to cover. Uh so right now we're in
+C2. So handling duplicate datas. Okay.
+So you know it's not uh not that
+complicated but really really useful
+once you start to work with you know
+tons of uh big data uh you know finding
+duplicates can be quite you know
+annoying and quite tedious. But Panda is
+a wonderful tools to do just that. Okay.
+So let's uh let let me just go through
+this shall we? So we're going to run the
+first cell to make sure that you can uh
+select the right kernel.
+Okay, there you go. I got it. Okay. And
+so right now I have a very very small
+data. Okay. I'm going to just going to
+run this cell.
+Okay. And as you can see that there are
+some duplicates data. uh namely if you
+look into this particular lines right
+there are actually there's even one
+right here. So you know when you have
+duplicates data usually that's a sign of
+uh something wrong with your data source
+and you know you should you should
+remove it basically because that there's
+no new information. Okay. So, so first I
+want to kind of identify it first
+because you know keep in mind that we
+typically don't see the whole data,
+right? But we want to ask Panda, you
+know, show me some, you know,
+duplications. Okay. So, I'm going to say
+df.duplicated.
+Okay. And then uh let me just do this
+first, shall we? Okay. So notice what
+I'm doing here because the thing that's
+are returning is actually a series.
+Okay. And the series this series in
+particular contain true or false. So
+again it's like last time or maybe uh
+the week before when I was saying that
+you know you can ask questions and you
+know you can get answer right but then
+this is more like a lot of questions. So
+I was asking you know if there's any
+duplicates or not right and then panda
+is going to give an answer uh saying
+that you know which rows are duplicated.
+So we have you know how many rows we
+have uh six rows. So we have six answer.
+Okay. And as you can see that you know
+there are false and true. So the row
+that's marked with false is going to be
+the row that is marked as not
+duplicated. But the one that is true is
+going to be the one that it's
+duplicated, right? So as you can see
+here, so the first row, right? And then
+the the last two, they're all the same
+data. But keep in mind that when we
+remove duplicate, we don't want to
+remove everything, right? Because we
+don't want to lose the data. So we we
+want to keep one copy, right? And we
+remove the rest. So that's why the first
+row is false, right? And then we're
+going to remove the last two that is the
+same as the first one. So then we don't
+have missing data right where we want to
+keep the data. Okay.
+So uh so again if you just do duplicated
+like this this is the default behavior
+or if you want to be more specific you
+can do keep equal first. Okay. So it
+means that you are going to keep the
+first occurrence of the duplicates. So
+that means the first row is going to be
+marked as not duplicated. Right? And
+then the last two is going to be the one
+that you know we should get rid of it.
+Okay. But then we can do the art away
+meaning that you know maybe you want to
+keep the last occurrence but then remove
+you know the the one prior to that and
+then you can do just that. So I'm going
+to do df dod duplicate it. But now I
+want to keep last. Okay. Again, what I
+got here is an answer, right? Saying
+which row should I remove, right? But
+now you're going to see the pattern
+because the last row is going to be
+false because we want to keep the last
+one. But then the one which uh come
+prior to that is going to be true. So
+this one, if you want to remove it,
+that's the one that's going to be gone.
+Okay. Again, we we we're not moving it
+yet, but this is kind of like the
+candidates for um for removal. Okay. And
+you know, sometime you just might want
+to just count the number of duplicates
+row. So, you know, you should be able to
+do that too. So, df.duplicated.
+Okay, same thing. But I'm going to chain
+one more operation which is sum. Okay,
+by summing it, it means that I'm going
+to sum the whole thing. meaning sum all
+of this and whatever's true is going to
+be count as one. So when I trump all the
+two occurrence so we're going to have
+two duplicates although when I say two
+duplicates it means that we have three
+rows right but then the two of them is
+kind of extra or it should be gone.
+Okay.
+All right. So maybe you know if we want
+to actually see you know what kind of
+data that is duplicated we can also do
+that too by using what's called the
+boolean indexing right remember if it's
+this is almost like filtering like uh if
+you recall from the movie database and
+we want to select the movie that has
+this particular attributes right
+particular director or rating I I was
+telling you that we should create the uh
+true or false you know and then we can
+use that to selectively display whatever
+row that correspond to the true
+occurrence. Okay, we are we can do
+exactly just like that because the
+duplicated function return the booleans
+right we can put that boolean and then
+show whatever duplicates are there okay
+so I'm going to do this df or actually
+whatever the things that I want to do is
+field right it's like filter okay field
+equal dfd duplicated okay again if I
+were to look at this then this one give
+me the boolean, right? I want to put
+this back into my data frame so that I
+can only show the one that is true.
+Okay, so I can do df field. Okay, this
+one work the same way as when you were
+filtering uh your your data frame. Okay,
+and you can see right away that you know
+these are the two rows that you know
+it's marked as duplicated and you know
+you should remove it. Okay. Again, keep
+in mind that if you see two row, that
+mean there are three three rows of data
+that has the same uh that's that are
+identical. Okay.
+Okay. So, you know, if we want to drop
+it, there is also another function that
+you can just call right away. So, df
+drop duplicated duplicates. Okay. And
+that's it. If you do this, then you're
+done. Okay. So you know no matter how
+big your data is you know the in the end
+you just call this uh you just call this
+operation one time and you can be you
+know you can rest in peace you know
+knowing that your data is no longer
+duplicated. I think that's a that's a
+very cool u trick uh a very cool
+operation uh to do and very easy to do.
+Okay. Again if I were to do this. Okay.
+So this one again does not change your
+original data. Similar to how you know
+all the pandas operation you know it if
+you want to change your original data
+you have to be more explicit than this.
+Okay. Uh for example you have to do uh
+in place
+equal to true. Okay. So that would make
+your original data uh change. Okay. So
+I'm not going to do that yet. Okay. I'm
+just I'm just going to remove this.
+Okay. All right. So, this is one way to
+drop the duplicates uh with the fir uh
+the last occurrence, meaning that you're
+keeping the first row. Okay. But then
+you can also drop the duplicates uh
+keeping the last one too if that's uh if
+you if you desired. Okay. So, drop
+duplicates. Okay. But then I'm going to
+keep equal last. And that means that I'm
+keeping the last row. Okay. As you can
+see from the index value, right? We're
+keeping number five, but we're dropping
+uh zero and four for example. Okay.
+Okay. So that's uh you know that's
+something that you can do very easily in
+all of your data. If you're using panda
+it would be there would be no reason not
+to do it I would say because it's just
+one line and you can rest in peace.
+Okay. But you know, let's check out the
+real data because that more uh like a
+real real world example, shall we? So
+the data that we're looking at is called
+adult.csv.
+Let me show you what it looks like.
+Okay. I'm going to go into the folder
+called data. Okay. And there's a CSV
+file called adult.
+Okay. So this is how it looks like in
+Excel. Okay. So there are like age and
+things like that. Okay, that's not
+important uh in this topic. But you know
+I want to see you know like right now I
+have the data that contain about 3,000
+rows. If you want to find duplicates
+from Excel, I think that's pretty
+tedious. So good luck doing that. But
+let me show you how to do that in Panda.
+Okay. So we're not going to look at it
+again. We're going to load it in. Okay.
+Again, you know, the the command to load
+the data is just PD read CSV and then
+these are uh the location to the file.
+Okay, so keep in mind that you have to
+have the data like this too. So you got
+to have the adult CSV, you know, uh
+locating in the data folder. Okay, so it
+has to be this exact place for this
+following path to work. Okay. So if you
+forgot this, please make sure that you
+uh uh you put the data in this
+particular location. Okay. So let me
+just load it. Okay. It's all loaded.
+Okay. If I want to display the first few
+row of the data, I can do adult head.
+Remember head means that you want to see
+uh five rows. If you want to if this you
+know is too much then you can do head
+three. Just look in the first three rows
+right? You can do tail for the last
+three rows or last couple rows too.
+Okay.
+Uh another thing that we can do is we
+can do info. That's also my favorite
+ones to do. So adult.info
+that will give me uh the column names uh
+the data type if I you know am curious
+about it. But in terms of the things
+that I want for here it's actually I
+want to see if there's any missing data.
+Although this is not the the the focus
+of this particular file, but you can
+look to see if there's any missing data,
+right? There are uh about 32 46 entries,
+right? And you can kind of go through
+this and knowing that your data contain
+no missing cell, right? That's it. Okay,
+that's good. That's good. But then I
+want to see if there's any duplicates,
+right? Because missing data is one
+thing. Duplication is also something we
+need to get rid of. Right? And let's
+check it out. Adult doduplicate.
+Right? Again, if I were to call
+something like this, I will get a lot of
+answers, which I mean this one too much.
+Now we I have 3,000 answer, but I just
+want to do some.
+There you go. There are nine rows that
+needs to go away. So there are nine
+duplicates, right? That's pretty easy to
+do comparing to kind of find it in the
+Excel, don't we? Don't you think? Okay.
+And you know, we can even just inspect,
+you know, which row or which kind of
+data that got duplicated by again using
+the filtering techniques. So I'm going
+to do filt equal
+do.duplicated. Right? So that one give
+me lots of answer. Right? I want to
+check which one is true. Right? So I
+want to do adult and then I want to put
+in that uh boolean index into it and
+that's going to give me just the row
+that is duplicated right isn't that
+cool. So these are all these are all the
+nine rows that has you know identical
+row somewhere in your data and maybe you
+can inspect why you know this data got
+duplicated. Maybe something wrong with
+how you collect your data and things
+like that. That's pretty powerful,
+right?
+And then I want to remove all of these
+duplicates, right? So, let's do that.
+I'm going to do uh adopt. Okay, drop
+duplicates. Okay, just one function. And
+you can rest in peace knowing that your
+data is all clean. Okay, that's it.
+Okay, you can kind of inspect real quick
+that your data has uh fewer rows than
+the original data because the original
+one I have uh about 3,246.
+So 3246.
+This one has slightly less. So 3237. So
+uh couple lines left. So uh uh less than
+the original data which is a good
+indicator. Okay. again this uh this
+process did not rewrite your original
+data yet. Okay. So uh actually the one
+that uh in my solution I actually uh put
+this into the new a new variable which
+you can certainly do that too. So I'm
+going to uh store this results into
+adult dd. So drop duplicated. Okay. So
+that way I can have I have both copies.
+Okay. So adult DD and now I got the new
+data that is clean. Okay.
+All right. Pretty cool. Okay. So uh
+remove duplicate row keeping the first
+occurrence. I thought I did that
+already.
+Maybe I I Oh, this one just display.
+Okay. So actually I uh put it in the
+wrong cell. Oh, this one count the total
+duplicate. Sorry. So, yeah. Sorry, I put
+in the wrong sales. So, this one's got
+to be right here.
+Okay. Uh,
+okay. And then the other one, it just
+simply just displayed the duplicate row.
+So, I'm going to copy this one here.
+So, I I actually skipped something here.
+I might have skipped something. Okay,
+this one count the total number of
+duplicate. So yeah, so adult uh
+dduplicate dots sum.
+Okay, so I don't remember how which one
+I skipped, but yeah, just let's just
+make sure that it's correct, shall we?
+Like that. Okay, so I sum it up. Okay.
+Okay, so this one identify the duplicate
+rows. It's the same thing. Okay, never
+mind. Okay, I removed it. All right, so
+display the shape of the original and
+the clean data sets. Okay, sure. I can
+do that too, just to make sure. So, I'll
+do adult.shape,
+right? If I do print out.shape, so give
+me the rows and columns. Okay, so this
+one is uh 3,246
+rows. I'm going to do adult ddshape.
+You're going to see that there are
+slightly less number of row for the uh
+the DD parts. Okay, so that's something
+that we already did. Okay. So the other
+thing is sometimes you don't want to you
+know um remove all the duplicates based
+on every column. Sometimes you just want
+to make sure that a certain combination
+of columns does not contain duplicates
+and that might be coming into useful
+when you want to make sure that a
+certain you know like data you know
+doesn't have you know like kind of like
+a duplicates right so let's do that okay
+so right now I want to make sure that
+the age and work class contains no
+duplicates okay so what I can do is I
+can do adult dot uh duplicate it right
+but right now instead of just you know
+uh just like if it's like this then it
+uh consider all the columns but I can do
+subsets
+equal
+and that means that I only want to uh in
+uh inspect the duplicate just for the
+combination of age and work class okay
+just like that okay so if I were to
+filter you know the the duplicates row
+for you you'll see what I Okay. So, let
+me just show you this adult and I'll
+just do the filter. Okay. So, right now
+if I were to do this then I would just
+seeing that uh wait uh so I guess this
+one.
+Okay. Keep
+let me see uh I want to do
+false. Let me keep equal to false. What
+does it mean? Yeah. Okay. Okay.
+So right now if I check the uh age and
+work class. Okay. Where do I see? Okay.
+Okay. I guess it's hard to see here. But
+I guess you have to take my uh unless I
+can sort it. Let's see if I can sort it.
+Okay. Sort value by equal
+age and work class.
+Okay. Do I see it?
+Okay. So, this one actually, no. Okay.
+It doesn't work like this. Okay. Well,
+you kind of have to take my word for it
+because um it's kind of hard to show it
+here. I think I you know, if I work it
+out, then probably can show you, but not
+for now. Okay. But anyway, this one will
+make sure that your data contain no
+duplicates between the combination of
+these two columns. Okay. So, that's
+something that you might want to do. uh
+uh I guess in in certain context. Okay.
+So adopt DD2 something like that. Okay.
+So if I want to drop the duplicate I can
+just drop duplicates something like
+that. Okay. So that's what that's what
+it is. So adult dd2.shape.
+So right now you can see that there's
+only uh 368 row left because you know
+there's a lot of duplication between
+these two columns. Okay.
+Okay, that's uh again the moral of this
+uh I guess the upshot for this this
+topic is you know there's no reason not
+to run this I guess because it's very
+useful. Okay,
+next up let's do filtering shall we?
+This one is kind of similar to what I I
+show you with the movie database but
+this one I'll you know just make sure
+that you aware of this functionality.
+Okay. So, I'm going to do C3
+filtering and sorting data. Okay.
+Okay. So, let me just run this file this
+this block real quick.
+Okay. Done.
+And then this one I'm actually show you
+about the boolean filtering of the
+boolean index which I which I already
+show you. Okay, but let let me just show
+you one more time. Okay, so this one I'm
+I'm showing you that I have this uh
+series in here or actually this is data
+frame in here and I want to create a
+boolean filtering. So filter equal if I
+say true. Okay,
+true uh true. Okay, and then false and
+then false. Okay, and if I were to put
+DF dot
+field in here you know whatever I got
+from here is actually you know the the
+uh I guess the location of the index
+where it is true in here so the first
+three indices you know will get shown
+right but then whatever is false that
+particular row you know get hidden per
+per se okay and you know some usually I
+do something like this DF with a field
+in here but I guess there are other I is
+more a longer expression which is
+df.lopped locked. Okay. And I can do
+field with all the column. Okay. That
+will be the same thing. So I just want
+to mention that you know you can always
+do the long notation with the lock,
+right? But then uh people usually just
+do this because it's uh much much uh
+shorter to do. Okay. All right. Or I can
+do another thing is I can do filter
+based on you know the index value. For
+example, I can do df right dot value.
+And then if I were to make sure that
+it's uh I I'm asking a question where if
+it's, you know, less than or a larger
+than 0.5, I can see that the value with
+whichever value that is larger than 0.5,
+you know, the row it's actually going to
+get uh the answer true. Okay. And then I
+can put this one back into my data frame
+and then I can just uh filtering
+whatever value that is e larger than
+0.5. Okay. So I'm going say df and then
+actually I usually I usually filter
+and then I'll do df field. Okay. And
+that will give me all the value that is
+larger than 0.5. Okay. Or you can also
+do the long way which is df.locked
+locked right and then filled and then
+all the columns same thing I guess this
+one will be a short-handed way okay
+something like that
+okay you have seen this before okay
+boolean indexing with the filtering okay
+but this one just kind of show you one
+more time okay
+and also I can do sorting okay wait uh
+boolean filter based on column value
+wait I I did that already, right? Okay.
+Oh, okay. Okay. Sorry. Actually, this
+one belongs down here. Sorry. Okay. This
+one's actually based on the index value.
+Okay. So, I'll just do this one one more
+time for you. So, I can do DF, but now I
+want to do index. Okay. So, DF.index,
+right? I can also do index larger than
+three. Okay. And again I will get the
+array of boolean I can use that as to
+filter my data. Okay. So few equal and
+then I can do df of field. Okay. Same
+thing. Okay. Or I can even do just large
+uh less than or equal to three I will
+get the first three rows. Okay. So, so
+the uh the upshot for this is that as
+long as you get the f uh the boolean uh
+back, you can use that back into your
+data frame and then filter the row
+correspond to the true occurrence. Okay.
+Okay. Next up, I want to sort my data
+frame. Okay. Again, if I look at my data
+frame, it has, you know, a mixed values.
+uh you know uh jumbo values in here. I
+want to sort it and the source value is
+actually quite quite easy. So first I
+want to sort index. Okay. So the index
+indices is right here. So I can do df
+dos source index. Okay. And then when
+you sort uh usually you should uh input
+the option of ascending meaning from uh
+small to large. Okay. If I want to do
+large to small. So the other reverse
+sort that I want to do false if it's
+ascending equal to false mean it goes
+from large to small. Okay. So right
+here. So right right now I'm sorting the
+indices. Okay. But another way that is
+actually more useful is actually sort
+the value itself. So I can do df do.
+sort value. Okay. And now you have to
+say by which which mean that you know
+which uh what you what do you want to
+sort based on which column and this one
+the column is called value. Okay again I
+want to do ascending.
+Okay
+equal to false.
+So right now I think
+sort value with s sorry misspelled. All
+right. So if I do ascending equal to
+fault that means that I'm going from
+large to small or I can do the other
+way. So true meaning from small to
+large. Okay something like that.
+[clears throat]
+&gt;&gt; [snorts]
+&gt;&gt; All right. So you have seen this before
+but let me show you the a more uh
+complex data and you should be able to
+work with it uh you know with similar uh
+techniques. There's no change. Okay. So
+the data is called ship shipotle. So
+shipotle is the Mexican restaurants.
+Okay. I don't think there have uh the
+restaurants in Thailand. I'm not really
+sure. It's like Taco Bell. Okay. Uh so
+right now we have you know quite a
+number of data right we have about you
+know 4,000 lines of data right and we
+want to kind of sort and filter and
+things like that just to analyze this
+data a little bit more okay and these
+are the cell basically you know the
+customer comes and order so there are
+ordered ID and then in this particular
+order you can see that there are
+quantity of things that the customer
+ordered right And I think there's some
+price in here. Okay. So there there are
+unit price in here. Item price in here.
+Okay. So let's uh let's analyze this
+data, shall we?
+Okay. So I'm going to close it and I'm
+going to go back to my code and I'm
+going to load it again. Make sure that
+you had your uh CSV data in your data
+folder. Okay.
+So I'm going to run this one real quick.
+Okay. Again, you know, we have a lot of
+rows in here, but we don't need to
+display everything. We just need to kind
+of look into the first few rows. So, I'm
+going to do shipo
+head just to kind of check uh you know,
+what kind of data do I have. Okay. So,
+right now, as you can imagine that um I
+have set the index column equal to the
+ordered zero. So, the first column is
+going to be my indices. Okay? And then
+the uh the rest is going to be just the
+normal column. So quantity, item name,
+and other things in here. Okay.
+Okay. So again, let's just check to see
+if there's any, you know, missing data,
+right? So shipoinfo.
+Okay. And again this one shows me there
+are about 4,622
+rows but there are you know in the in
+this column you know there's no missing
+data but there's sums in here right
+there's actually a lot of missing data
+in this particular column but this one
+is actually okay because this one is
+more like a description. So maybe we
+don't need descriptions in all of the
+the menus in here. So we'll just we'll
+just leave it like this. Okay. But if
+you want to make sure that your data
+contain you know absolutely no missing
+data you can do something about it right
+you can actually just fill in uh the the
+missing data with the known uh you know
+kind of default value okay so let's do
+that too okay so right now I said fill
+the missing value in the choice
+description because we identify that
+this column contain missing data okay I
+want to fill it in with empty string so
+that at least I know that I have taken
+care of it. Okay, so I'm going to say
+shipo. Okay, and this one goes back to
+the topic that we visited last week. So
+it's going to be fill na. Actually I I
+want to choose this particular columns,
+right? And then I want to fill NA which
+mean that I want to fill in all the
+cells with missing value in this
+particular column with something which
+is empty string like this. So at least
+there will be no missing data but just
+you know empty strings. Okay
+right now. So if I were to look uh
+execute this line again, I will get you
+know the copy of what it would look like
+if I were to you know replace this one
+into my original data. Right? But this
+at this point my original data has not
+been modified yet. So if I want to
+replace this one back then I need to do
+the assignment. Okay. So I'm going to do
+shipo and then I'm going to do
+uh short description one more time. But
+now I'm going to use the assignment.
+Okay. So this one meaning that whatever
+you got from here put it back into the
+same column. And right now this is a way
+to modify your data. Okay.
+Okay. So if you want to check if your
+data is taken care of then I can do
+chipo
+info one more time.
+And now you can see that you know my
+choice description column contain the
+same number right so that means that
+there's no missing data anymore.
+Okay,
+another thing that we need is that right
+now our item price has a a a slightly uh
+a little bit of problem because price
+you know it should be a number but right
+now my price is in string. So what
+happened? Okay, if you take a look back
+into our data you'll see right away why.
+Okay, right now our item price contain
+this dollar signs in here and you know
+panda just treat the whole thing as a
+string. Okay, so we need to convert this
+back into number so that we can you know
+sort and things like that. So it it
+makes more sense to uh store the price
+as number. Okay, so let's do that. Okay,
+so this one is going to be a bit of a a
+little more advanced but you know you
+can kind of follow along and see if it
+makes sense to you. Okay. So, first I'm
+going to pick the whole column. Okay.
+So, I'm going to do shipo
+and then I'm going to do uh item price.
+Okay. So, right now this is picking just
+that particular column. If I just run
+this uh statement, I'll get the series
+that has the column. Right? And then the
+next thing I want to do is I want to
+process the string. So, first I want to
+do this dot string. Okay. when I do dot
+string it means that I want to activate
+the string method. Okay, so that's kind
+of like a details in here but just uh
+just kind of trust me on this. So dot
+string so that I can access the string
+method and the string method that I want
+to access is called replaced. Okay, as
+you can imagine that I want to get rid
+of this dollar sign. Okay. So I want to
+replace the dollar sign. Okay. With the
+empty string.
+Okay. So if I do this then right away
+you can see that my dollar sign is gone.
+Okay. So that's the first step. So
+that's good. Okay. But this is not done
+yet because if you just remove the
+dollar sign from the string, you still
+get the string as you can see from here.
+So the data type is still string. I want
+the data type to be a number. Okay. So
+there is a convenient way to convert
+your string into number if it's uh if it
+can. So dot as type and I will say
+float. Okay. So that's a lot of things
+in here but dot as type meaning doing
+the conversion. And then you can put
+whatever variable types in here like
+floats. Okay. And then if you run this
+you'll get you know similar looking data
+but right now if you inspect this
+particular data type it will say float
+64. Okay. So this one it's kind of a
+neat way to do. Okay. And again all this
+all of this that I just typed it doesn't
+it did not have not uh modify my
+original data in any way. So this is
+more like a you know just a preview
+again. If I want to prototype things,
+this is a good way to do, right? But
+when I'm ready, then I can put this back
+into my column so that I can work with
+it. Right? So again, I will do
+assignment. So I'm going to say equal
+and then I'm going to do the same column
+shipo and then I'm going to do item
+price.
+Okay? So see what I see how I do this.
+So first I prototype my code so that I
+know what I want. I get what I want and
+then I replace it back into the original
+data. Okay. Okay. All of this will goes
+into this particular columns.
+Okay. So right now if I were to do
+chipo.info info one more time. Then you
+can see that my item price column has
+the data type to be floats. Okay, so
+that's uh much better. Okay,
+one more thing that I can do is actually
+calculate the unit price. Okay, because
+I want to see which item is actually
+more expensive, you know, regardless
+regardless of the quantity that the
+customer buys. So I want to create the
+new column. In order to do that, I will
+do shipo and then the name of the new
+column which is called unit price. Okay,
+that's going to be equal to actually you
+know what this is not the way that I do.
+The way that I would do is actually I
+want to prototype this first. So I'm
+going to do chipo. Okay, and I want to
+see item price first. Okay. And if you
+want the unit price, you need to divide
+the price by the quantity. So I can do
+divided by shipo
+and then I will do item uh actually
+quantity. Okay. So that is more like
+what I would do you know in in reality.
+So I try to you know prototype my code
+first like this. Okay. So this is what I
+want. After I get what I want I want to
+put this back or I guess creating a new
+column for uh for my data frame. So that
+would be shippo but then this one will
+be the new name and you can use the new
+name and that's going to create a new
+column. So unit price right
+equal like that. Okay. And again if I
+were to do chipo
+info one last time I think and now we
+can move on to the main topics. So right
+now I have additional columns called
+unit price. Okay. And this one has, you
+know, the same number of rows. Uh,
+again, that's pretty good.
+You know what? I can just do head too if
+you want. Okay. So, display this.
+Okay. And then shipo.
+Okay. You know, it's always good to
+verify your data. So, I'm going to see
+if I have this. No, one quantity.
+Actually, this one might be better. So
+the price, the quantity and the unit
+price. So that makes sense. Okay.
+All right. So, let's move on to uh our
+data analysis. Okay. So, you can imagine
+that right now I have about four about
+5,000 rows, right? I want to extract
+certain type of information from from
+this data. The first thing is I want to
+show unit price for each item in the
+data set. Okay. So you can imagine that
+right now I have a lot of duplication
+because customer buy the same things all
+the time, right? But I just want to see
+just the unique combination of all of
+this, right? So this is a good way to
+drop duplicate with certain with with a
+certain type of columns. Okay. So right
+now if I were to first I want to check
+whether I have you know item name,
+right? My item name and I want to see
+the price. Okay, but keep in mind that I
+want to make sure that I got all the
+prices because the same item can have
+different prices, you know, in time. So,
+I want to make sure I see all the all
+the unique combination between item name
+and item price. Okay, so that's a good
+way to do duplication with subset. Okay,
+so I'm going to say uh shipo. Okay. And
+then I'm going to do uh actually we can
+identify the first. So I'm going to do
+shipo. Okay. Uh uh duplicate it. Okay.
+But I can say subset equal. Okay. I'm
+going to say item uh name and then item
+price. Okay.
+Field equal. And then I can just check
+take a look at it to see what I found.
+Okay.
+All right. So these are the things that
+is going to get removed. So basically
+there are name and price that are
+duplicated which is good right because
+customer buy the same thing all the time
+but then I want to get rid of all the
+duplications. Okay. So once I kind of
+you know prototype this one I can just
+say I want to drop it. So again I can
+just do this
+drop duplicate.
+Okay. I think the name is with the S.
+Okay. So, right now I drop the
+duplicates and I see this one again. I
+have not changed my original data yet.
+Okay. This one is like a preview. Okay.
+And this one is good because now I have
+item name and then I have the price,
+right? But all of these are unique. So,
+right now I can, you know, uh analyze my
+data in a in a more I guess convenient.
+It's much more convenient to have
+non-duplications in my data. Okay. I'm
+going to name this one chipo
+dd which is drop duplicates. Okay.
+Done. Okay. And then I want to sort the
+results by the unit price. So I want to
+see which item is actually the most
+expensive. Okay. This is going to be
+sorting. Okay. So I'm going to do shipo
+that I have dropped the duplicates.
+Right. And then I want to do dot sort
+value. Okay. And then I'm going to say
+buy. Okay. So here's the thing. If I
+only sort the value by unit price. So
+let's try that first. Okay. So unit
+price.
+Actually what I what I want to do is I
+want to sort by item name first. Okay.
+You'll see what happened. Okay. So the
+first thing is you can see that there
+are duplication in item name but it's
+duplicated in here because it's actually
+different price. Okay, again with this
+two, this one has the same name but it
+has different price. Okay, so I think
+might be nice if you can sort the item
+name first, right? But then within the
+same item name, I actually want to sort
+the price from high to low. And this
+kind of thing is called the multi sort
+operation. Actually, you can do that in
+Excel too. But in panda, all you need to
+do is actually uh just putting in more
+things in your list. You can see that I
+can say buy it is followed by a list,
+right? If you put uh if you put in more
+than one items in here, it's actually
+going to do multi sort. So I'm going to
+do item uh price. Okay. And right away
+you can see that I have uh item name
+sorted first, you know, according to the
+alphabets, right? And then within that
+same item, I'm going to sort the price
+from low to high. Is that pretty cool?
+So that is multis sort in action right
+now.
+And even more than that, you know, even
+cooler than that is actually if you want
+to make, you know, the item name sorting
+in a certain direction, but then the
+item price in another direction. You can
+also do that too with just a simple line
+of code. So I can do ascending, right?
+Usually when you do ascending you just
+say true or false but you can make it
+into a list and then you can say that
+you know what for the item name I want
+my uh alphabet to go from A to Z. So
+true. So from low to high but then for
+the price I want the high to low. So
+that means that it's going to be reverse
+sort for the for the price. So right now
+I have if you look at the same item name
+now my price is actually from high to
+low. Okay. So that multis sorts
+operation I think it's very very very
+very cool because you know what if you
+have you know like a really complicated
+like high multi-le sorts your code still
+look the same and then you know it looks
+pretty uh readable to me I think.
+Okay. And then if you want to display
+the first 10 row as I was mentioning in
+here, then you can do multiple things.
+You can even rewrite your data because
+sometime if you just only sort your
+data, then you can rewrite it back into
+the original data. That's would be no,
+you know, no problem. You didn't lose
+any data, right? And you can do shipo
+dd.
+And that will give me you know couple
+actually if you do hit 10 then that will
+give me the first 10 rows of you know my
+my uh results. Okay.
+Okay. So that's uh that's one way to do.
+Okay. So let's move on to do something a
+little bit more involved. So I want to
+see the item name with the unit unit
+price larger than 10. Okay. $10. Okay.
+So the first thing is right now if I
+work with my shipo DD data you can see
+that my item name is actually uh you
+know it's duplicated right so I want to
+make sure that my item is actually not
+duplicates anymore. Wait actually sorry
+the name should also be unique and then
+I want to make sure that unit price is
+larger than so first I want to create
+the boolean filter. I want to filter all
+the item with unit price larger than 10.
+Okay. Okay, so let's do just that. I'm
+going to say chipo
+dd, right? I'm going to choose the unit
+price. Okay, larger than 10. Okay, this
+operation will give me boolean indices.
+Okay, so this one will give I can put
+this result back into my data frame to
+filter just the one with uh price larger
+than 10. So filter like that. Okay.
+But then if I put this one back, you can
+see one thing that's going to happen.
+Filter, right?
+Okay.
+So, right now, uh, it's okay, but then
+the name is kind of duplicated, right?
+Item name duplicate. That's a lot,
+right? So, what I want to do is actually
+I want to drop duplicates so that I I
+only see the first item. Okay? So let me
+just do this. I want to drop duplicates.
+Okay. And I want to do subset
+equal to item name.
+Okay. Like that. And then I want to keep
+the first just keep the first
+occurrence. Okay.
+And there you go. Now I have all the
+item names that actually unique, right?
+and then I know the price of it too.
+Okay, so that's kind of thing that you
+can do you know in one line of code
+basically with this kind of uh
+operations. Okay,
+next up I want to see what is the most
+popular item. Okay, so right now I I
+need to do ordered counts. Okay. So
+right now what I can do is I want to go
+back to my original data. So chipo the
+one that has lots of duplicates, right?
+Because this one I want to count them.
+Okay. The idea is that I want to see if
+uh you know there's a lot of orders uh
+correspond to that particular name. So
+what I can do is I can do chipo and then
+item name, right? I just pick one column
+that has the name, right? But I want to
+do dot value count. So I want to see you
+know how many occurrence of this name
+and that will give me you know very
+easily the name of the of the items but
+then the count that occurs in that
+particular columns right and this one I
+can see right away that you know the
+customer order she can both the most
+okay I guess that's pretty uh delicious
+I'm sure okay and if you just want the
+uh uh just the first 10 then you can do
+head 10 like that
+okay
+you know in the uh in most of the things
+that you do in data science uh usually
+if you if you uh usually you just need
+an answer so sometimes you just have to
+do something quick like this and this is
+very good for that like just find some
+quick answer for the things that you are
+interested in this kind of you know
+library is very very good because it
+allows you to do chaining operation like
+this it's actually quite powerful
+Okay. Uh, next up, what's the uh the
+stats or unit price of most popular
+item? Okay. All right. So, as as I
+mentioned, I know that the most popular
+item is called chicken bowl. So first I
+want to filter uh whatever my data
+extract only the line uh the row with
+the chicken bowl. Okay.
+So first I want to have the filtering.
+So this one filtering right. I want to
+do shipple again and I want to do item
+name but now I know that it's going to
+be equal to chicken bowl.
+Okay. again it will give me a bunch of
+answers. I'm going to keep them as a
+filter field like this. Okay. And then I
+can put this filter back into my data
+frame and then filled like that and that
+will give me all the rows that contain
+chicken bowl. Right? And I want to do
+the stats meaning and max and average
+and things like that. And a very very
+good function for that is called
+describe. Okay, I have kind of mentioned
+this one, you know, couple weeks ago,
+but I'll just put it in here. Okay, so
+right now if you uh call the describe
+function, it will just pick only the
+column with numeric value and then it
+will give you uh you know all the basic
+stats that you know you might want to
+see. For example, I can see that you
+know the item fries for chicken bowl
+there's a mean value of about $10. Okay.
+But then there's also I don't know why
+32.1
+uh almost $33 for this one. Oh, I think
+that's because that's a quantity. Okay.
+So that's fine. That's okay. All right.
+But again, maybe the unit price might be
+more revealing, right? The mean value
+for the uh unit price is about, you
+know, 9.6, but then the chicken bowl
+price can also go up to 11 uh, you know,
+at some point. Okay. And as and I guess
+as cheap as $8 too. Okay.
+Okay. So, what is the 10 most expensive
+item ordered by unit price? Okay. This
+one should be just sorting. Okay. So,
+let's check this one out. Chipo. Okay.
+I'm going to choose the one with the
+drop duplicates because I only need the
+price. I don't need, you know, the the
+duplication of the item name. So, I'm
+going to say shipo dd. I'm going to do
+uh sort, right? So, I'm going to do sort
+value.
+Okay. By and then the column name is
+called price, unit price.
+Okay. And I think that's it. Okay. That
+one is actually from uh low to high. So,
+actually I want to do from high to low.
+So I do ascending
+equal to false.
+Okay. And that will give me from high to
+low. Okay. So the uh the most expensive
+item is actually this baba
+baba salad bowl. Okay. I never heard of
+this. Okay.
+Some I don't know Mexican foods in here.
+Yeah. And again, if you want to just
+pick up the the 10 most expensive uh
+items, then you can do head 10 and that
+will just give you 10. Okay, so it goes
+from babako salad bowl to kitas bowl.
+Okay, very good.
+Next up is how many times was a veggie
+salad bowl ordered? Okay, so that's uh
+filtering to see you know the ordered
+how many order you know correspond to
+this salad bowl. Okay. So I can do
+filtering. So chipo
+and then item name. Okay. Equal
+veggie
+salad bowl. Okay. Again this is the
+filtering right and then I can just say
+put this one back into my data frame.
+Okay. And then these are all the row
+correspond to the salad bowl. But then
+if I want to see if I want to count how
+many time this one got ordered then I
+can just do shape that will be the
+easiest way. So right now it's get
+ordered 18 times for example. Okay.
+And you can also do something even more
+um you know uh even more elaborated.
+Right. This one, how many times did
+someone ordered more than one can soda?
+Okay, so we have to do with quantity. We
+have to do item. Okay, so I want to do
+the filter with multiple conditions.
+Okay, so first I want to do filter one
+equal. I want to say shipo item name
+it's going to be equal to can soda
+and then I have future number two which
+is chipo and then I would say um
+quantity
+this one's going to be larger than one
+okay so almost like a movie uh filtering
+things that we did you know a couple of
+weeks ago right and then what I can do
+is I can to uh chipo but then I want to
+put both filter in here.
+Okay. And you can see that right now if
+I do this I can see that I only filter
+the row with item name and then the
+quantity is uh larger than one right and
+then if I want to see how many times
+that means that I just need to inspect
+that the row number or the the count of
+all the row so the shape. So that's
+going to be 20. So there's 20 times that
+people ordered more than one can soda.
+Okay. And and lastly, this one is a bit
+complicated, but I want to show you the
+power of this library and things that it
+can do. Okay. So this one I want to
+choose item with fresh tomato salad
+salsa as ingredient. So this one is
+pretty pretty uh complicated. you let me
+let me let me explain what I'm going to
+do. So if I look at shipo DD first okay
+I'm going to see that some of the item
+actually contain uh what tomato salsa.
+Okay
+right here tomato salsa. So I want to
+pick out all these item that contains
+the word tomato salsa in the
+description. Okay. So this one is a bit
+more complicated. So let me show you
+what uh what I can do. Okay. So, first I
+can do shipo dd, right? And I want to
+choose the description. Now, show it
+description. So, that contain the
+ingredients. Again, if I uh just just
+run it, you can see that this one is a
+series, right? It's a column that
+contains all these ingredients, right?
+But I want to check if it contain tomato
+salsa. So, I can do dot string dot
+contains. Again, this one is a function
+that's extremely useful when you deal
+with string. So, if it contain some of
+the things that you specify in here,
+it's going to give you true. Okay. So,
+I'm going to ask, so show me the row, I
+guess, that contain fresh
+tomato
+salsa.
+Okay? And again, it's going to give you
+the boolean again. And you can use them
+as a boolean index again, right? So I
+can say this one will be my field. Okay?
+And then I can do shipo dd field.
+And there you go. I have about 62 item
+names that has the tomato salsa in it. I
+mean there there are some duplicates
+names in here because you know the it
+depends on the unit price too. Okay.
+Okay. This one is not too bad. But check
+out the last one. The la the last one is
+pretty comical. Okay. So I want to add a
+new columns. Okay. Called the number of
+ingredients. So it should count the
+number of ingredients in the short
+description. Okay. So that is pretty uh
+pretty complicated in terms of when you
+do this you have to look into uh you
+know the list of this and then kind of
+extract how many ingredients it has and
+build a new column. Okay. So if I were
+to do something like this again I want
+to prototype my code meaning that I want
+to do step by step. So let me show you
+this. I want to do shipo dd. Okay, you
+can choose any um you can choose any any
+data you want. Okay, chipo or shipo dd
+is fine. But then I want to check out my
+num ingredient.
+Okay,
+first I want to do wait what happened
+here? Shipo sorry actually I want to do
+choice description.
+Okay. Again, if I do this, you're going
+to see that it contains the num uh you
+know a string, right? With the uh uh
+with the list of uh I guess with with
+the list of ingredients in here. Okay.
+So, what I want to do is actually I want
+to extract all of this out. Okay. But
+it's a string, right? So, I need to have
+like a string methods in here. So, I can
+do dot string. Okay. And I can do first
+I want to get rid of all of this
+brackets in here. So this brackets it's
+kind of uh in my way because I want to
+separate things but I don't I don't want
+brackets. So I want to replace okay uh
+the brackets like this with just empty
+string. Okay. And you can see that now
+my uh column does not contain any uh
+opening brackets anymore. Okay. But I
+can do even more. Or I can do dot string
+one more time. You know what? And then I
+can even uh do the new line because it
+looks nicer. Okay. I can do this dot
+string like this. Can I do this? Um Oh,
+okay. I'll just do string. And then I
+want to replace one more time. And now I
+want to do the closing brackets with
+empty string. Okay. And now all of my
+data is it's much much cleaner. Okay.
+And then what I want is actually I want
+to uh kind of split things, right?
+Because I know that my ingredients
+actually splitted uh separated by this
+column, right? Uh this comma right here.
+So I want to do string dotsplit. Okay,
+again this one you have to kind of know
+uh the methods, but I want to show you
+how we can just keep chaining things. So
+I want to split the string by comma.
+Okay. And that will give me a string. Uh
+I kind of like a list of things uh
+separated by the string. Okay. And then
+what I want to do is actually I want to
+apply the len function. And now I got
+the number of ingredients. Okay. So
+again this one is pretty long. So let me
+just format the cell for you. Okay. It
+goes like this. Okay. So again, this one
+it's pretty long, but the way that I do
+it is that I just kind of chaining the
+operation and then kind of prototype my
+uh my data. Okay. And lastly, I can just
+do this. I can just do a shipo and then
+the uh num ingredient. Okay. So right
+now I can do this the new column. Okay.
+Wait, something wrong in here.
+Uh I think I should not have this one.
+Let's put it back here.
+Oh, actually,
+let me just run the whole thing. Okay.
+No.
+Oh, shipo DD. Sorry, I uh I got the
+wrong one. Okay, got it. Okay. And then
+if I want to sort the the um my item
+with the most the highest number of
+ingredients, I can even do that too. So
+I can do shipo dd sort value
+by and then I can say num ingredients.
+Okay. And then ascending equal to false.
+Okay. And there you go. I can have my
+item with a lot of ingredients in here.
+And yeah uh you can see something like
+this. Okay. All right. I know that this
+one is kind of intense in here. Okay.
+But um I just want to show you you know
+how you know like your data analysis
+with panda typically look when you want
+to do like sorting and filtering
+operation. Okay. Uh you know you'll have
+more more chance to to practice you know
+in the homework and also in your in your
+project which actually I'll I'll talk
+about it uh right after this. But I'll
+give you some you know 10-minut breaks
+and I'll see you later just a bit. Okay.

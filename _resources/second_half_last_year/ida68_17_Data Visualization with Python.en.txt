@@ -1,0 +1,1163 @@
+Hi, so welcome to the uh the second part
+of our lecture. Okay, so for here I'm uh
+I want to do the uh the visualization.
+So this will be uh lighter mentally.
+Okay. So suitable for those who are
+getting uh tired uh after the first uh
+half which is quite intense I would say.
+Okay. And in order to do that, I think
+you need to uh go to uh my our uh
+website one more time. Let me just type
+in
+the URL. If you want to see
+this will be my our website. Okay.
+Okay. I'll just put it here. And I'm
+going to go to data visualizations.
+Okay.
+And you can uh download the zip files.
+Okay. And then I can uh uh move it into
+my uh folder and open in VS Code. And
+what I want you to have is something
+like this on your screen. Okay.
+All right. So, let's keep going. Okay.
+So in here uh I don't have the exercises
+and solution file in separate uh I guess
+files because uh I guess you can kind of
+look around like for the visualization
+that's a thing where I think it's just a
+matter of knowing that such uh syntax
+exists and you can uh you can kind of
+like remember uh get used to it by the
+if you uh if you keep using it uh uh
+multiple times. Okay. So and again this
+one would be the area where AI would be
+able to help you quite uh quite well
+okay because a matter of just seeing how
+you would do it okay not nothing in
+terms of like you have to think about it
+that much okay so yeah so but again I'm
+going to start with the new files C01
+dot ipy nv and I'm going to copy uh the
+content from time to time because it's
+kind of long okay so first I want to
+start with the data okay so I want to uh
+I guess the uh the library okay and the
+first library that we want to use is
+actually called Panda okay so Matt plot
+lib is the underlying library for
+plotting but I'm going to plot it
+through panda most of the time because
+panda is pretty uh pretty good in doing
+the data exploratory analysis okay
+okay and uh for that I'm going to resort
+to the d oh I want to actually I want to
+put it in here so that I get access to
+the the data.
+Okay. Like that. And then this one here.
+Okay. All right. So, uh the data that
+we're looking at is uh it's called iris.
+Okay. So, let's uh let's check it out in
+Excel.
+Oh, okay. I have a lot of things in
+here. I need to get rid of it.
+No, I just close everything. Okay, so
+let me do it again. Okay. Um I don't
+need this one.
+I don't need this. Okay. And need my
+Okay. So maybe just visit the Iris data
+first. Okay.
+All right. Um just uh do that. Okay.
+Okay. There you go. Okay. So uh so iris
+data is the toy data that uh machine
+learning people do uh start with when
+they first learn about you know like
+models in machine learning and this one
+we're going to use it for uh
+visualizations okay so it's a flower
+okay and it has different types of
+flowers okay settosa veric color and
+also virginica so there are three types
+of iris uh uh three types of flowers in
+ir Iris species I I would say three
+species
+in I for Iris flowers and then for each
+of the specy there are different
+attributes that are kind of like varies
+among different species. Okay, so uh
+sele length sele width petal length and
+petal width. Okay, that's all you need
+to know but we kind of want to to
+visualize this data in a in a more easy
+to understand uh manner. Okay, so let's
+do uh visualization. Okay.
+Okay. So, I'm going to down uh import
+the data. So, this one is in CSV.
+Actually, need to run this one one more
+time.
+So, I'm going to go for PD read CSV and
+then data and then uh iris dot CSV.
+Okay.
+Uh, and I'm going to put it equal iris
+variable. And then I'm just going to see
+what it is. Iris.
+And hopefully that will work. Yep, that
+works. Okay.
+All right. So, let's uh let's try uh
+just a basic data inspection. Okay. So,
+I first I want to see the species. Okay.
+So, I'm going to say for iris, right? Uh
+species
+dot value count. This is actually my
+favorite uh meth uh methods in here. So
+it's going to say that we have 150 rows
+of data and 50 of them will be stosa 50
+another 50 for versol species and then
+the rest for virginica. Okay. So uh it's
+pretty uh equally distributed data. It's
+actually that's why this is uh the the
+the toy data for machine learning
+because it's uh it has it's a it's
+balanced basically. Okay, but that's not
+the point here. Okay, so what what I can
+do next is actually I can start to do
+maybe like a a bar plot. So iris, right?
+Species. Okay, and I want to do value
+counts, right? Again, this is just a
+number, right? And just a text, right?
+But then I can just make it nicer by
+plot
+bar.
+There you go. That looks uh nicer,
+right? In comparison. Hopefully I can
+convince you that this one looks nicer.
+Okay. Again, uh whatever you're
+returning from value counts actually
+series. Okay, series data frame and
+series in pandas, right? Series has the
+method called plot.bar. Okay, which uh
+it's going to give you the bar plot.
+Okay, so something like that. Okay, and
+usually you know when you use panda
+usually you end that's that's where you
+end here. Okay, you don't need to do
+many much more customizations because
+panda is more like quick quick
+visualizations, right? But if you want
+to do more customizations actually you
+can and you can go quite crazy in it. So
+let me show you how to do it. Okay. But
+uh normally I would I would recommend
+maybe using another library if you want
+to do like a really really uh like a
+in-depth customization for your for your
+plots. Okay. So I'm going to start with
+uh the same uh I guess I've just typed
+it again just to show you. Okay. So I'm
+going to say uh iris right species
+uh and then dot value count. Okay.
+Value count with no s here. Okay. Dot
+plot dotbar. Okay. But I can say that
+now I want figure size to be different.
+So fixed size equal 8 by six. So I think
+the width and the height. Okay. 8 by
+six. And now it's even larger. Okay.
+That's too large. So I'm going to say
+maybe uh 6x4
+because my my screen is a little a
+little bit small. Okay. So this one is
+smaller size. Okay. What can I What can
+I do next? I can change the color. I say
+coral. That's what I I thought was nice.
+Okay. I thought it was nicer. Okay.
+Change the color. Uh I can even make the
+H color. Okay. H color equal black.
+Again, as you can imagine that all of
+this, you know, just a matter of seeing
+how just just a matter of knowing or
+kind of recognizes it's there, right?
+It's there's nothing uh to to I just
+have to remember or ask AI about it.
+Okay. There's not nothing complicated
+about it I would say. Okay.
+All right. And uh the thing is that
+whatever showing here, okay, the
+underlying engine behind Panda
+visualization is actually Mattplot
+lipped. Okay. So, so you can use
+something that you have seen before very
+briefly, but I can show you now that
+Mattplot lip you can use metplot lip
+syntax to customize this one even
+further. For example, I can start with
+uh this plt which is the kind of like
+the object of metplot lip to handle the
+figure. This is the figure. Okay. So, I
+can do plt.title.
+It's going to apply the title to the
+figure below. So I can say count
+of each bar
+of each specy. Right?
+Okay. Something like that. There you go.
+I got the title. Okay. And what I can do
+is the label. So plt.x
+label.
+And that will be species.
+And if I run it, you can see that no, I
+got species in here. Okay.
+Uh and unsurprisingly I can do Y label.
+Y label. Okay, that will be the count.
+So also it's always good to label your
+axis. Okay, and then you know this one
+is a bit uh it's taking too much space.
+So let me rotate the the text a little
+bit. So plt dot x tick. Okay. And then I
+would say the rotation
+equal 45 degree rotation.
+And that one's uh it's more compact.
+Okay. And then I can even say that I
+want the layout to be tight meaning that
+you know kind of like make the figure as
+small as possible without like uh the
+padding and things like that. So tight
+layout.
+Okay. And this one, yeah, it's make uh
+make things uh tight, I guess. Okay. And
+you know, the last one is kind of not
+not necessary uh especially for the
+Jupyter notebook where it's always going
+to be showing the uh the figure, but in
+in other environment, if you want to
+show the figure, you have to say plt.ch.
+And uh and that that's why it's written
+in here like this. Okay.
+Okay. So again, you know, that's just a
+matter of seeing it once and and and
+kind of recognize that, you know, you
+should if you want to do it. It looks
+something like this and you can uh uh
+consult the documentation or AI uh if
+you if you need the the actual specific
+syntax for that. Okay. Okay. So uh the
+thing is that uh if you look around
+online or if you you know get answer for
+AI, there might be another way of doing
+formatting with metplot lip. Okay,
+because there are the kind of like the
+conventional way which is uh starting
+with PLT. Okay, and there actually
+another kind of like a more modern way
+is called the objectoriented uh format.
+So let me show you uh how to do it in
+both way. Okay, both way. Okay, so
+another way that you can do because you
+might see something like this. Okay, so
+again I'm going to go uh actually I'm
+going to start from the the first line
+here.
+Okay. And this line if you if you were
+to run it, it's actually plotting
+things, right? Okay. But then actually
+it's actually returning something called
+axis. See see what's uh what's typing is
+in here. Okay. This thing is actually
+what's returning from this function
+right here. So bar returning access.
+Okay. So I can keep this one here. So ax
+equal.
+Okay. And what I can do is actually I
+can use this axis to set and all the
+attributes that I did uh previously but
+the syntax is slightly different. Okay.
+So ax set title and I'm going to say uh
+count of each specy.
+Okay. And then I'm going to start with
+ax. Okay. And then I'm going to set x
+label and that's going to be species.
+Okay. And then ax dot set y label. And
+that's going to be count. Okay. Ax dot
+set y. Oh. Uh again, but this is where
+it ends. Okay. So, if you want to do the
+rotation, actually, you got to go back
+into this syntax right here. Okay. So,
+I'm sure there's a way to do, but uh I I
+just I thought it was quite easier to do
+it this way. Okay. So, you know, I think
+from now on I'm going to stay uh for
+just for uh brevity sake, I'm going to
+stay with the uh uh conventional syntax
+because it's uh I guess easier to
+understand. Okay, but just keep in mind
+that uh if you look around online or get
+answer from AI, you might be seeing
+something that looks a bit different
+with ax uh which is called the kind like
+a more modern syntax format to lip.
+Okay, that's all I want to say. Okay.
+But again, you know, just a matter of
+seeing it, I guess. Nothing nothing more
+complicated than that. Okay. All right.
+So, let's uh let's let's from now on,
+let's do something fun. Okay. Just a
+kind of uh do the gallery of
+visualization of things you can do.
+Okay. So, I can do horizontal plot,
+shall we? Iris species. Okay. Uh value
+count, right? Dot plot. But now I want
+to do
+bar H. So, horizontal
+plots. Okay. And again, all the
+customization you can do uh similar to
+what you have before. And um just just
+to save you some time, I actually kind
+of uh uh done this for you because uh
+it's going to take a long time to type
+all of this every time. Okay. So, let me
+show you how it works if I were to do
+like a full like more uh full
+customization. Okay. So now it's uh you
+know new color and all these labels and
+things like that. Okay.
+Okay. What about the pie chart? Okay.
+Pie chart is pretty popular when you
+want to compare uh the counts, right? So
+let's do that. Iris species, right? But
+now it would uh value counts one more
+time. But now it would be plot.py.
+There you go. Okay. Pretty quick, right?
+to do. Okay. And if you want to do even
+more uh I guess more customization uh I
+have shown you that you can uh get more
+options or arguments into this and then
+you get it looks quite nice. Okay. So
+what I did is I do the uh uh kind of
+like the uh the formatting of the
+number. I do the start angle color and I
+pick different color for each of the
+area things like that. Okay.
+Okay. So now we just uh what we did is
+just we uh we were focusing on the
+columns which is the the last column,
+right? So if we I think it might be nice
+to open uh it this in Excel so you can
+see.
+Okay. So most of the part that we uh so
+for uh what we did uh previously we
+focus on the visualization of this
+column just the species right what about
+all of this right we want to make sure
+that we can understand you know like the
+the attributes of each species right so
+that is when you know the uh uh uh the
+data in the long format becomes
+extremely helpful right in plotting I
+think if you keep the data in the long
+format it's actually very easy to plot
+as I will show you here.
+Okay.
+So I want to the bar plot of uh okay the
+his uh the the histogram of all the uh
+uh the sele okay so let let me just pick
+one column okay so this one I can pick
+one column it doesn't have that doesn't
+matter what you see sele right I can do
+a histogram okay of the single column
+okay so keep in mind what you're seeing
+here is actually just picking the sele
+length right and then just do the
+histogram of this colum column right
+here.
+Okay. But then you know one column is
+not enough, right? So maybe I want to do
+uh all the columns and pandas. Uh oh,
+okay. And then I have uh if you want to
+format it, there's another way to do
+like this one. Uh changing the bin size
+and changing uh you know the color and
+things like that. So let me show you
+this.
+Okay. and this one.
+Okay. So, just make it look a little
+nicer. Okay. Again, you can kind of
+consult uh you know the name, you know,
+it's it's pretty self-explanatory,
+right? Okay. But what I can do is
+actually I can do iris dohist without
+you know picking the column. And this
+one is pretty cool because it shows you
+all the numeric uh the histogram of all
+the numeric column. Okay.
+Pretty cool. And then if you want to
+pick just a particular column then you
+can do that too. I can say sele
+uh sele length
+right and then I can pick uh sele width.
+Okay. And then just give me two columns
+like that. Okay. So, but I mean uh if we
+don't have uh many columns and I think
+seeing everything is good, right? And
+the histogram is good because it shows
+you the range of your data, right? And
+then maybe you can see the outlier and
+then you can see that there are two
+groups in here. So that's pretty good
+indicator of you know like a different
+species. Okay.
+All right. And then if you want to do
+even more customizations on the
+histogram then there are number of bins
+there are colors and things like that.
+So let's uh explore this one a little
+bit shall we? Oh here
+okay so I didn't change the color but I
+sh I set the edge color I set number of
+bins. Okay I can make it into something
+even more detail
+something like that. Okay and then the
+figure size which is the size of the
+whole figure. Okay.
+Okay. So, histogram is nice, right? But
+box plot is something I highly
+recommend. Uh if you have a lot of
+columns, box plot is very compact. Okay.
+Let's show uh let's check out box plot.
+Iris dotbox plot. Okay. And again, if I
+don't do any columns, it's going to do
+the box plots of all the columns. And
+you see how easy this is, right? Uh I
+mean if you have to plot this using
+other type of tools I think you have to
+click a lot but this one is to show you
+all the uh kind of like the range and
+the outlier and the median and all this
+25 and 75 percentiles of your data. So
+box plot is pretty pretty useful. Okay.
+And if you want to make it even more uh
+even more uh elaborated then yeah you
+can do it. So I'm going to show you
+customization for the box plot again and
+you can read around. Then there will be
+this one. It's actually not that much
+but cleaner. Basically do some rotation.
+Get rid of all the the the grits and
+things like that. Okay. Make the size a
+little bit bigger with the title.
+Okay. So next up is you know what I want
+to do uh plot the box plot by species.
+So that would be even more um even more
+detailed. So let me show you this one
+because you know what I have box plot
+for all the for for the entire columns
+right but then you know sometimes I just
+want to do it by the species and check
+this one out. It's very easy to do.
+Okay. So, iris
+uh dot box plot.
+Okay. And by equal species and again you
+can if you recognize the name of uh the
+argument by it's almost like group by
+right we're going to group by species
+and then do the box plot of each
+species. So
+there you go. So this one is super cool
+right? So essentially what it's doing is
+like it's going to do um species right?
+There are three species in here. And for
+each of the species, uh I guess for each
+of the attributes, okay, it's separate
+by each species. So you can see that you
+know uh uh each species actually has
+like the uh the groups of attribute the
+the uh I guess the uh uh the range of
+the attributes actually different. And
+this is why if you want to do like
+machine learning prediction model, it
+works with this data because you can
+kind of you know uh differentiate each
+of the uh species by uh some of the
+variables in here. Okay.
+Again, if you want to do uh the full
+customization or just make it a little
+nicer, uh you certainly can. Okay. So,
+looks like this.
+There you go. Uh I would say that that's
+one smaller I guess. [clears throat] Uh
+the text is smaller.
+Okay. So box plots's good right. Uh the
+next one is scatter plot. This is also
+very good to see the trend or
+correlation if you want to be more
+specific of your like your attributes
+and your uh whatever you're looking at.
+Okay. So it's called scatter plot. Okay.
+So iris dot plot dots scatter.
+Okay. And for here, if I just do this, I
+don't think it will work. Let me let me
+see. Okay, it doesn't work because it
+needs to I need to to say what would be
+my x and y because that scatter plot is
+like a dot onto the plot, right? So x
+would be uh sele
+okay and y is the sele width.
+There you go. I got this scatter plot.
+Okay. So, essentially what I'm doing
+here is that I'm kind of uh I'm plotting
+sele length and sele width. So, I'm
+plotting length and width uh together as
+a dot on my two dimensional graphs.
+Okay. And uh you know, if you want to do
+even more uh elaborate plots, you can do
+that too. And this one's kind of cool
+because you can uh separate uh your
+species by color. So let me show you how
+how you would do this.
+Okay. And for this one I need to specify
+what the color is going to be. Okay. So
+I'm saying that there is a scatter plot,
+right? But then the color is going to
+change according to the species. I can
+even do that too. And this one's good
+because now you can see that you know
+there are certain uh like the red one
+which is the stosa is actually quite
+different from the other ones. something
+like that. Okay.
+Okay. Uh so this one it's a scatter plot
+for just one kind like two sets of
+variable, right? But then once you start
+to have many columns and maybe it's good
+to see you know like the scatter plot of
+all of this you know like in
+combinations and that is called the
+scatter matrix. Okay. And for this one I
+need to import uh one more things from
+here. It's called the uh scatter matrix
+function. Okay. But it's something that
+you can do very easily in Python. Okay.
+So I'm going to import the scatter
+matrix and I'm just going to put uh I'm
+going to call this function and then put
+my uh data frames inside and then there
+you go. This one is super cool uh uh in
+my opinion because it allows you to kind
+of see uh the trend according to all of
+these variable. Okay. So what you want
+to see it's actually you want to see
+that if there's any correlation between
+all of these attributes and and for the
+uh for the data modeling uh sometimes
+you don't want to see trend too much
+because all of this is actually my X
+right X meaning the feature you don't
+want the your feature to be highly
+correlated so this is something very
+quickly easy to look at uh you want to
+judge how kind of dependent your your
+features are okay So, okay. And if you
+want to go kind of a little bit more
+crazy on your uh matrix uh scatter
+matrix, you can. Okay. So, this one for
+a a more a nicer version of it. Although
+quite big, rather big. Okay. But, you
+know, you can do that too. Okay. But
+usually I just stop at the first one
+because usually I just want to see the
+data real quick. And usually I just
+adjust the size. That all that's all I
+did. Okay. Okay. And then the the last
+thing is called the density plot. Uh the
+density plot I don't use it that much
+but uh for people who try to uh work
+with statistics or uh it's called the
+probabil probability density function
+then maybe they are interested in the
+density plot. So uh I don't do it that
+much but I'm going to show it anyway. So
+KDE so I don't know if that's uh ring a
+bell for you guys or not. uh something
+to do with the uh uh the uncertainty of
+your data and things like that. Okay.
+And if you want to do something pretty
+uh elaborate uh feel free to do so using
+uh a more specification like this. Okay.
+Okay. So right off the bat, Panda
+Spitical in terms of easy to use or
+quick uh you know quick glance into your
+data. But once you want to go a little
+bit more like a kind of presentation
+part, I think the other one is highly
+recommended. It calls seabour.
+Okay. So seabour actually is based on
+metplot lip again. Okay. But then
+seabour kind of like write uh kind of
+sits on top of metplot lip and provide
+even you know nicer more modernized uh
+look to your uh visualization. So I'm
+going to do pretty much the same thing
+we did last uh in uh in Panda but with
+Seabor so that you can kind of see how
+it looks and you know what's the syntax
+looks like. Okay. So first I'm going to
+load Seabor. Okay. So I think I'm going
+to stop typing because it's going to
+take too long because uh usually all you
+did all you need is just you know you
+know the syntax and and that's all you
+need. Okay. So I want to read the iris
+data and then uh just kind of glance at
+the data. Okay.
+And I want to show you that it's
+actually um looks pretty much the same,
+right? Uh you just have to call
+something and then and then give it the
+data. Okay, that that's how C1 work.
+Okay, so you're going to start with
+Wait, you know what? Uh might be nice to
+start from the the blank. Okay, so or
+else I'm going to explain too fast.
+Okay, so let me let me do that again one
+more time. So I'm going to import this.
+Okay.
+And I don't need this one anymore.
+Okay. And
+you go. Okay. And I'm going to load the
+data.
+Okay. So for seabour usually if you want
+to get something if you want to see
+something uh right away uh the syntax
+always going to be the same. So SNS dot
+and then whatever kind of plot you want.
+So this one is going to be count plot.
+Okay. So I want to plot the the bar uh
+the bar chart uh that shows you the
+number of flowers. Okay. And you can
+give it the uh the data. So seaborns
+actually works very well with panda data
+frame. So I can give it the iris data
+frame and then I can say that my x can
+be equal to species because all you need
+for the count plot is whatever your axis
+that you want to separate it by and
+there you go. Okay. So as you can see
+that it looks pretty much the same as
+what we had with panda and you know no
+surprising here because it's uh it's
+based on the same uh library met potl
+under the hood but corns actually allows
+more uh customization and you can work
+with you know themes and things like
+that. So for more you know advanced
+looks and feel uh right now I'm just
+going to keep it simple. So uh you know
+uh right off the bat looks the same
+right. Uh so you can also do some more
+customization with Caborn 2. Okay. And
+you can see that it's gonna be pretty
+much like what you did with Panda
+because the underlying customization is
+actually just uh um just metal lip
+again. Okay. So right here. So you can
+do color uh age color line width and
+then everything else something like
+that. Okay.
+Okay. So uh if you want to do the
+horizontal uh bar plot you can do
+sns.ountplot
+right and then I'm going to say data
+equal my iris data frames okay and then
+y is going to be equal to species. So
+instead of setting uh the x right the x
+going to give you the vertical vertical
+bar but I can do the horizontal bar by
+setting y instead. Okay. And again I
+want to show you a more uh elaborated
+customization. So something with uh
+again with method lift
+then you get something else. Okay.
+Oh not this one. Okay. So but usually
+you start first with the simple syntax
+and you can start adding things later
+on. Okay. Next up is going to be
+histograms. Okay. So I can do histogram
+with C12. SNS dot hits plot. Okay. And
+then data is going to be equal to iris.
+So it's going to be the same, right? And
+then I'm going to say x uh it's going to
+be equal to sele. Okay.
+Okay. So histogram. Okay. And as you can
+imagine that you know you can customize
+this one even further by just adding
+more things into
+uh the uh the arguments and also more
+stuff with Matt plot lip with plt one
+more time. So let's see here I add bins
+and color it color and all of the
+customization with mattplot lipped.
+Okay. And again it looks like this.
+Okay. Definitely nicer I think. Right.
+Okay. Uh the next stop is that you know
+what I want to start plotting in seabour
+but I want to separate things by uh uh
+by uh by species now. Okay. So this one
+is when your um your knowledge of uh
+pwatt and melting become useful because
+seabour if you want to start to plotting
+things and kind of like separate into
+different dimension uh working with the
+long format is probably the most
+convenient okay so what I want to do is
+actually I want to melt the data okay so
+let's see let's see how I do this okay
+so keep in mind that right now your data
+is like this right but I want to melt it
+okay So I want to melt it like this.
+Iris domelt. Okay. And I want to keep
+the ID variable. So the one that I want
+to keep is here. So species stay the
+same. So ID va. Okay. Equal species.
+Or
+okay. But then I want the value. Okay.
+The value var. Okay.
+Okay. To be all of the things that I
+want to uh to melt. Okay.
+Okay. So all of this all of this
+actually it's going to turns out to be
+in one column. Okay. So all of this in
+one column. Okay. So this one is a bit
+backward, right? Usually you will see
+the index column uh on the left side,
+right? But this one I just put it on the
+right side. But you kind of have to
+imagine that you know if if if if it
+were like before then it would be
+something like this.
+Okay. It would be like this. Okay. So
+the index on the left side and whatever
+you want to combine into one column. So
+we call all of this. Okay. So the value
+v for me is going to be equal to sele.
+[snorts]
+Okay. sele
+uh okay I just type it in width okay
+petal length and then
+petal width
+okay and then I want to uh name the new
+the newly created column called features
+okay so war name equal feature
+Okay. And then I want the value
+name equal.
+Okay. A value.
+Okay. So actually this one it's uh it's
+uh additional. Okay. I would say um I in
+case I have more things but actually I
+can just do this without uh this this
+additional arguments. So if I want to
+refer back into what I what I told you
+before actually I I don't use this uh I
+don't use this argument because if I say
+that my specy is my index right I the
+panda is going to always assuming that
+the rest is actually it's going to be
+combined okay so I don't even need to
+type this okay this will be similar to
+what I show you before okay that I think
+that will be even easier to understand
+okay there you go Okay. But I mean I
+just uh I guess in my solution that I
+have here actually I specify uh uh
+explicitly what I want to combine. I
+guess that that's what happening here.
+Okay. So uh as you can see that you know
+like my uh columns in here uh get kind
+of melt into one long column called
+features and then I have the values in
+here. Okay. And again you can see that
+this one is kind of harder to
+understand, right? But this one, this
+type of data is actually quite
+convenient for Seabor to to process and
+you shall see here. Okay, so I'm going
+to say iris melt equal.
+Okay, there you go.
+And then just iris melt
+head.
+Okay, now uh it's going to be a little
+bit more complicated, but let me show
+you how it works. Okay. So first thing
+is I want to plot the histogram of our
+numeric feature. Okay. And there is
+something called face grid. Okay. So I
+think for here uh I want you to to know
+first what it can do, right? But then uh
+the actual syntax you're going to have
+to kind of look it up or ask AI for it.
+I think this is fine. Okay. But first
+you need to know what kind of things
+that it can do. So the syntax is a bit
+more complicated. Okay. I would say.
+Okay. So uh just just just keep uh bear
+with me for a bit. Okay. So first I want
+to do SNS.face
+grid. Actually you know what instead of
+just typing to you because now the
+syntax doesn't make sense. Let me show
+you how it looks like first. I think
+that that might be better to to explain.
+Okay.
+All right. So uh what you're looking at
+it's actually I want to create like
+multiple plots. Okay. And that multiple
+plots is actually gonna be separate by
+feature. So notice that I just say my
+columns called feature and it kind of
+you know encompasses different features
+in here. And the reason that I can do
+this is because I already melted. Okay.
+So all of the things that are in here it
+first it's situated into a separate
+columns right but so if it's separate
+into a separate column if I want to plot
+four plots in here I have to uh kind of
+kind of specify the plot four times but
+once I kind of melt it into one column
+all I need to do is just saying that
+let's just separate things by feature
+okay and I want to specify you know 2x2
+two columns basically. Okay. And then
+for each of the plots, for each of the
+plots in here, I set it equal to G. I
+want to plot the histogram.
+And then the things that I want to plot
+is called value. Okay, so which is the
+uh the values in here. Okay, it's a
+little bit convoluted, but I guess you
+can understand the results, right? We
+are looking at different features and I
+put histograms in here. Okay. And that's
+some that essentially is similar to how
+I would do it in Panda, right? Something
+like that.
+Okay. Uh again, if I want to do uh a
+more elaborate plot, I can also do that
+too.
+Okay. So, let me show you this one.
+Okay. So, it looks a little bit
+different. Okay.
+Again
+I can also do box plot of all the
+features in here. Okay. So and once I
+have the melt version of the data se is
+pretty easy to work with. Okay. So box
+plot. Okay. And uh data is going to be
+equal to iris melt. And then my x is
+going to be features. And then my y is
+going to be equal to value.
+Oh, I cannot I need the commas in here.
+Okay. And again, I got the the box plot
+of of all the uh the features in here,
+right? Again, I can have uh more even
+more uh elaborate uh plottings in here.
+If I copy it from here.
+Okay. Uh let me show you here. Oh,
+right. I want to go to the new line.
+Wait, keep
+Okay, like that. Okay, so this one is
+actually uh pretty easy to do. Uh all
+you need to do is actually adding the
+hue, which is species. So this one I
+used it a lot in my uh in my
+visualization for my publication because
+you know this one uh you actually
+separate things by uh species too. So
+there it's actually like an extra
+dimension that you can have. So first
+you do you have ex uh this dimension
+where it's features right but then you
+also separate thing by species. So right
+now you have like 12 plots. Okay this is
+even more uh elaborate plots in here.
+Okay so take take a note of how easy it
+is just to add one things and you can uh
+compare even you can slice even more in
+terms of your data.
+Okay.
+And another trick for seabour is
+actually uh this one right here. So it's
+called cat plot. Okay. So let me show
+you how it how it works. Okay.
+Okay. So this one uh it's almost like
+this one but it's actually separate
+things by uh by species. Okay. It's
+called cat plot. Okay. So again you can
+do box plot but then instead of putting
+everything in here you know it might be
+easier to uh constructing multiple plots
+but uh you know with the with a
+different um species when they all do
+the features part. Okay. And if you want
+to do this one it's a little a little
+bit longer actually much longer but
+let's see how it looks like. Okay,
+there you go. So, I can kind of uh
+format things even more. Okay, so I have
+uh plots in here. I can do the super
+titles in here and things like that.
+Okay. Actually, let me show you. There's
+actually another way that you can slice
+the data. Okay. Uh let's let me show you
+this one.
+Okay, so this one is actually speci.
+Okay. And then uh you slice it by uh I
+guess you do per specy. And what would
+be uh I guess sorry you you slice by
+feature not specy. Okay. So for each of
+the feature what is the different
+between each species, right? And then
+you can see that there are some
+different for example the path length
+between each species differ the most
+something like that. Okay.
+Okay. So I think I'm going to just skip
+this one. It's kind of I feel like I'm
+taking too long and then it's it's kind
+of long. Okay. So uh the next thing you
+can do is scatter plot. And scatter plot
+in seaborn is is something that I really
+like because I can always say that my
+hue is a species and then it's always
+going to separate things into three
+colors. Something like this. It's super
+nice for me. Okay. Uh and then the my
+favorite thing is actually called pair
+plots. Okay. So pair plots is like a
+scatter matrix in panda.
+Same thing but pair plots in seaborn
+looks especially nicer to look at you.
+So this one is my favorite. Same thing I
+want to see the trend and if I want to
+build the uh the the model prediction
+model I don't need the trend to be too
+much because I don't want the
+correlation between features. Okay. And
+lastly I have the the density plot which
+again I don't use that much but I'm
+going to show you anyway. Something like
+that.
+Okay. So uh Panda and Seaborn. Okay.
+something you can explore in your
+project and I I I highly recommend that
+you you know explore it a little bit.
+I'm I'm actually going to ask you to do
+it too because uh it's kind of the
+premier tools in Python and again just
+uh if you wrap your head around how it
+works it's actually uh quite intuitive
+uh but it requires some learning curve.
+Okay.
+All right. So let me kind of move to the
+last thing we're going to do today which
+is the plotly. Okay. Okay. And this one
+is a bit special because I I did not
+tell you to install at the beginning. So
+you have to do you have to install it uh
+add in addition to uh to to whatever you
+have it here. So if you want to do it
+then you have to open your terminal
+like this. Okay.
+And you have to type in u pip install
+plotly
+like that. Uh I I already did. Okay. Uh
+this one uh optional but I thought it
+would be nice to show you you know how
+you know how much uh diver how diverse
+Python ecosystem can be. You know
+usually when you plot you would imagine
+that you know it's okay I got the plot
+looks looks cool right but plotly and
+actually there there are even more. It
+allows you to do interactive plots. Okay
+let me show you this.
+Okay, I'm going to load the data one
+more time. Okay, and uh if I plot the
+value cards, right, the same thing,
+right? But check this one out. Okay, if
+I were to use plotly and plotly is
+actually you give me this px right here,
+an object that I can call the methods
+on. Okay, so I can do something like
+this.
+Pretty cool, huh? And then it becomes
+interactive. Okay. Okay. So by
+interactive meaning that I can see all
+the information right away you know
+although I would say that the uh the
+syntax is a bit kind of verbose but uh
+if you need something like this then you
+you certainly can and there's also like
+a a utility function you can do I don't
+know why you want to zoom it in here but
+you can right you can save uh your uh
+your plots in here and things like that
+you can reset the pan zoom like that.
+Okay. So, uh bar plot, you can do
+horizontal bar plot. Okay. Similar
+things to what we did before, but
+interactive. Okay. Uh you can also do
+histogram. Okay. And this one going to
+start to become more useful because now
+you can have like a a label of uh
+information for each of the bars, right?
+And maybe you can you want to zoom in
+into a certain area, right? And then you
+can certainly look uh look at it like
+this. Okay?
+And uh and also you can do box plot.
+Okay, box plot is pretty cool too. Uh
+but you know the information is a bit uh
+there's a lot of things in here. So I
+like it here too, you know, but again it
+it requires some setting up you know
+although it's not that much I would say.
+Okay, so box plot's good, right? And
+then uh I'm going to melt the data. I
+want to show you that I can even do the
+multiplot. Okay. Uh this one is
+separated by uh I would say feature.
+Okay, separate by separated by feature.
+Okay, all of that.
+Okay, and then the scatter plot. This is
+cool because uh it shows you the the
+actual uh x and y coordinates. So I
+think I like this one. And you know when
+you do the scatter plot, I think the the
+zoom kind of makes sense. I can do like
+this. I want to select this thing in
+here.
+Nope, I cannot. Okay, let me I want I
+just want to zoom. Okay, I want to zoom
+in here. Oh, okay. I don't know why I
+want to delete this. Can I delete this?
+Just me rerun again. Okay, so zooming
+would would make sense in here, right? I
+want to zoom in. I think I want to zoom
+out, reset things again. Okay. And then
+uh panning, drag things around. I think
+that's kind of fun. Okay. Again the
+syntax is uh you know you have kind of
+learned the syntax but if you uh if you
+can make it happen yeah you can feel
+free to use this in your project if you
+want right it will be it will be nice
+okay
+and then the scatter metric is pretty
+cool too and then you can see that you I
+have colors and I can check out all of
+this I think and then if I zoom I think
+it's assume that you know uh actually it
+apply for all of the uh the the the
+plots in here. Pretty cool. Okay.
+And then uh I can do histograms. Okay.
+And this one is pretty crazy. I don't
+know what this is. Okay. Two crazies in
+here. Okay.
+And then uh this one is a line plot.
+Okay. So there are multiple things you
+can explore. Okay. So and this is not
+this is not uh uh inclusive in all the
+things you can use in Python. There's
+way more things you can do. Okay. And I
+keep explor I keep getting new things uh
+like fun things to do all the time. Like
+this one is pretty new to me too. I
+never use it that much but I think you
+know I might want to use it in uh
+certain uh situations where I need to
+kind of like presenting um
+interactively. Okay. So so keep that in
+mind. Okay. You know, although I would
+argue that if you want to do interactive
+uh like a kind of like interactive
+plots, you know, apart from being able
+to like kind of like click at your data,
+the other thing that's uh would be very
+nice is actually I told you last time
+like cross filtering and this is the one
+the area that Python uh cannot do it
+easily I would say. So you know uh lucer
+studio would be another thing I want you
+to explore too okay in your project too.
+Okay. So, I think that will be the end
+of today. Uh I know that Zoom meet uh
+Zoom meeting is a bit hard to uh keep
+concentration. So, I I uh I appreciate
+your your being here. Okay. Your
+concentration uh as much as you can.
+Okay. Um and you know what I I like to
+do one announcement uh quite important
+but I'll I'll I'll announce in mango one
+more time. Okay. So it turns out that uh
+our in our final exam uh we cannot use
+the computer room because we have to be
+with the uh the the tie programs. It's
+just a university things where uh the
+course with the same [snorts] number
+255322
+they have to kind of uh uh you all the
+student in that class kind of have to do
+the uh at the same time at the same
+room. So uh so uh and then the the
+location for your exam is going to be at
+the cafeteria. So which is not in the
+computer room. So so I might uh need to
+ask you to bring your laptop. Okay?
+Because I don't want you to do the final
+exam for this class in paper. It doesn't
+make any sense, right? You need to use
+your computer to do data science exam,
+right? So I would have to ask you to
+bring your own laptop, right? Uh so so
+so I I will I will announce this again
+but uh if you have problem with using
+your own laptop to do the exam uh you
+have to let me know and I can help you
+with that. I can maybe can I can let you
+use my my spare laptop but we can have
+to make sure that you uh you have
+everything set up beforehand. So uh if
+you uh have pro uh you have difficulties
+uh bringing your own laptop to perform
+the exam during the exam time uh you
+have to let me know okay but I I'll
+announce this again in mango but I just
+want you to to be aware of this first
+okay uh the exam is going to be uh
+uh the exam for for for our class is
+going to be
+uh this one. So, it's going to be on the
+23rd of March uh at 12:00 a.m. So, like
+all the student in this class, including
+the Thai program, it's going to be at
+the second floor on the cap cafeteria.
+So, for you uh I guess for the Thai
+program, they're going to use paperbased
+exam, but for us, I think we can do uh
+computer-based exam, but I have to uh
+resort to your personal laptop. Okay? So
+that's the only issue I have to kind of
+figure out that you guys have access to
+laptop during the exam. Okay? So let me
+know. Okay? Otherwise uh I'm expecting
+you to come find me in my office uh
+within this week for the proposal. Okay?
+So please uh book me uh starting from
+Wednesday uh if you can. All right? If
+you have any problem, can you let me
+know? Uh if you cannot find any time
+this week, let me know too. I can
+schedule uh you uh in a special time
+that you are available to so we can we
+can work things out. Okay, I want to
+talk to you within this week about the
+project. All right, so I think with that
+let's uh close today. Thank you very
+much for being here. I'll see you next
+week in class. All right, bye-bye.

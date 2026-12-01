@@ -1,0 +1,1572 @@
+Okay. So, uh the next task for me is
+because next week is going to be online
+class. So, I think it might be better
+for me if I teach you the uh the Lucer
+Studio today because I think that's the
+one that you might be interested and
+then you can kind of get a feel of what
+the project is going to be about in
+terms of the dashboard. Okay. the rest
+of the thing I think it might be okay to
+learn online but I want to make sure
+that you can get it up and running first
+uh when we together in the class. Okay.
+So we're going to skip uh to the Lucer
+Studio section first. Okay. It will be
+you know quite short because it's quite
+easy to use I would I would I would say
+compared with compared to Python. Okay.
+So why don't we goes into this and then
+download the code one more time for me
+please. Okay.
+What is this? Nope.
+So, I'm going to put in another folder
+called Lucer Studio, I guess.
+And then I'm going to open VS Code one
+more time and uh drag the photos in.
+Drop the fashion.
+Okay. Uh, does anyone have problem uh
+getting this into your W cup?
+is the same.
+Okay, I'm going to keep going. Okay, if
+nobody has any issues. Okay, so what are
+we working on today? So today I want to
+introduce you to to the uh visualization
+tools called Lucer Studio. But again,
+why am I why am I open with code today?
+Okay. The reason is that usually when
+you use things like PowerBI or Lucer
+Studio like everyone will give you the
+data that is already formatted like nice
+and easy to use. But actually that's
+never the case in real life like before
+you even input the data into your
+visualization software you got to do
+something with it like processing right
+and again Python is the best one to do
+this job. So that's why I'm telling you,
+you know, even before you do anything
+with the visualization software, you got
+to make sure your data is what you want
+it to be like in this in the right
+format first. Okay. So that's why I'm
+kind of go through it right now. Okay.
+So what are we what are we looking at in
+terms of the data? So let's uh open it
+in Excel, shall we? So the first thing
+is I'm going to open the uh
+Okay, not this one. Sorry. Uh data.
+Okay. So sales. Okay.
+So these are the sales data meaning that
+this is the the company. I I think it's
+fictional company uh that sells like uh
+outdoor equipment stuff. Uh and then
+they have many location around the
+world. So this is the sales the sale
+records basically. So the date right and
+then they have the customer which are ID
+right there there's no name or anything
+and then there's a country where they
+have the branches uh in in in different
+places okay the state for that
+particular country okay and then the the
+products that the customers buying so
+accessories and things like that okay
+there are many things in here so there
+are products categories and then there
+are subcategories and then there's the
+actual name of the product. So there are
+kind of like a many levels of uh
+categories in here. And then there's
+also the order quantity. So how many uh
+does it each uh did each customer buy
+things and how much does it cost? Okay.
+And then the price. Okay. So that's uh
+that's not many columns, right? But
+check out the number of row. So we have
+about 100,000 row. So that's a good
+candidate for using something like
+Python. It's a lot. It's a lot, right?
+Okay. So that's uh that's for one of the
+table. But we have more. Okay. Again,
+this is what would be something that if
+you do your project, I'm expecting you
+to have maybe what more than one file.
+For example, this one there's a customer
+files.
+Okay. If I look at the information you
+will see that it start with a customer
+ID and if you recall the other sheet
+right they have the column called the
+customer ID and that's where the data is
+linked. Okay. So usually like even if
+you like work in the company and they
+record data in the database you know
+separate things into many tables that's
+actually more efficient than having just
+one table with many many columns. So
+typically if you export data from the
+database this is something that you
+would get you would get the sales with
+some customer ID but then that would be
+another uh table that's uh that has
+customer ID and then that will be
+another uh you know a sets of
+information for each of the customers
+like the uh marital status so married or
+single and then yearly income children
+so I don't know how did they uh collect
+all of this information nowadays it will
+be difficult to do but yeah that's how
+they did right so they have a bunch of
+customers in here too so they have uh
+more than uh 20 about 20,000 customers
+okay so we want to analyze or visualize
+this data in uh Lucer Studio or you know
+if you want to do in PowerBI that's also
+fine too okay but um even before we do
+that might be good idea to process the
+data make sure the data is all clean no
+duplicates and uh you know joining all
+the data so that it's easy to visualize.
+Okay, that's my goal here.
+Okay, so I'm going to so I'm going to
+start uh with a blank page. Okay, you
+guys can follow it from my uh from my
+file if you want. Okay.
+Okay, so first I'm going to import
+Panda. again my favorite tool for data
+processing and analysis. Okay. So this
+will be my kernel.
+Okay. And then I will do sales. Okay.
+Equal PD dot read CS read excel. Okay.
+Let me turn off this thing. Okay. So the
+data lives inside data and then
+sales.xlsx.
+Okay.
+I think I might uh sales misspell like
+that. Right.
+Wait, what data?
+Oh, actually actually this this file is
+actually in the wrong location. So let
+me let me fix that. This file needs to
+be in here. That's why it doesn't work.
+Okay. So, I'm going to go here again.
+Okay. Rerun
+and then run this one. So, it works.
+Okay. So, keep in mind that we are
+working with 10,000 rows of data. This
+actually 100,000 rows of data. So,
+that's why the loading time is a bit
+longer. But once it loads into your
+memory, it's actually quite fast. If you
+will see that all the operation is
+instanced again. So sales.info
+I want to see if there's any uh missing
+value right as we always do. I want to
+see there are about you know uh 11 uh
+113,000
+rows. So and I can see right now that
+there are some uh missing datas in here
+right because this one is a bit less
+than the other. Okay. So maybe I can do
+something like that. I can do something
+about it. First I want to see how many
+uh missing data are there. So I can do
+this statement. It will tell me that
+actually the column called dates you
+know there are missing missing value in
+10 of the cells. Okay. So we can do
+something about it. So typically you
+might want to reinsert the dates back
+into the rows. But since we already have
+so many rows so I think I'm going to
+just going to drop it. So sales drop NA
+meaning that we are dropping the row
+that has missing data because we have so
+many. So that should be fine for this uh
+demonstrations. Okay. So I'm using the
+assignment because I want to uh rewrite
+my original data. Okay,
+there you go. As you can see that it's
+very fast like 10 100,000 row. It's
+actually not that much in the memory.
+Okay. But during the reading, it's
+actually a little bit uh slower because
+of the uh hotest, right? So, sales.info
+one more time, I want to see if Wow, I
+think I'm good. Right. All the all the
+rows or the column has the same number
+of entries. Okay.
+Next up is duplicates. Uh this one is
+actually quite hard to inspect if you
+have to do it manually. But with Panda,
+it's just a breeze, right? sales dot
+duplicated,
+right? Dot sum.
+That's it. Now I know that there there's
+actually 1,000 rows in here that's
+duplicated, right? I mean, if you have
+to inspect this, good luck doing that.
+Okay, but now I have the row that may be
+over counting, you know? So maybe we can
+uh we can just delete them because this
+one will make ourselves too much over
+optimistic cells. Okay. So I want to
+drop duplicates. Okay. So actually even
+before we dropped it, I want to find
+which what which row actually is a
+duplicates, right? So I can do a filter.
+Remember if I ask question sales dot uh
+I if I type sales duplicated okay it
+will give me the answer lots of answers
+which which uh if it's true then that
+row it's a duplicates right? If you get
+something like this, it's called boolean
+indexing. So I can always put it into
+like a filter and then I can just put
+the filter back into my data frames in
+order to inspect which of the rows it's
+duplicate with the other one. So this
+would be a good uh you know uh data to
+give it back to whoever send you this
+data like why do you have duplicates in
+your table, right? usually the uh admin
+or something like maybe they uh they
+have some uh database issues or
+something like that. Okay, but for us I
+think we're just going to dropped it.
+Okay, so it's as easy as just one line.
+So sales drop duplicates that's all.
+Okay, if I if I do this I have not rewr
+uh rewrite my data yet. So I'm going to
+assign it back to the same variable in
+order to uh rewrite uh the original data
+meaning in my memory though not in the
+file. The file is untouched. Okay. Again
+I just want to check sales.info one more
+time. See what happened. Okay. Okay. So
+right now I mean the number of rows are
+uh a little bit less because we just
+dropped everything. Okay. And then maybe
+you know we can uh we can create some
+more data right uh typically you can do
+this in your uh visualization software
+but I mean if you have Python why don't
+we just do it here it's uh everything is
+uh documented in the files right so
+check this out I'm going to copy this
+one because it's kind of long but you
+can kind of follow through it right see
+what's happening here okay so right now
+I'm creating a new column columns,
+right? I'm creating a new column called
+total cost, right? Which is going to be
+the quantity time the unit cost. Okay,
+self-explanatory, right? The total cost,
+unit cost times the quantity. Okay, I
+want to calculate the revenue, which is
+the uh the total income basically. So,
+total income is it's going to be the
+order quantity and then unit price.
+Okay, let me just do this without the
+dialog box. Okay, so the revenue is
+going to be equal to quantity times unit
+price. Okay, almost like an Excel
+formula, right? You can do that too. So,
+and then once I get the cost and the
+revenue, I can find the profit. So, the
+profits is just the revenue subtracted
+uh by the cost. Okay? And also the
+margin, okay? So, the profit divided by
+the revenue. Okay? So, I mean this is
+the things that for your project I would
+expect you to have something like this.
+Okay, how would you pre-process your
+data including the new matrices that you
+might want to be looking at in your uh
+visualization software? Okay, something
+like this. You're showing me this one.
+Okay. Next stop, I'm going to run it.
+And as you can see, it's blazingly fast.
+Just instance, right? It's not nothing
+when Okay. And we're done with the uh uh
+with processing of this file, right? So
+we're going to save it. Okay. Oh, so
+actually we're not done. We are going to
+join the data. Okay. Because as you
+remember, we have uh customer IDs in
+here. But customer ID doesn't mean
+anything when we visualize it. So I want
+to append whatever that customer uh
+information into the columns that are uh
+next to my cell so that I only have one
+table like one big table for
+visualizations. Okay. Uh this part is
+going to be uh I'm going to teach you
+later on because I'm skipping uh today.
+I want to teach you Google Lucer Studio
+first. So uh if you don't understand it,
+it's okay. Okay, come back once you
+learn about merging. Okay, that will be
+the next topic uh if I have time today.
+All right, but what I want to do is I
+want to load the customer. Okay, so it's
+going to be PD read excel and then
+that's going to be data slashc
+customer.xlsx.
+Okay, I always misspells. I don't know
+why. Customer with the s. Okay, done.
+Okay, again, not really that uh it
+doesn't take that long. This one's
+pretty small. And again, I want to do
+customer.info just to see if there's any
+missing data. And oh, oh, actually,
+gender is missing. Okay, so yeah, uh
+they almost do a perfect job of
+surveying the customers, but it's okay.
+We can fix that. Okay. So I can say
+customer and I want to take care of my
+gend uh of the customer gender. Right?
+Again if I want to maybe just fill in
+the missing data I can do fill na. Okay.
+So all of this I you you have uh visited
+uh before. Okay. This is not nothing new
+but again if you you might need to go
+back and recall what it is. So fill n a
+uh which is going to be filling all the
+missing data with um unknown. Okay. So
+if I don't have the gender, I would just
+say unknown. Okay.
+Okay. All right. Again, this statement
+is like a preview. It doesn't change
+your original data. So I want to assign
+it back to whatever that column is. So
+I'm going do customer gender.
+Okay. And then equal. So with that
+assignment it will rewrite overwrite the
+original data which which is something I
+want. Okay. There you go. And if you
+want to make sure that your customer uh
+is taken care of in terms of the gender
+then you can do info one more time.
+Okay. And you can see that now my gender
+why is it like this? Oh, okay. I
+actually uh misspelled. So, I have uh
+the capitalized and non- capitalized
+version. So, I need to go back and fix
+it here. Okay. And you know what? I'm
+going to rewrote it. Uh re reload it
+because I don't want the the extra
+columns in my data. Okay. There. There.
+There you go. So, it's done. Right. So,
+you know, it's a good idea to kind of
+check your data before you uh export it.
+Okay. What else do I need? Okay. Oh, I
+want to check it to see actually if uh
+unknown is actually in there. I can do
+customer
+gender and then there's uh my favorite
+function value count with s. This one
+tells me that oh actually I have uh
+input 125 cells uh with unknown. Okay.
+All right. There are a couple things I
+want to do which is uh I want to create
+another columns called the age group
+because when I visualize my uh customer
+you know visualizing by age is a bit too
+detailed. I just need to know whether
+they're like children adult or seniors.
+So it might be better to group them so
+that when you do like a pie chart it
+will be you know easier to understand.
+So, uh I can do this one. So, again,
+this one goes back into uh the apply
+topic that we did last time before we
+all collapse with extortions. Okay. Uh
+I'm just going to copy it here. Okay,
+remember I want to have some formula
+like an Excel formula, right? But if I
+do it in Python, I can always write it
+as a function. Okay. And again this
+function will get an input argument as
+the value for each of the cells in that
+column. Okay. So I name it as H. But
+keep in mind that H it's like the value
+for each of the cell in the columns.
+Okay. And all I need to do is to apply
+this function back into whatever the
+columns that I need. Okay. And that is
+going to be DF. And then that's going to
+be uh H right age group. Oh sorry
+actually it's going to be H. Okay not DF
+but customer. Okay so I want to apply
+this function called age group into that
+particular columns. Okay. Again if I
+just hit enter then you'll see that my
+age column which is uh originally uh
+number it become a text which is a
+category. Okay. And I want to create a
+new column. So I'm going to do
+assignment and then customer
+and then I'm going to do uh
+age group. Okay. So a new column because
+I know that I'm going to need this when
+I do the visualizations. Okay.
+Okay. So, let me run it again. Done.
+Okay. If I want to check out my age
+group to see, you know, how many pe uh
+how many rows are in different age
+group, then my favorite functions to do
+age group, right? That's going to be
+value count
+dot value count with s that mean that's
+when I can you know just take a look uh
+really really quickly that actually we
+have lots of adults ordered oh actually
+this one is more like adult customer in
+the database not necessarily the uh the
+sales because this is the customer
+database okay
+So the next part is something that you
+haven't seen before. So I'm just going
+to talk through it briefly. Okay. But
+the idea is I have the customer and I
+have the sales. I want to merge them
+together. Okay. You might have done this
+operation before in Excel. It's called V
+lookup. Okay. But I mean, you might not
+have used it before because uh I mean,
+but if you if you go to work in the
+company and you use Excel, I think I'm
+pretty sure you're gonna have to use
+VLOOKUP at some point. And that is a
+very painful ways to do to join your
+data. I can tell right away. Okay. So,
+what I'm going to do is I want to merge
+these two uh data together. So, I'm
+going do sales domerge
+and I'm going to merge customers. Okay.
+customer and then I'm going to use uh
+the column the merge column meaning that
+the column that contain the the
+intersecting data it's called customer
+ID again I will go through this uh this
+topic later on in detail so just kind of
+uh just just just kind of look through
+it uh for now okay how equal to left I
+want to do left join okay and this one
+I'm going to say SM meaning that cells
+merge okay and If I were to do cells
+sm.info one more time, you're going to
+see that right now in addition to all of
+the uh sales data right up to here. This
+is from the sales data. I have you know
+the original column and all the new one
+with the uh the revenue, the profit, the
+margin. So that is a calculated data and
+also I have you know the uh the customer
+information uh based on the customer ID.
+I join the data and that's essentially
+what the if you were to do in Excel that
+will be the vookup function. Okay.
+Okay. And if I want to uh maybe just
+start to uh plugging or uh getting some
+of the data out then I can do that too
+by uh using the value counts one more
+time. So for example I can do uh
+Marshall marital status right. So see uh
+so my so keep in mind that these are the
+the customer that actually buys my that
+actually bought my products. Okay
+something like that. Okay. And also um
+the thing that you are going to see
+right away is whenever you start to join
+the data there's always going to be the
+missing data because not all like the
+customer ID on the sales uh on the sales
+data that's not might not have a match
+with the customer. It might be possible
+that there's no match when you try to
+join them. So I have to take care of the
+missing data one more time. As you can
+see that for my sales I do have you know
+about this many rows right but then if I
+look at the customer ID that I can see
+that it's actually not equal. So that
+means that when I join there are some
+customer ID that's missing. So I need to
+take care of uh some of these guys and
+that's exactly what I do it here. Okay.
+It's long but as you can see it's
+documented right the good thing about
+this approach is it's documented meaning
+that I always know what I did because
+it's a code that I do right what I did
+it here so I want to say you know there
+are certain uh columns like my retail
+status there are missing customer so
+that means there's a missing data so
+I'll just fill with the unknown okay and
+also the here. The yearly income, I just
+filled it with the median because uh if
+you have the numeric column, you might
+not want to fill it with the string. You
+want to fill it in with uh the median
+instead of zero because zero meaning
+that that guy has no income. But
+sometime it's missing. So you don't want
+to input zero. So I'm inputting the
+median. So take a note of something like
+this when you fill in the missing data
+for the numeric. Median is your friend.
+Okay? And also I can do the same thing
+with the total children. Okay, I just do
+the median. Okay, I don't want to do the
+mean because mean meaning that you might
+have the uh the decimal, right? It
+doesn't make sense. Okay, and as you can
+look through it, I fill in the data that
+kind of makes sense. If I if I don't if
+I think you know some of them can be
+unknown, I just leave it unknown. But
+then the rest just median and all the
+unknowns. Okay. So after I did all of
+this, I can be I can check one more time
+with the info SM.info, right? And now
+you can see that my data is all clean.
+Okay, everything's filled in. No missing
+data, no duplicates, and I have all the
+columns that I want. Okay, right. And
+you usually if you are learning like a
+soft a data visualization software then
+you will be given this data because
+they're all clean right but in reality
+before you even do that there's a lot of
+steps you have to do and that's the part
+where I want to see you do in your
+project too okay because that happen all
+the time actually the part that you do
+the processing might take longer than
+the part where you actually do the anal
+anal analysis. That's why we call data
+analyst a janitor. We all clean data all
+the time, you know.
+Okay.
+Uh, are we done? I think we're done.
+Congratulations. So, I'm going to do SM
+to Excel, meaning that I want to export
+this to Excel. Okay.
+Okay. So, I'm going to do sales
+customers.
+Okay. Like that. And then I'm going to
+do index equal to false. So I I don't
+need the numeric index. Okay. So if I
+did this then you're going to see that
+I'm exporting the data and take a note
+that it actually takes some times
+because writing big data you know like a
+100,000 row uh to the desks is actually
+takes some time. It's fast in the memory
+but once you do it in the uh hot desk uh
+takes longer but take a look at what I
+did afterward right I mean if you have
+to work with 100,000 rows in your
+visualization software it will be slow
+it will be somewhat lacking it's not too
+slow uh uh that you cannot do anything
+you can do you can work on this data it
+will be annoying it's it's lacking
+Right. So the next thing that I do is
+once if I have lots of data like this, I
+will have always have two versions. This
+one it's a full versions. Okay. But I
+want the smaller one where I can
+prototype things quicker. So I'm
+exporting SM sample. Okay. So this one
+also it's something that I will
+recommend you if your data is like
+gigabytes large. Okay. So I want to
+sample and in here I can say frack equal
+0.1. So that means that I want to reduce
+the number of row to just 10%. So if I
+have 100,000 rows and that would just be
+10,000. So 10,000 is actually much more
+manageable in terms of prototyping than
+100,000 rows. Okay? And you can even go
+smaller than this, you know, and that's
+something I would highly recommend. And
+then once you're done, then you can just
+replace the data and you're good. So I'm
+going to do frack 0.1 and then two
+excel. Okay. So I I have two files in
+here. And then this one is called sales
+customer
+small and then index equal to false.
+There you go. And you will see that it
+takes much much uh quicker to write to
+the disks too. Okay. uh for obvious
+reasons. Okay.
+All right. So, uh we will be working
+with the smaller version of the data and
+I'll show you how we go about replacing
+the data one uh later on. All right. But
+okay. So, and if you cannot run Python
+right now, I think my uh SIF file also
+contains all the output. So, you should
+be able to use it too. Okay. Without
+running anything, okay, I already give
+it I already gave you all the data you
+need. Okay.
+Okay. So, next up, let's go to Lucer
+Studio. Okay.
+Uh, again, let me just uh explain why I
+chose Lucer Studio. Okay. So, typically,
+you know, like for the past couple years
+uh maybe uh three or four years ago,
+I've been teaching PowerBI
+and you know, I enjoy it. Even now, I
+still enjoy it. I use it from time to
+time. But what I found is first PowerBI
+requires subscription. It's uh I mean it
+has two ways of uh working on it. First
+it's a cloud-based. So the cloud-based
+would be I guess a crossplatform right?
+It's uh typically it's not free. Okay.
+So your either your organization like
+Murata uh last time they used it. So if
+your company pay for it then that's
+fine. You can use it no problem right?
+But I mean if you are I guess on your
+own then you probably don't have the
+cloud access going to be expensive. So
+the next option for PowerBI is called
+PowerBI desktop which I mean we already
+installed it here too because it's free
+but it's only available on Windows. So
+that's my biggest red flag. Okay. So
+sorry Mac guy you cannot use the desktop
+version. Okay. So my so I've been
+exploring the new options and I came
+across Lucer Studio. Uh before it's
+called the it's called something else.
+It's just changed the name to Lucer
+Studio. Uh Lucer Studio uh is uh always
+going to be cloud-based by Google. Okay.
+So crossplatform but you can use it
+right now with just the Google account
+with no uh no payment. As long as you
+don't use it too much, you can stay
+free. Like I haven't paid it at all.
+I've been using it for like two year for
+various projects, never pay anything. So
+I think it's a good choice and you know
+before it wasn't that great in terms of
+functionality but now it's getting much
+much better. Okay. So I do recommend if
+you're on your own and you're not being
+paid by company uh you know your company
+this is your one of the better option I
+think. Yeah. All right. So let's go. I'm
+going to go to Lucer Studio and I think
+and I want you to use this in your
+project too. So it's good to try it with
+me. Okay, you will be using this in your
+project. I'm expecting a dashboard of
+some sort from your data. Okay. All
+right. So not not this one. Uh Lucer
+Studio.
+This one
+expecting
+And I see I have a lot of things in here
+because I use it a lot. I I I enjoy it.
+It's pretty cool uh software. Okay. All
+right. So without okay I think before if
+you were to use it you have to sign in
+and you have to click through some of
+the form. You have to have the consent
+form. So please do that before and then
+you will be landed at this dashboard.
+Come on, man. Let's do it.
+&gt;&gt; Can you turn this one off?
+&gt;&gt; This is not cool,
+please. Okay. Uh, no. No games, man. I
+don't think that's uh that's kind of
+polite, though. Please, no game,
+please. No game.
+Uncle, man.
+Come on, man. We don't play games in
+here. That's what I That's what I told
+my my kids, too. Okay,
+you should turn it off.
+Come on, man.
+Come on. Come on.
+Come on, man.
+Come on. Come on. Come on. Get it.
+Come on.
+Give him.
+Come on.
+Okay, good job. I want to see this
+dashboard on your screen.
+I want to see it too for you.
+Come on, man.
+Let's leave it. I want to see this on
+your screen.
+Come on, man. Come on, man. Lucer
+Studio. Come on, man. Come on, man.
+Okay, you need to unzip it. You need to
+unzip it.
+Let me
+fine.
+You only did this one for now.
+&gt;&gt; Okay. So, I want to see this one on your
+screen. Luca Studio. Let's go.
+Come on.
+Okay, I I'll wait for you to uh to stop
+playing and I will teach. Okay, you
+don't stop. I don't teach.
+Thank you.
+Okay, so we're going to be creating a
+new report. Okay,
+right here reports.
+Okay, and as you can see that the
+reports will ask you for your data.
+Okay, so let's uh there are many ways
+you can input your data and the most I
+guess the most um common one would be to
+use Excel. Okay. But before you click on
+it, I would uh kind of advise against it
+because I have been having lots of
+problem with Excel. So what happened is
+when you upload the excels in here, it
+goes into the uh it's called Google
+Cloud Platform and then it has a bunch
+of weird permission issue once you start
+to share your reports. So I mean if you
+do this option with Excel you can work
+on it you can see it but once you start
+to share then it doesn't work anymore.
+Okay. So I kind of stopped using that
+option. Okay. So the next option that I
+want is actually uh that I've been
+experimenting and it has been working
+for me is called Google Sheets. Okay. So
+but where is our data right? We need the
+data in our sheets right. So let's
+create it shall we? So with the same uh
+account, I want you to create a new
+Google sheet. So go to your Google
+Drive.
+Come on, man. Come on, man. I will stop.
+Thank you. Thank you.
+All right. And why don't we just create
+a new sheet like this?
+Okay. And you know what? We can just
+import our data. The easiest one would
+be just import
+like this. Okay. And just upload it.
+stuff.
+Okay. Uh I just have to find where it
+is. So find where your files is. Okay.
+Uh I recommend you using the smaller one
+first. Again, remember the reason that I
+had smaller one because it's faster. So
+you want the faster one. So I'm going to
+upload it in here.
+Okay. And uh usually if you uh have
+existing data, okay, you might not want
+to replace it. If if you replace it,
+then everything else you had before is
+gone. But right now, because it's new,
+you can just replace it. Okay, but next
+time you might want to maybe insert a
+new sheet if you have like a another
+data. Okay, so keep in mind, but for
+now, I'm just going to replace it
+because it's new anyway. So import.
+Come on, man.
+Okay. And there you go. Got all the data
+you need, right? And again, I'm using
+the smaller data, so that means that
+everything's kind of uh more snappy,
+right? This is uh about 10,000 uh about
+10,000 rows. Okay?
+Uh, and feel free to rename your uh,
+sheets, you know, I don't know, uh,
+sales data, uh, and your sheets too, if
+it's, uh, makes sense. I'm I'm going to
+say small because, uh, I might be able
+to show you that if I, uh, you know, in
+import,
+right, this one is a smaller version, I
+can have another sheet with this, the
+bigger version when I want to replace
+the data. Okay. So, okay. Now, I'm going
+to go back here. Okay. And now I'm going
+to click at my Google Sheets. Okay.
+And and there you go. Uh, wait.
+Actually, I don't see it because you
+know why? Because I need to refresh one
+more time. So, uh, if you don't see your
+new sheet, I think you need to refresh
+refresh the the connector. So, let me
+see. Uh, okay. It does not work. So, I
+need to go back. Let me go back one more
+time. Because I remember like if I if I
+create a new report then it
+automatically refresh my connector. So
+can I come back here again and then I
+click edit. Okay. And now my and now my
+I guess my data is gone right. So I can
+add data one more time to bring back the
+same thing. And now I think should work
+sales. Okay. See so before I open that
+tab right and then I create new sheet.
+So then the new sheet doesn't get
+refreshed. So I kind of go back and
+forth like I go back to the main page,
+click at the reports again and click add
+data and now my sheets in here. So there
+that's a bit of like a refreshing uh
+issue like if you don't see it, can you
+go back and forth between the reports?
+I will stop. I will stop if you don't
+stop playing. Thank you.
+Okay. So, I'm going to pick small. Okay.
+And then I'm going to click next. Come
+on, man.
+Oh, add. Sorry.
+Okay. And then it was just going to tell
+you that, okay, you're about to add this
+data to the reports. Yeah, why not?
+Okay. And you're done basically with the
+data imports. Okay, just to verify you
+see it something like this like this
+your data right it's corresponds to the
+columns name in your data that's what
+you want to see
+okay so I want to see this one on your
+screen so show me that you can import
+the data
+Here
+you go.
+You can Can you find it? You uh you have
+to go back. Can you go back to the to
+the main menu?
+Yeah. Here. Okay. Uh Okay, that's fine.
+And then click here
+and then add it. And now add
+you see it. Nope. Okay. Are you the
+owner of that sheets? Can you create a
+new sheet that you are the owner of?
+Okay. With your uh Google account.
+Okay. Very good.
+You got it.
+Okay,
+you got your file upload Google sheets.
+Can I see your Google sheet? You need to
+have your Google Sheets. Wait. Yeah,
+something like that. Do that.
+Please, please do that. Do that.
+Okay. So that's uh
+okay.
+&gt;&gt; Okay. Can you ask me in English please?
+I do this with my kids too. It's kind of
+fun. When I when my kids speak, I just
+say can do the English.
+Okay. You need to uh you need to start
+you can start from the beginning. So you
+can click at uh the icon
+and then uh you can click add reports.
+Okay.
+&gt;&gt; Okay. How are you guys doing? Okay. Good
+job. Thank you. Very good.
+Thank you. Very good.
+It's kind of
+reaching.
+Okay.
+Stay.
+&gt;&gt; Very good. You can retie now, right?
+Okay. So, be careful with this option.
+Okay. So, that one's going to removed
+everything. So, yeah. Good. So, now you
+have to go kind of go back to the the
+main page and come back to the report
+because the sheet doesn't get
+&gt;&gt; No, it's okay. No, no, but then when you
+go to the report, uh you have to go you
+have to you have to go back to the
+dashboard. Come back to the report the
+list does not get updates right away.
+That's uh that's something I found.
+I'm watching.
+Okay, please.
+Okay. Can I can help you? Okay. Uh, can
+you you need to fill in the form? Okay.
+And then go go down to the to the bottom
+and then hit hit okay. There's a okay
+button somewhere in here.
+&gt;&gt; Can you uh
+That's fine.
+Okay. All right. Uh, you have the data.
+Okay. Then add
+Uh right here in here
+and click Google.
+Oh, you don't need to do that. You don't
+need to do that. You're done. You're
+fine. come here.
+Okay. And
+uh you need to
+lock in somewhere somehow.
+&gt;&gt; Okay. Okay. Can I can I can I control?
+Okay. Is that Is that the one you have?
+I need this one. Oh, it's gone. Okay. I
+need um Okay. I need your coupon.
+Not this one. Not this one. Too big.
+&gt;&gt; Can I sit? I can Can I sit, please?
+Can I sit?
+All
+right.
+Okay, you got it.
+I don't know why it's uh it's a little
+bit complicated.
+Okay, so everybody got it. So I will uh
+show you how to work with this software.
+Okay, so actually once you get the data
+in, it's pretty simple. First, let's
+check out the uh the widgets. Okay, for
+example, you can you can click at the
+charts. Okay, and let's try the first
+one. So the scorec card okay I just hit
+it put it in here
+and that's all I mean uh so usually it
+will be it will try to guess what you
+want. So this one is just showing some
+matrices. Okay. So let's see what what
+is it showing in here. I can click in
+here and first of all it's just showing
+the number of row which is probably not
+that useful. So I'm going to come to
+this place right here and check out this
+one. So this is the uh whatever you want
+to show, right? So I want to change this
+into something else like H.
+Okay. So if you change it to H, then it
+will just sum all the H in the H
+columns, which is kind of weird, right?
+Why why would you want to sum all the H,
+right? So another thing that you can do
+is called the aggregations. So instead
+of summation, I want to do the uh mean
+average. Okay, if I change into the
+average, that means that I want to
+calculate all the averages, the average
+of all the ages of my customer. So if I
+do that, then um
+that's that's it. Now it's 34.71,
+right? So something like this is usually
+it's going to be your key matrices that
+you want to show on your on your
+dashboard. I don't know. Uh maybe
+something else will be nice. How about
+sales? So total sales. Can you do the
+total sales for me?
+How about total revenue? Okay.
+And right now I think if this one make
+more sense, right? So this one summing
+all the uh the revenues in all the
+columns. So you have sold uh you know
+you have made nine about 10 millions.
+This is in dollars. So you have made $10
+million total in your data.
+Okay.
+You want to do the total profit. Let's
+do total profit. Okay. Now we'll we'll
+try another card. Maybe this one. Maybe
+this one with uh a little more
+information. Okay. Same thing. I can go
+to profits.
+Where's the profit in here? Profits
+total.
+Where's my profit? Oh, profit. Okay,
+that's all profits. Okay. Right. So,
+it's not too bad, huh? Uh income about
+10 millions. I got about 4 million as a
+profit. Okay. So, something like this.
+You can do that right away uh onto your
+uh this right. Um next up, maybe we want
+to do some uh charts. Okay, you want to
+maybe drill down into uh type of stuff
+that you saw, then you can do uh bar
+charts would be something fun to look
+at.
+Okay. And right away it was trying to
+guess what you need, right? But you know
+I want to have I mean actually this one
+is uh is a bit weird right? It's
+plotting the country and then the age
+which is the summation. This is so
+weird. So what I want I want the uh the
+sales maybe revenue. Okay. Uh and then
+sorted by the countries. Okay. So I'm
+going to click at the uh the graphs
+right again this one there will be two
+things in here. So what is the yaxis?
+Actually what is the x axis? So the
+x-axis is going to be country. So this
+is maybe we'll just leave it like this.
+If you don't have the country maybe you
+can choose the country. Okay. But then
+for the yaxis I don't want age right? I
+want the maybe revenue. So I'm going to
+choose the total revenue.
+And there you go. I got the the revenues
+by country. So now I know that my
+customers I mean my biggest customer are
+from United States. I would say that my
+biggest uh incomes are from United
+States. Okay. So again something like
+this it's uh usually uh that's that's
+something that you would have to uh kind
+of plan right so like what do you want
+to got from your data and I will try to
+get you to think about something like
+this during the proposal right what do
+you want to see okay and that's kind of
+reflects on on this okay but you know
+what I want to see which product sells
+the most can you help me do
+I want to have another bar chart, but I
+want products. I want to see maybe
+products is too broad. Uh I want to do
+the category because the product is
+going to be a lot, right? Can you tell
+me which categories
+uh has the most sale?
+Okay. And we want to work on the uh the
+category. So this one right here. So I
+want to sort the sales by the products
+categories.
+Okay, can you help me do it?
+Essentially I want the bar charts by
+like different categories and how much
+is the revenue for each of the products
+categories.
+Don't you want to know that? Don't don't
+you want to know this? If you owner of
+the store, don't you want to know which
+product sells the most? Right?
+Okay. Yeah, I've seen some uh some of
+your friends did it already. Okay. So,
+again, if you want to do it, I mean, you
+can even explore with the other type of
+charts, too. You don't even have to do
+bar. You can do like bar with the
+vertical stacking. Like, it's up to you.
+Okay. But I just going to do this one
+for now. Okay. So again, I want to do
+the X. So you have to think about what's
+the X, what's what's the Y, right? So my
+X would be my products categories. Okay?
+And then my Y would be the revenue
+like this.
+Okay? So you see something like this.
+Okay. So from what I see right now, you
+should see that the bite is the most is
+the top products,
+right? Remember when I was when we go to
+the factory, I always ask like which
+one's the top product because you want
+to know like which one they're selling
+the most, right? Uh but another thing
+you want to see is maybe I want to see
+the number of things that are sold,
+right? Can you can you can you tell me
+which one has the most number sold?
+Which category?
+Right? Because this one is like a
+income, right? But what about the number
+the number of actual products sold?
+You want to look at the quantity
+instead.
+There's a column called a quantity.
+Are you trying to do this? Okay. X X is
+going to be product category. Product is
+too detailed.
+This one.
+There you go. Uh but then your Y is
+going to be okay. Revenues that's
+enough. Okay. But I want to see how many
+of them are sold, right? So maybe you
+can do quantity too.
+Quantity.
+Okay. So uh I'm I'm just going to ch uh
+you know what? I'm just going to copy it
+down. Okay.
+Okay. And then uh I'll just change this
+one into uh quantity.
+Quantity.
+Where is it?
+Quantity.
+I cannot find it. Um,
+that's so weird. Where? I cannot find
+quantity. Oh, I can just search. Okay.
+Okay, order quantity. Okay, something
+like that. So, as you can see that um if
+I look at the
+if I look at the income, the bike, you
+know, has the most income, but then you
+can imagine that it has the smallest
+number of quantity, right? Because it's
+a big one. The the accessory
+actually doesn't give you that much
+income, right? But actually, this is the
+income, right? But another thing you
+want to see is like the actual profits,
+right? Sometime the income is a lot but
+then the margin is low. So you want to
+see the profit itself. Maybe it's not
+it's too clutter right. I want to plot
+it here. I can make another kind of set
+of chart that's go beside this one.
+Check this one out. So I'm going to go
+here right and then I'm going to add
+another matrix. You can see that this is
+the first Y, right? I can add another Y.
+So let's add another matrix. And another
+one would be profit.
+There you go.
+This is even better, right? So, right
+now the chart tells you more more things
+now, right? And again, the bike has the
+most profit. So, pretty good, right? Uh
+the accessory uh also has maybe the
+margin is even more for the accessory
+although the number or the actual amount
+is kind of low, right? So, something
+like that. You can uh you can think
+about it like this. Okay. Okay. Um, what
+else can we do? We can do uh usually the
+uh the line would be also Oh, actually,
+how about the uh the pie charts? Okay,
+it's pretty popular. Okay, I want to see
+the customer. Okay, so which one is the
+age group? Remember the age group that
+we did? I want to see the proportion of
+the age group of my customer. which
+one's the uh the most I guess uh which
+one is my top customer like uh which
+which category do they belong? Okay. Uh
+you might want to look at uh call the
+age group. This one right here. So I
+want to see how this one distributes in
+the pie charts.
+Okay. I saw some of you uh already did
+it. So, it's just a matter of setting,
+right? As you can see, it's not that
+it's not that complicated, right? So,
+I'm going to click here and then instead
+of right now it's country, which is, you
+know, not a not a bad guess, right? But
+I want to do age groups.
+Okay. And right away, I can see that a
+lot of my customers are adult, right?
+It's much better than uh looking at a
+number, right? Looking at the pie chart.
+It's pretty uh it's pretty
+self-explanatories, right? Okay.
+Another thing that uh people usually do
+is time series because remember that we
+have the order and then we have the
+date. So that's a good place to uh to do
+the time series. So I'm going to do
+another chart called the uh time series.
+So let's uh explore one of them, shall
+we?
+Oh, okay. And right now, as you can see
+that I'm actually running out of space.
+Okay. So maybe it's a good time to add a
+new page. So I'm going to add page. You
+can do that here too.
+Okay. And then see I have access to more
+than one page. Okay. So I'm expecting
+you to have you know maybe more than one
+page because not one page is not that
+big. Okay. So this is a good time maybe
+we can do some time series in here.
+Okay.
+And again the uh the system it's uh it's
+actually not that smart. So it's smart
+enough to know that the x is going to be
+my date you know because that's the only
+date uh data data type in my in my data.
+Okay. So, it's uh guessing this one
+correctly, but it's not guessing. It's
+not reading my mind on uh on the y axis.
+So, I'm going to change them to
+something else. Maybe like the the
+revenue
+the revenue. Okay.
+Okay. And if I did this then I can see
+you can see that I have uh revenue right
+plot in time. And this is another good
+uh way to take a look at your trend,
+right? You want to see if you are
+actually going up or going down. And
+this one looks like you're kind of going
+up. So, which is good. Okay. You can
+also add more lines in here by adding
+more matrix.
+Okay. So, I'm going to add more matrix
+in here. I'm going to do maybe profit. I
+want to see how my profit's doing.
+like that. Okay. So, I mean it looks
+like my profits also kind of go up too.
+Something like that.
+Okay. And again, as you can see that
+there are uh certain regions where
+there's no cell. So, something to keep
+in mind maybe it's your data or maybe uh
+I don't know something else happened.
+Okay. Also keep in mind that we are
+working with the smaller sets of data.
+Okay. And then so this is not the full
+picture yet, but it's a it's a pretty
+good indicator of of what your whole
+data is going to be like. Okay.
+Okay.
+All right. So, you know, plotting it's
+good, right? But the the coolest feature
+in all of this, you know, the reason why
+you would want to use this type of
+software is actually something called
+the cross filtering. Okay. By what I
+when I what I mean by cross filtering is
+that if I were to click into any of the
+charts, it's going to filter use that as
+a filter to all of the things in my
+page. So check this out. If I were to
+click at the United States, okay, it's
+going to actually change all the data to
+reflect just the United States. So that
+means that whatever I'm seeing my age
+here, you know, total revenue, a profit,
+that's going to be only pertaining to
+the United States. Okay? And that is
+something that even for Python, it's
+relatively hard to do. Okay? So this is
+something that I would not recommend
+doing in Python. This one, this one is a
+killer feature for uh this type of
+things. Okay? So it has its place. You
+know, I use this because of this. That's
+why I use Lucer Studio because of this
+feature. It's so cool. Okay.
+All right. So, you know what? I want to
+see how my uh customers are doing
+separating by age group, right? So, I
+want to see okay, I have this one which
+is the adult, right? So, I can filter
+just the adult and all of this for the
+adults. Okay. So maybe we can see you
+know who's buying what right? So for
+adult they're buying lots of bite. Okay
+but maybe if I look into seniors that
+might be a little bit different although
+senior is super small. Okay can I even
+click it?
+Okay if I look at seniors okay which is
+a slight a very very small portion of my
+data. Okay maybe they're still uh buying
+bike because this is a bike company
+after all. So, so bike is probably the
+big thing, but you know there are uh a
+couple things that are different, right?
+So, this is why it's called like the you
+remember like powerbi like the name of
+the software for uh the other one is
+called business intelligence. This is
+how you do the business intelligence.
+Okay.
+All right. And it will be uh pretty good
+um you know like when you do
+presentation with your boss like if you
+if you were able to like click around it
+it's relatively uh impressive. I would
+say so use Python to prepare your data
+and use this one to present you will be
+uh very uh impressed your boss will be
+very impressed you know
+okay
+you know not only this you know not only
+can you filter your data like this you
+can even uh create your own filter okay
+so this is the last topic for for this
+okay I want to uh add what is called
+control. Okay, so let's check this one.
+I want to add control. Okay, so let's
+add one control real quick, shall we?
+For example, I want to do a drop down.
+Okay, because I know that maybe country
+is something that I will have to filter
+a lot. So I will do a drop-own list.
+I'll put this here. Okay. And this
+drop-own list will contain uh country.
+So I will do country
+right here.
+And that's it. I can also uh in addition
+to filtering by clicking at the charts,
+right? You know, if this is something
+that I use a lot, then I can just use
+the drop down as a control. So, this one
+allows me to do multiple countries by I
+want to do maybe United States and
+Australia. I can do that too by uncclick
+the rest.
+Right?
+See? And then this data only valid for
+United States and Australia. So this is
+called a control meaning that anything
+that you do it very often or you want to
+have a little bit more fine grain
+selection then this is your uh uh a
+method to do. Okay. So I can create
+multiple controls in here. So I want to
+do maybe another uh slider will be
+slider is pretty cool too. Uh
+okay
+maybe I want to filter by the age right
+so I can do age
+okay and now you can see that if I do
+filter by age then I can start to have
+like the the range of age that I'm
+interested in.
+Okay. So, yeah, you and then it combines
+with the uh uh the drop down on the
+above. So, I can narrow down like the
+age between 15 and 30 in the United
+States and Australia like how is my
+sales doing like something like that you
+know like that type of flexibility
+it's hard to do even in Python I would
+not recommend I would recommend you do
+this. This is the best for for this kind
+of tasks. Okay.
+Okay.
+And also uh typically people want to do
+the time. Okay. So the time would be
+something that um you might want to do.
+So you can do control
+and then the date range. So this one,
+you know, pretty standard, right? You
+don't want to do for the last 10 year.
+It would be ridiculous, right? So you
+want to do maybe the sales within a
+certain date like uh today, yesterday,
+this month. So that would be something
+that you want, right? The usually like
+the last what what's happening during
+the last 30 days. That would be better
+to do, right? So right now if I were to
+choose this, I think we just see nothing
+because this data is very old. So if I
+choose the last 30-day,
+does it work? Actually it doesn't even
+work because uh there's no data in here.
+Yeah, but something like that you can do
+uh you can experiments okay last month
+or I have to apply and yeah if I apply
+then there's nothing because this data
+is super old right but you can imagine
+that you know this kind of things can
+turn out to be very useful like even in
+the engineering context when you want to
+uh present your data even for your own
+analysis too. This is incredible. Okay.
+And free by the way. I haven't paid
+anything for many years. So use it, man.
+Okay. All right. So I want to see the
+your dashboard in your glory details
+when you present it to me. Okay. So go
+crazy with it. All right. Uh last thing
+or maybe a couple next to last thing is
+I want to share it to other people. You
+can do that too. Okay. So share all
+right like any other things in your
+Google drives you can share okay again
+but I think when you are sharing you
+need to make your data public too okay
+so there are many ways to do but let me
+just try to share it first okay right
+and again I can I mean pretty uh pretty
+self-explanatory right when you want to
+share things from the Google drive
+ecosystem you can just share it so let
+me see if I can do this with so right
+now my data is not public yet so let
+Copy. And if I open it in the incognito,
+let's see if I can see my my stuff. If I
+can see it, that will be cool. Okay.
+See, it's asked me to uh sign in. So,
+let me just make sure that my data Oh,
+actually, I should save it maybe.
+Okay, I forgot to save. So, let's try
+one more time. I want to see if I can
+I I I want to see if I can see my data
+uh see my reports in the incognito. So
+it's actually not that bad. Okay. So
+it's worked. Okay. So I I thought that I
+need to make my data public too, but I
+guess I do not need it. And this is uh
+this is done, right? You can share this
+one again. If I mean you should uh make
+sure that your data is not uh it's not
+you know secret or anything before
+sharing. Okay.
+All right. So last thing in here
+remember that we use the small data.
+What about the big data? The one that
+has 10,000 row. Okay. This one is only
+the one that has 100,000 row. This one
+only has 10,000 rows. Right. So when I
+want to use the real data, all I need to
+do is just to upload it again. Okay. So
+I'm going to go back to my Google sheet,
+right? Remember small. This is why I I I
+named it small because I know that this
+is small. Okay. I want to import another
+one. Import. And now I'm going to import
+the big one. Okay. So the big one I'm
+going to upload again. And then this
+guy. So notice that the big one it's
+actually uh about uh 8.5 megabytes. The
+small one just one megabytes, right? So
+I'm going to upload the big one. Okay,
+which I mean it doesn't take that long,
+but it's going to slow down your uh
+dashboard when you chain things. So
+that's why I don't like uh the d uh big
+data at the first place. Okay. Again, uh
+you can choose uh a new sheet. So right
+now it's going to create the new
+spreadsheet. That's not what I want. I
+want to insert a new sheet. Okay?
+Remember if you do this then
+everything's gone. So you don't do that.
+Okay. You can do this one. Okay. And
+then just import the data. And then I'm
+going to name big. Shall we?
+Yeah. 10,000. 100,000 data rows take
+some time, right? Again, that's that's
+why I recommend highly recommend working
+with smaller data first. I think it's
+kind of it's I have to wait
+for it to show because it's too much
+data,
+right?
+I think I have to wait. I remember you
+have to wait a little bit.
+See how long it takes? Yeah, right now
+it comes here. So, so be patient. Okay.
+But again, that's why I don't like
+working with the big data right away.
+It's taking it's lacking. But I'm going
+to name this one large. Okay. So that I
+know which one is which. Okay.
+All right. Almost done. We're almost
+done. Okay. So, I'm going to go back to
+my reports. Okay. And you haven't done
+this before, but if you go to resources,
+okay, and I'm going to go to manage
+uh okay, manage the added data source.
+Okay. So, this one it's a useful menu
+when you have a lot of data sets in your
+uh reports. So, let's check it out.
+Okay. Again, you can see that I only
+have one data set, meaning one sheet,
+right? But, you know, nothing prevents
+me from adding a new one. So, I'm gonna
+add a new one
+again. Google Sheets. Okay. And the same
+the same spreadsheet.
+Ah, right now I'm not seeing the new the
+newly created sheets. Right. Again, same
+problem. The list is not refreshed. So,
+I'm going to have to cancel. Okay. And
+I'm going to have to uh just go back to
+the main page. Okay. Maybe I refresh the
+thing. So, I usually just kind of
+refresh things around. Come back to the
+reports again.
+Edit. Okay. And then go back to my menu
+and then add.
+And there you go. The last also I don't
+need this. But there you go. That's the
+last one. Okay. So keep in mind I ran
+into this problem uh many times. So
+usually I go back come back again and
+the list is refresh. Okay. So I'm going
+to add the new one. No problem. It's the
+same column but just more rows, right?
+And again you know if you have lots of
+row this is going to happen. It's going
+to spin a lot. Right? So do this at the
+last step. Okay. When you're done with
+your data, your dashboard, do this.
+Okay.
+All right. And then I'm going to add it
+to my report.
+Okay. And notice that once I did this, I
+have two choices. I have small and I had
+large. Right. So what I can do is I can
+go back to my chart. Right? Right now my
+chart is actually using the smaller one,
+right? I can just change it into the
+large. See, I have choices now. So the
+last step is to change it to the large.
+That's all you need to do. Okay, I know
+it's a bit tedious, right? You have to
+go through all of it and change it to
+the large one. But I think this method
+will save you a lot of time during the
+development. You know, changing things
+at the last step is not that much time
+consuming. But if you have to wait for
+everything to load during your
+prototyping,
+it's too uh taking too much time. So
+what I need to do, I have to go into all
+of this and then change it to the large
+one. That's all. So right now, if I
+change it like this, then this one is
+actually the real one like the the the
+full version of the data. Okay. Again,
+this one too, I need to change into lot.
+So that's all you need to do. I know
+it's a bit tedious. I haven't found a
+way to change thing automatically yet,
+which I don't think they will have
+something like this. Okay, again this
+one change into large.
+Okay, this one too large. Right. I think
+almost done, right? Uh this one too.
+Yeah, this one to large.
+This one too large.
+You know, unless you are uh unless your
+dashboard is like 100 charts in there, I
+don't think that will be a problem. This
+one go to lot. Okay, I'm done. Now, all
+of my data, I'm using the full version
+of the data. All of this, as you can see
+that it's actually changes. Okay, so
+keep in mind this is my technique for
+using this software and actually any of
+the data stuff, you never want to use
+the big data first. Okay.
+All right. Okay. So again, I expect any
+some of this all of you to use this one
+for the project. Okay? So have fun.
+Okay? We'll take 10 minutes breaks and
+I'll come back for the the actual things
+that I skipped. Okay? I'll see you in 10
+minutes.

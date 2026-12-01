@@ -1,0 +1,763 @@
+Okay. So, uh good evening and welcome
+back after uh the long and arduous
+midterm. Okay. So, you all survived. So,
+that's great. Looks fine. Okay. So,
+today I'd like to uh make some
+announcement because if you go to our
+website uh so actually the things is uh
+over the past two weeks I actually
+taught another class for the master
+student uh the IM curriculum and I
+taught similar things to what I'm
+teaching you right now. and I go through
+the whole class uh within two weeks and
+I have found out that whatever I'm going
+to teach you is too much. So I have uh
+go go ahead and uh make some changes to
+the topic that we're going to cover
+during the rest of our uh our time
+together. So just want to make that
+announcement real quick. Okay. So I'm
+going to go to uh the introductions
+again and uh the chain is very minimal
+but as you can see that I have removed
+the entire topic relating to the machine
+learning because what I found out is
+that it's just too much to to cram
+everything within you know the uh the
+time that we have left. So I think it
+might be better to just remove that
+topic all together. And so we're going
+to go to just using just Python for data
+analysis uh meaning just calculating you
+know like matrices
+uh calculating value from the data and
+then visualization that's all okay so uh
+I guess for uh for the machine learning
+part probably you have to uh uh learn
+that uh in some other classes for
+example I teach u AI and machine
+learning in the master's class so if you
+happen to continue your study in our
+master's program then we'll we'll see
+each other again. Okay.
+And also um I also and another thing is
+that I have uh
+uh written some details on the project.
+So the project is actually going to be
+uh I guess more important than the exam
+itself because the the grade is actually
+more okay and I'll talk about it later
+but if you are curious about what you're
+doing in the project you can kind of
+click to see the detail because this is
+what I I tell the master student to do
+too. So uh for you and the master's uh
+student you are doing the same type of
+project. So I want to see how you guys
+are doing too. So if you're curious uh
+check it out and but then I'll talk
+about this uh I guess later. So because
+right now you know we have a lot of
+things to cover. Well all right so today
+we're going still in this part. Okay
+we're still in the basic Python. Okay.
+And uh I recommend that you download
+this file one more time because I make
+some changes. So just to make sure that
+you get the the latest version. So just
+go into this link,
+this link right here. So basic Python
+part one and just uh redownload this uh
+these two files and then extract it onto
+your uh computer just one more time.
+Okay, just to make sure you got the
+right uh the latest version. Okay,
+so I'm going to do this uh too. Okay,
+for example, I will go to exercises.zip.
+All right, cool. And then I'm gonna hit
+the the download button right here to
+download it. So I downloaded it. Okay.
+And maybe the solution too. Okay. And
+download it.
+And then I'm going to go to uh the zip
+files
+in here. All right. Uh I I have I have
+many things in here. So I'm just deleted
+it right now. Okay. Solution and
+exercises. Right. So this is the uh the
+zip file. What you need to do, you need
+to extract the content out into uh the
+normal folders. So, I have the folder
+right here, which I'm going to delete
+everything. Right? So, what I'm doing is
+I'm going to go into this zip file and
+then I'm going to drag the folder into
+the regular location. Right? So, make
+sure that you extract it first or else
+it wouldn't work in in VS Code. Okay?
+Like this. And then I'm going to open VS
+Code. Okay, hopefully you uh you still
+have this uh program in your computer.
+And then I'm going to drag uh the folder
+that I want to work with. So remember
+that when you want to set the workspace,
+you drag that particular folder into the
+programs, right? And you should uh and
+right now you should see,
+you know, uh the files that looks like
+this. Okay. uh S01 to S06. Okay. And
+today we're going to do S06. Okay. We
+we've been uh through the first five
+already before the midterm. So today
+just 06. Okay.
+Okay. So uh I'm going to go through the
+be uh from the beginning again. Although
+we went through some of the concept last
+time, but I'm sure it's been a long
+time. So, let me uh do it one more time.
+So, while you know you guys setting
+things up, you can kind of listen to me
+because we already did this. Okay. But
+I'll go through everything from the
+beginning. Okay.
+All right. So, in this files, we want to
+go through the concept of classes and
+object because in Python everything is
+class and object. Okay. Meaning that
+even if you just uh you know come up
+with just a string like this hi this
+string is not just a normal data it's
+that it is an actually an object meaning
+that it already has methods or function
+associate associating with it and also
+some uh data or attributes. So I'm
+throwing this word around because you
+have seen this word before but I'll go
+through that again. Okay. So if I were
+to hit dot right here, you can see that
+actually a lot of methods comes up. So
+the method is a function that
+associating with that particular class.
+This is a string class. So anything that
+is string will have that particular
+function available and we call that the
+methods. Okay. And let me just do one
+thing which is uh uh upper. So upper is
+the method associating associating with
+the string class which I mean you might
+have guessed right if I were to call
+this method using this parenthesis it's
+going to return the uppercase uh strings
+which is oh I need to uh I need to run
+the I need to choose the kernel first so
+let me do that
+okay and again if I were to do hi right
+dot upper Then what I got is actually
+the uh the the uppercase version of
+that. Okay. And again this is the class
+that is built in into Python. But then
+we can also uh define our own class in
+this class. Okay. We don't need to do
+this per se. But what we're going to use
+for for example in the library
+everything is defined as the class. So I
+want you to kind of get some some hands
+on this concept so that you know where
+it comes from. Okay. For example, if I
+were to create a class name my class,
+right? So, what I can do is I can have
+the uh the keyword called class. Okay, I
+want to create my own class, right? And
+uh let me just toggle this one off. The
+name is my class, right? And what I can
+do is that I can specify what's the uh
+uh what's the data is going to be in
+this class. So, I'm going to say x= 5.
+And that is a valid uh syntax. I'm I'm
+going to say that this is the blueprint.
+All right. Anything that's going to
+create from this blueprint will inherit
+this particular data. All right? So I
+can create what's called the object. So
+the class it's a blueprint is a design
+and you create the object out of from
+the design. Okay. So let me just do it's
+called the instance. Okay. So let me
+just run this one real quick. Right? And
+then I can say that P1 equal my class.
+And what I can do is I can do this uh
+parenthesis. Again, it's very similar to
+how you would call a function. Okay. But
+when you want to create something from
+the class, you do the name of the class
+and then the parenthesis. Okay. The
+other name or the other uh kind of term
+that we associating with this, this is
+called the call level. Okay. Callable.
+Okay. which because I can call this
+thing using the parenthesis syntax so
+it's this this thing is called the
+callable okay that's uh kind of like a
+formal definition formal name for this
+okay and once I create P1 from this
+particular blueprint then you know P1
+also inherit that particular data right
+X equal to 5 then I can do this P1 oh P1
+dot okay and right away you should see
+that now you know even VS code knows
+that P1 should have the data or
+something we call attribute X okay so
+let's uh let's check out what X is okay
+v1X
+there you go you get five right so
+that's something that uh you know very
+simple to do right but then it's
+actually not that useful right because
+what I showed last time is that you know
+when create the class. You don't want to
+have the fixed data. Uh and our example
+is the class called person, right? You
+don't want person to have everyone has
+the same data. It doesn't make sense.
+Everyone to has their own data. And
+that's why we need the concept called
+constructor. Okay. The constructor is a
+function in the class definition that
+allows you to construct your object with
+the particular customization or the
+arguments. Okay, so let me show you how
+to do this. Okay, so I'm going to create
+a class name person. Okay, class person.
+Again, we we've been through this
+before, so that's why I went a little
+bit faster this time. Okay. So I have
+the class name person but this time I
+don't want to hardcode for example this
+person will have age equal 20 because
+then everyone that I create from this
+class we have the same age which doesn't
+make any sense right so you want to make
+sure that you can customize their age or
+uh you know with my example that should
+be yeah name and age okay so I'm going
+to create a function called the init
+function and the name is very specific.
+It has to be in it. It has to be under
+underscore double underscore initouble
+underscore. It has to be this one. So
+this is the special function that allows
+you to create uh customize the the data
+in your object. Okay. And this function
+will have a special uh I guess
+arguments. Uh the first one being self.
+Okay. And I think somebody asked me, I'm
+not sure, somebody might ask me about
+what self is. Okay. And self is the uh
+it's a pointer that points to the object
+being created. Okay. And that's allows
+you to set up whatever the object's data
+is going to be. Okay. So if I want to
+set whatever object I am creating uh as
+that uh the data to be something I I'm
+kind of using self keyword. Okay, for
+example, you know what? I want to set
+the new object uh the data is going to
+be called name. Okay, so that means that
+all the object that I'm going to create
+it will have the attributes or data
+called name. Okay, but I don't want to
+hardcode like this because if I do this
+then everyone will have the same name.
+What I want is that I want to pass this
+information from outside and that
+information can come from here name.
+Okay. So this particular thing right
+here is actually something that you
+would uh insert when you are calling
+that class. Okay. So this name will
+become I will insert that and then put
+in into that particular object
+attributes. Okay.
+So this one might look a little bit
+weird because there's so many names
+things in here. But first this thing is
+going to come here. Okay. So this name
+and this name is going to be the same.
+So you pass the name to the object,
+right? And this part right here, this is
+called the attribute field. Attribute
+name. So you can change this to anything
+you want, but people usually uh just
+keep it to be the same because that's
+more like a convention. Okay. So
+technically I don't have to do this. I
+can have name one and this has to be
+name one. So that's also a valid uh you
+know a valid constructor but nobody
+write it like this because uh it's kind
+of weird right? So people usually just
+write the same thing name and name and
+yes looks kind of redundant but that's
+what it is. Okay the next thing I want
+is actually I want to pass the h. Okay
+so I'm going to say self.h equal h. So
+that means that if I were to call this
+particular class to construct the
+object, uh if I were to pass this h in
+here, this thing is going to come here.
+Okay. And then it's going to set the age
+attributes of the new object to be equal
+to that age. Okay.
+All right. That's it. That's all we need
+to do, right? So let me create let me
+show you how it works. Okay. So I'm
+going to say per uh I need to run this
+one. Okay, I'm going to say that person
+one equal person. See I'm calling this
+class right here. Okay, call person with
+the capital P. Right, but right but now
+if your class has constructor now you
+have to follow the signature of your
+constructor function. Okay, if I were to
+call this one, I would get an error
+because the uh the my init constructor
+or constructor function need two things.
+Okay, because I just tell you know just
+a moment ago that I need these two
+things in here. So you don't need to
+input self because self is already
+linked to the new object being created.
+But then the rest of the arguments you
+need to specify it. Okay. So, I'm going
+to say that name
+equal to Tom. Okay. I can use the
+keyword arguments or I can just write
+the uh the data if I'm if I know the
+order. Okay. And then I'm going to say
+age equal 20. Okay. And right away I can
+say person one and then dot. And you can
+see that right now even VS code knows
+that you know the person one which is an
+object already has these two particular
+data or it's called attributes called
+name and age right and then the cool
+thing about this is that this name and
+age is actually going to be equal to
+whatever I input right here. So it's
+going to be Tom and 20. So let's check
+that out. So I'm going to print okay
+print uh person dot name
+person one name and I get Tom right if I
+were to print person one. Then uh it
+will come as no surprise all right if
+you get 20. Okay, that's what it is,
+right? And then the the the nice thing
+about doing something like this is that
+you can create another person, right?
+With different names and age, right? I
+can say Sara,
+okay? And age equal 15,
+right? And again, I can also print the
+uh s uh person to okay
+and person two.
+Okay.
+and also I will get you know a
+completely different data. Okay. Uh the
+the idea about this is about what's what
+is referred to as encapsulation. Okay.
+Encapsulation meaning that if you have a
+lot of data, you don't want to let it
+lie around in your global workspace. you
+want to make sure that it kind of
+belongs to some object and that makes it
+much much easier to access the data and
+also uh you know grouping all the
+different information together. Okay, so
+imagine that you have a lot of person
+then you all you need to do is just to
+call each person's name and age is much
+better than coming up with the variable
+right person name person one age person
+one name like all of that is kind of too
+much to handle. Okay. And this is what
+you know all the library in Python is
+using like everything that you see from
+now on is actually everything that you
+have been using so far uh is using this
+type of uh construction. Okay.
+Okay. All right. Let's move on. So this
+is still something that uh we did last
+time. Okay. So another thing that the
+the class definition can do is also to
+create the method. Okay. And this is
+very reminiscence to what I uh eludes at
+the beginning where if you just hit dot
+right here and you have so many things
+in here. All of this is called the
+methods of that class. Okay. So let me
+just do that. Just make it back. Okay.
+So, I want this person to have some
+methods. Okay. And the first one is
+going to be let's see person. Okay. Uh
+and then I'm going to say defaf in it,
+right? Same thing. Just repeat myself.
+Okay. This thing is going to be self,
+right? Self is the pointer to the the
+new objects. Okay. And then I'm going to
+self do.name equal
+uh name where I need to input this one
+from my constructor function. and then
+self.h equal h and also again I need
+some h here okay but you know this is
+the data but I want the methods method
+it just function okay so defaf I think
+this one I have say hello okay
+right okay okay again I want this person
+to be able to say hello okay so that's
+why I'm creating a function inside my
+class definition. Okay. But whenever you
+create a new function inside your class
+definition, you get access to one
+particular arguments called self. Okay.
+So this function will automatically get
+access to self.
+Okay. And what is self? You may ask.
+Self is the pointer that points to that
+particular object. Okay. I'll show you
+why we need self in a minute. But first
+I want to do something very simple. So
+I'm going to say that I'm going to this
+method is going to print uh static
+static static values. For example, I can
+do print right hello. Okay,
+that's it. So with this construct
+construction, I can do something like
+this. I can say person one or equal uh
+person, right? Uh, and then I'm going to
+say name equal Tom, right? Again, and
+I'm going to say a uh age equal 20.
+Okay, and check this out. If I were to
+say person one dot and right away, check
+this out. Okay, you got yourself the
+method for that person. Is that cool?
+Now, it's this is the same thing as what
+you seen earlier like text dot upper.
+this one person do say hello. See, you
+just creating your own custom method for
+your class. Okay. And yeah, let's do
+that. Let's call that class, shall we?
+So, I'm going to say say hello. And
+again, it's a function, right? So, I
+need to do the parenthesis to call it.
+And I can I you going to see that it's
+going to print out hello. Okay. So, your
+I mean, think about as the action per
+se. So your person can perform action.
+This is saying hello. So he's saying
+hello. Okay. So so far so good, right?
+But I want to be even more customized,
+right? I want each person to say who uh
+you know whose name the name of that
+person too, right? And this is going to
+be problematic if you don't use self
+because right now it's everyone saying
+the same thing. But if you want everyone
+to say their own name, then that's what
+that's where the self uh arguments come
+in. Okay. So, I'm going to go in here
+one more time and I'm going to do hello.
+Okay. My
+my name is right. But then I need the
+person's name and this one is going to
+be different, right?
+uh uh uh according to which object is
+calling this and I can access the
+object's name by using the keyword self
+dot name see and then I think I need to
+do uh full stop just to be grammatically
+correct something like that and this is
+where the self is very useful because
+self is that particular object right and
+then you want to access that object's
+name which is the data that is
+different. So, it allows you to do
+dynamics content basically. Okay.
+Okay. Let's check this one out one more
+time. See, my name is Tom, right? And
+then if I were to do another one, let's
+say person two, right?
+&gt;&gt; Person name equals Sara and then age
+equal 15. Person two can also say hello.
+But as you can as you might have guessed
+that the second person is going to say
+her own name instead of using the same
+name. Okay. So that's where self come
+in. Again you are not going to have to
+write this maybe at all in this class. I
+just want you to be aware that whenever
+you do calling the methods from that
+that object
+that definition is written somewhere in
+in the Python source code. Okay.
+Okay. Um
+create an instant of person and call the
+my fun method. So I think I made some
+mistakes. This one I need to change into
+say hello. Okay. So but but that's what
+it is. Okay.
+All right. So, uh I think this one is
+new uh the new materials uh for uh from
+last time, right? So, this is the
+example of another class called car.
+Okay. And once you learn about the
+construction of the class, you might
+have guessed that the car is an object,
+right? And then that object will contain
+some data and methods. Okay, the data
+you can look at the constructor
+function. Okay, the car is going to have
+the following attributes or data. First
+is brand, right? Second is horsepower.
+The third one is color and then the
+current position. Okay, so keep in mind
+that when you're setting up the
+attributes of particular object, you
+don't need the data to come from the
+outside. Not not necessarily, right? For
+example, when I call this particular car
+class, so I want to instantiate the
+object, all I need to do is to specify
+three information, brand, horsepower,
+and color, right? But check this out.
+The last attribute is set to zero. So
+this one is no like it's going to be
+zero no matter what, right? Which makes
+sense because we want to track the
+precision and we want every object from
+this class to start with zero. So that
+way you don't you know you don't need to
+uh set it equal to the uh argument from
+outside. Okay. And then we have some uh
+methods that you can use for this car.
+Start move forward and then move
+backward. You can see that you know it's
+using the self u maybe not the first one
+but the second one because it can update
+its own current position. All right. And
+then there's a horsepower and things
+like that. Okay. So let's let's do
+something. Let's let's use this class
+shall we?
+So we're going to do car one equal car.
+Okay. And again when you instantiate the
+class you need to know kind of know what
+information you need to give and that's
+going to come right out from the
+constructor function. Okay. So brand uh
+according to me it's going to be Honda.
+Okay. So Honda
+okay and then the next one is going to
+be horsepower. So 200 and then the color
+which is red. So I can also do something
+like this if I know the order of the
+arguments or if I want to switch it I
+can do the uh the keyword arguments too.
+Okay. And then car 2 equal car and then
+I'm going to say Toyota
+and then I'm going to say 300 and blue.
+Okay.
+I can do that too. So right now I have
+Wait, what happened? Uh car. Oh, I
+forgot to run this this definition.
+Okay, done. Okay, so then I can now
+start to play with my uh my newly
+creating meth uh objects, right? Oh, it
+say
+Okay, so that's uh that's something that
+I didn't do. Okay, I'm just going to go
+through with my uh what I just wrote.
+Okay, so I'm going to say that uh print
+right car one dot current position.
+Okay, so first what is this car current
+position? That's going to be zero. Okay.
+And next thing I'm going to print uh
+let's say car
+car one dot uh start. Okay. So let's see
+what's doing. So print start the car
+because that's the method that I have
+right. And then car one I want to say uh
+move forward. See move forward.
+Okay. And then I I'm gonna let's print
+car one dot current position again.
+Okay. And then let me just say car one
+dot move backward. Okay. And then just
+print car one.position.
+Okay. Something like that. So you know
+the the way that you would do it is
+almost like you are operating with an uh
+something that has has the uh you can do
+some action with it, right? It's like a
+uh I don't know living things per se,
+right? Uh this can do things like this
+and then once you do something then you
+can kind of inquire the the state of the
+object. Okay. So something like this.
+Okay. And all you can also do the same
+thing with the car number two uh with
+different action. And actually you know
+what when you you know write the uh
+think about it as like the game like for
+example you like write the snake game
+you would do the same thing like the
+snake has what position what can it do
+and when it's it's uh you know uh
+perform some certain action the state of
+the object changes. So when you write
+games
+this is something that you would do too
+like you use class and object here.
+Okay, again just to remind you that we
+don't need to use anything uh we we're
+gonna we don't have to write stuff on
+our own. We're going to use uh mostly
+just the class from uh from the library.
+Okay. So that's why uh I guess the last
+one will be the most relevant to what uh
+you're going to be encounter uh in the
+future which is importing the class
+definition. Okay. So in Python
+everything is a class right and normally
+the class is very very long. So you
+don't typically write you know like when
+you when you want to use the class from
+the library the that particular file
+will be written somewhere else and all
+you need to do is to import that
+definition to be able to use it. Okay.
+So uh as an example uh in this
+particular folder okay uh regardless of
+if you in the exercise or solution I
+have another file called myclass.p py.
+So so normally the definition of the
+class will be written somewhere else. So
+if you inspect this myclass py you're
+going to see that this one has uh the
+class called car new. Okay. And this car
+also have some you know uh constructor
+function and also some methods. Okay. So
+say I want to use this one. So and I
+don't want to copy and paste this
+definition into my code because it's
+kind of long. Right. So what I can do I
+can import it. Okay. And the syntax is
+very simple. I'll just do from my car my
+class. Okay. I'm going to import car
+new.
+Okay. See what happen? See what happened
+here?
+This my class right here, it's actually
+the name of the file itself. See,
+and this is no coincidence. Okay. So, in
+Python, there is something called the
+module. Okay. So, the module is the name
+of the file. And in that file if you
+have something declare in the file you
+can import that thing from that file it
+called module. Okay. So if I were to
+change the name of my file to something
+else then I would have to change this
+particular syntax from something else.
+So that's the name of the files. Okay.
+And again if you go into this myclass py
+car new is the class being declared in
+that file. So you can import it. Okay.
+So right now if I do this then I can use
+car new to uh you know create the
+object. Okay. So I can do car
+new one something like that can be any
+name right equal car new like that again
+I think when I create car new I need to
+have uh make model and year. So let's do
+that. So make is going to be audi
+uh uh and then uh what
+model. Okay. So model is going to be A4
+and then uh year it's going to be 20
+something 20 something like that. Right.
+So that's so notice that I can use this
+definition right away without having to
+copy and paste that thing into my code.
+So that's kind of convenient. Okay, that
+one. So and then let's just do just
+let's just do uh one uh just one method
+from it which is get descriptive name
+and just run it. Got it. Okay. So so
+that means that your uh import is
+successful. Okay.
+Okay. Okay, I think I I I meant to put
+this one in the second uh block like
+this. Okay, so this is one way that you
+can do. Okay, another way is actually to
+go to uh use this syntax from uh
+I can just say import my class directly.
+So that would be another way. Okay.
+Again, this my class right here is the
+name of the file that contain the
+definition. Okay. No coincidence. Okay.
+And if I want to use it, I can say my
+class
+dot car new.
+Okay. So notice that. And then this one
+can be equal to car new too. Something
+like that. Okay. And then I have to say
+uh again I have to use this particular
+input. So Audi maybe I'll just use
+something else Honda
+Civic
+and then the year is 2000 or something
+right so I create I can create another
+car okay using this particular way of uh
+importing the class definition. So
+that's also a valid way and car new
+tool. Okay, I'm going to say get
+descriptive name. Okay, so VS course is
+pretty smart to uh give me some
+suggestions of where what method I can
+use. Okay, the Honda Civic. Okay.
+And also uh another way that's quite
+popular is I can import my class, but I
+think my class is a bit too long. So I'm
+going to use an alias called MC. Okay,
+MC is something that you can just come
+up by yourself. Okay, but I'm using an
+alias. Okay, and again I can the MC is
+going to be the same as my class. So I
+can just write MC dot uh car new. And
+this time let me do Toyota
+Camry
+and then year 2025
+and then get it to be car new three.
+Okay. And my car new three will also
+have the same get descriptive name. And
+I can also run it like this. Okay. So I
+guess the most the things that will be
+relevant to you from now on is just the
+fact that uh you are going to import
+something from the library that you just
+that you install during the first
+installation and the syntax going to be
+either something like this okay or
+something like this for the most part.
+Okay. Um and maybe you know to the less
+extent something like this. Okay. So
+keep in mind that when you write
+something like import you are accessing
+some of the files in the source code.
+You say I I'll show you where it is but
+you are just you just go through that
+particular file and you get the class
+definition from somewhere. That's what
+it is.
+Okay. So that's uh a very kind of uh
+quick uh recap on class and objects.
+Okay.

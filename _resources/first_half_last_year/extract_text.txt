@@ -1,0 +1,1879 @@
+Industrial data analysis #1
+Introduction toData Analysis for industrialengineers
+Instructor Date
+Nattida Tachaboon, Ph.D. 20 November 2025
+INSTRUCTOR
+P h D  i n  E n g i n e e r i n g  (  I n n o v a t i o n  M a n a g e m e n t ) ,
+U n i v e r s i t y  o f  L e e d s
+M S c .  i n  E n t r e p r e n e u r s h i p ,  I n n o v a t i o n  a n d  M a n a g e m e n t ,
+U n i v e r s i t y  o f  N o t t i n g h a m
+B . E n g .  i n  I n d u s t r i a l  E n g i n e e r i n g ,  C h i a n g  M a i  U n i v e r s i t y
+A r e a  o f  E x p e r t i s e :  T e c h n o l o g y  C o m m e r c i a l i z a t i o n ,
+I n n o v a t i o n  M a n a g e m e n t
+NATTIDA TACHABOON
+NEUY
+PERCENTAGE
+M i d t e r m
+3 0 %
+F i n a l
+3 0 %
+A s s i g n m e n t
+3 0 %
+A t t e n d a n c e
+1 0 %
+Week Topic Date Note
+1 Introduction to Data Analysis for Industrial Engineers 17 Nov 2025
+2 Descriptive Statistics 24 Nov 2025
+3 Data Visualization and Storytelling with data 1 Dec 2025
+4 Mini Assignment 8 Dec 2025 No class
+5 Pivot Table and Exploratory Data Analysis 15 Dec 2025
+6 Optimization Basics for Data Analysts 22 Dec 2025
+7 Modern Technology in Gathering and Storing Data 29 Dec 2025
+Learningoutcome
+What data analysis
+means in the context of
+Industrial Engineering
+Why data-driven
+decision making
+is important
+Types of data and
+how data flows in
+industrial systems
+Real-world examples
+of how IE uses data to
+improve performance
+Warm-up Activity
+Where do you think engineersuse data in daily operations?Give 1 example !!
+W h y  D a t a  M a t t e r s  i n
+I n d u s t r i a l  E n g i n e e r i n g
+M a n u f a c t u r i n g
+Detect bottlenecks from cycle time data
+Reduce defects using quality data
+Schedule machines using production data
+
+W h y  D a t a  M a t t e r s  i n
+I n d u s t r i a l  E n g i n e e r i n g
+S e r v i c e  /  O p e r a t i o n s
+Reduce waiting time
+Improve customer satisfaction
+Balance staffing levels
+
+W h y  D a t a  M a t t e r s  i n
+I n d u s t r i a l  E n g i n e e r i n g
+L o g i s t i c s
+Optimize routes
+Forecast demand
+Track inventory
+W h a t  i s  D a t a  A n a l y s i s ?
+Raw data Information insight action
+T h e  e v o l u t i o n  o f  
+m a n u f a c t u r i n g  d a t a
+Data in the handicraft age
+Data in the machine age
+Data in the information age
+Data in the big data age
+Source: Tao, Fei, Qinglin Qi, Ang Liu, and Andrew Kusiak. "Data-driven smart manufacturing." Journal of Manufacturing Systems 48 (2018): 157-169.
+Characteristics
+Production done by artisans
+One person handles many tasks
+No machines, no sensors
+Data was non-existent or very limited
+Knowledge passed by experience, not data
+Examples of “data”
+Craftsman’s memory
+Hand-written notes
+Customer orders
+1
+H a n d i c r a f t  A g e
+Pre- Industry
+2
+m a c h i n e  A g e
+Characteristics
+Machines replace manual labor
+Mass production begins
+Introduction of time studies (Taylor, Gilbreth)
+Data collection becomes manual but
+systematic
+Examples of “data”
+Production counts (units/hour)
+Worker time studies with stopwatch
+Defect counts
+Machine logbooks
+Industrial Revolution – early 20th century
+3
+I n f o r m a t i o n  A g e
+Characteristics
+Computers introduced
+ERP, MRP, MES systems
+Digitalization of business processes
+Sensors appear but are not everywhere
+Data still “structured” and not large
+Examples of data
+Excel spreadsheets
+Barcode scans
+Database records (ERP/MES)
+PLC machine data
+1970s–2000s
+
+
+4
+Characteristics
+IoT (Internet of Things) in machines
+Real-time data from sensors
+Wireless connectivity
+Cloud storage
+AI & predictive analytics
+Full digital twin systems (as described in Tao 2018)
+Examples of data
+Millions of sensor signals (temperature, vibration, energy
+use)
+Real-time tracking of inventory, workers, machines
+Predictive maintenance data
+Customer behavior patterns
+B i g  D a t a  /  S m a r t  M a n u f a c t u r i n g  A g e
+2010s–present
+T h e  5  V s  o f  B i g  D a t a
+source: https://www.srmtech.com/knowledge-base/infographics/the-4vs-of-big-data/ 
+Volume
+The amount of data being
+generated.
+Velocity
+The speed at which data is being
+generated and processed.
+Variety
+Diverse types of data that exist
+within big data sets.
+Veracity
+The reliability and trustworthiness of
+the available data.
+L i f e c y c l e  o f
+m a n u f a c t u r i n g  d a t a
+Data sources
+Data collection
+Data storage
+Data processing
+Data visualization
+Data transmission
+Source: Tao, Fei, Qinglin Qi, Ang Liu, and Andrew Kusiak. "Data-driven smart manufacturing." Journal of Manufacturing Systems 48 (2018): 157-169.
+1
+IoT sensors (temperature, vibration, speed)
+Machines (CNC, robots, conveyors, PLCs)
+Human operators (inputs, logs, quality check)
+Enterprise systems (ERP, MES, SCM)
+Cameras and vision systems
+Data Generation (Data Sources)
+Where data originates
+2
+Sensors
+Barcode/RFID scanners
+Wireless networks (WiFi, Bluetooth)
+APIs connecting machines to databases
+Manual input (operator forms)
+Data Acquisition (Data collection)
+Methods for capturing data
+3
+Local database (SQL)
+Data warehouse
+Cloud storage (AWS, Azure, private cloud)
+Edge servers (on-site, quick access)
+Data storage
+Where Data Lives
+4
+Descriptive analytics (mean, SD, control charts)
+Diagnostic analytics (root cause analysis)
+Predictive analytics (machine learning)
+Prescriptive analytics (optimization, scheduling)
+Data Processing & Analytics
+Turning data into useful information
+5
+statement
+chart
+diagrams
+graphs
+virtual reality
+Data visualization
+convey and communicate information
+6
+Predictive maintenance
+Real-time quality monitoring
+Process optimization
+Energy management
+Scheduling & production planning
+Digital twin simulations
+Data Application
+How data is used
+T y p e s  o f  D a t a
+B y  n a t u r e
+Quantitative 
+e.g. numbers
+Qualitative 
+e.g. opinions, categories
+
+source: https://ajelix.com/data/visualizing-quantitative-data-best-practices/
+T y p e s  o f  D a t a
+B y  m e a s u r e m e n t  s c a l e
+Nominal 
+e.g. type of defect, gender, nationality
+Ordinal 
+e.g. customer rating 1–5
+Interval 
+e.g. temperature, IQ scores
+Ratio 
+e.g. time, distance, cost
+
+source: https://www.euroamerican.eu/what-is-nominal-data-definition-examples-variables-analysis 
+N o m i n a l   d a t a
+source: https://www.euroamerican.eu/what-is-nominal-data-definition-examples-variables-analysis 
+N o m i n a l   v s  O r d i n a l  d a t a
+source: https://www.twilio.com/en-us/blog/insights/ordinal-data  
+O r d i n a l  d a t a
+source: https://www.examples.com/education/interval-scale.html 
+i n t e r v a l   d a t a
+source: https://www.chi2innovations.com/blog/ratio-data/ 
+source: https://www.therapytrainings.com/pages/blog/understanding-levels-of-measurement-nominal-ordinal-interval-and-ratio 
+H o w  D a t a  i s  C o l l e c t e d
+i n  I n d u s t r y
+Manual
+Time study, check sheets, sampling
+Digital
+Barcode scanning
+RFID tracking
+IoT sensors
+Smart machines collecting temperature,
+speed, vibration
+ERP / MES system
+m a n u a l
+Time Study Check Sheet
+d i g i t a l
+POS Sale Report
+thank you!
+DATA ANALYSIS IS KEY TO BUSINESS
+GROWTH AND SUCCESS!
+Industrial data analysis #2
+DescriptiveStatistics
+Instructor Date
+Nattida Tachaboon, Ph.D. 24 November 2025
+P o p u l a t i o n  &  S a m p l e
+Population
+Sample
+The entire group of items or
+events you want to draw
+conclusions about.
+A subset of the population
+chosen for analysis.
+E.g. All the phones ever
+produced by a factory.
+E.g. The 100 phones we randomly
+selected and tested today.
+
+Descriptive Statistics: Summarizing Data
+Descriptive Statistics is the branch of statistics that deals with
+summarizing, organizing, and presenting data in a meaningful
+way. Its job is simply to describe the features of a dataset, such as
+a sample or a whole population.
+In Industrial Engineering, we use it to answer questions like:
+"What is the typical output of Machine A?"
+"How consistent is our production process?"
+Statistical function in ms excel -  option1
+1) Go to “Formulas”
+2) Select “More Functions”
+3) Select “Statistical”
+Statistical function in ms excel -  option2
+1) Go to “Formulas”
+2) Select “Insert Function”
+1) Select “Option”
+data analysis tool
+2) Add-ins
+3) Go
+4) Analysis ToolPak
+5) OK 
+1) Go to “Data”
+2) Select “Data Analysis”
+data analysis - Descriptive Statistics
+3) Select “Descriptive Statistics”
+4) Drag “Input Range”
+5) Select “Labels in First Row”
+6) Select “Summary statistics” Result:
+1
+S a m p l e  S t a t i s t i c s  t o  e s t i m a t e
+P o p u l a t i o n  P a r a m e t e r s Measures of Central Tendency
+2 Measures of Dispersion (Variability)
+
+1
+ Measures of Central Tendency
+1) Mean: The entire group of items or events you want to draw
+conclusions about.
+2) Median: The middle value when the data is ordered from smallest
+to largest. 50% of the data is above the median, and 50% is below it.
+3) Mode: The value that appears most frequently in the dataset.
+https://statisticsbyjim.com/basics/measures-central-tendency-mean-median-mode/ 
+https://statisticsbyjim.com/basics/measures-central-tendency-mean-median-mode/ 
+Mean
+https://statisticsbyjim.com/basics/measures-central-tendency-mean-median-mode/ 
+Mean & median
+https://statisticsbyjim.com/basics/measures-central-tendency-mean-median-mode/ 
+mode (usually use for comparing ordinal data)
+2
+ Measures of Dispersion (Variability)
+1) Range: The difference between the maximum and minimum values.
+2) Variance                       or Standard Deviation:
+     These are the gold standard for measuring spread. 
+     They tell you the average distance of each data point from the mean.
+Variance is the average of the squared differences
+from the mean.
+Standard Deviation is the square root of the
+variance, putting the measure back into the
+original units of the data, making it easier to
+interpret.
+A histogram is a visualization tool that uses bars
+to show the distribution of a dataset. 
+This image contrasts the symmetrical, bell-
+shaped appearance of a normally distributed
+histogram with various examples of non-normal
+distributions. 
+A normal distribution overlay to illustrate the ideal
+A positively skewed distribution (also known as a
+right-skewed distribution)
+An unskewed distribution
+A negatively skewed distribution (also known as a
+left-skewed distribution)
+H i s t o g r a m
+
+H i s t o g r a m :  P o p u l a t i o n  &  S a m p l e
+(Mean < Median < Mode) (Mean = Median = Mode) (Mean > Median > Mode)
+S k e w n e s s
+Skewness measures how asymmetrical a probability distribution is, or how
+much it deviates from the normal distribution
+Range of Skewness Value Interpretation
+-0.5 to 0.5 The data is relatively symmetrical.
+-1.0 to -0.5 OR 
+0.5 to 1.0 The data is slightly skewed.
+< -1.0 OR 
+> 1.0 The data is highly skewed.
+S k e w n e s s
+K u r t o s i s
+Kurtosis measures the "peakedness" of a distribution and the "heaviness of the tails." It tells
+us how much of the data is concentrated at the center and how extreme the outliers are.
+Mesokurtic distribution is the Normal Distribution
+(or bell curve). It represents the expected distribution
+where variation is primarily due to random chance.
+Leptokurtic distribution is more peaked than the
+normal curve. Critically, it has thicker (heavier) tails.
+Platykurtic distribution is less peaked than
+the normal curve. It has thinner (lighter) tails.
+1) Add the column “Bin Range”
+A Histogram groups continuous data into discrete categories called “Bins” and shows the
+frequency of data points within each bin. You can create “bin ranges” in Excel using either
+the automatic histogram chart or by manually creating a bin range
+E x c e l :  B i n n i n g  D a t a  f o r  V i s u a l i z a t i o n
+2)  Go to “Data”
+3) Select “Data Analysis”
+3) Select “Histogram”
+4) Drag “Input Range” which is the column you want to create Histogram
+    E.g. Shelf life or Thinkness
+5) Select “Bin Range”, the column you have created
+6) For output options, select “New Worksheet” and “Chart Output”
+7) The histogram will be created
+    The below histogram shows the bin range = 1
+The below histogram shows the bin range = 0.1
+
+Bimodal or Multimodal:
+The data has two or more distinct
+peaks. This almost always means
+you are measuring output from two
+(or more) different processes that
+have been combined.
+Positive Skew (Right-skewed):
+The peak is shifted towards the left
+(LCL), and the tail extends far out to
+the right (UCL). This suggests a
+natural boundary preventing values
+below the mean.
+Negative Skew (Left-skewed):
+The peak is shifted towards the right
+(UCL), and the tail extends out to the
+left (LCL). This suggests a natural
+boundary preventing values above
+the mean.
+Normal (Symmetrical):
+This is the ideal distribution. The
+data is centered between the limits,
+and the tails are far from the limits.
+Precise but Inaccurate: 
+The process has low variability (tight
+control/precise), but its center  (     ) is
+off-target (inaccurate).
+Accurate and Precise:
+The process is centered exactly on
+the target, and the variability
+(spread) is low.
+is shifted from 
+The Pareto Diagram is a special type of bar chart that helps you
+prioritize problems by arranging them in order of their frequency or
+cost.
+It states that 80% of the effects come from 20% of the causes.
+The Pareto Diagram is the tool used to graphically identify this
+"vital few" so you know where to focus your limited resources for
+the greatest impact.
+There are only a few problems that cause most of the trouble.
+Don't fix everything; fix the things that matter most.
+P a r e t o  D i a g r a m  ( t h e  8 0 / 2 0  r u l e )
+Type of Problem Frequency
+Equipment needed for setup is missing 124
+Internal and external setup tasks are not separated 87
+Setup routines are not standardized 315
+Extensive machine resetting and paper change are needed56
+Other 23
+Total 605
+First, the IE team collects data and tallies the Frequency (Number of Times)
+each specific type of problem occurs.
+1 Data Collection and Categorization
+2
+Type of Problem (Sorted) Frequency Percentage Cumulative
+Percentage
+Setup routines are not standardized 315 52.10% 52.10%
+Equipment needed for setup is missing 124 20.50% 72.60%
+Internal and external setup tasks are not separated 87 14.40% 87.00%
+Extensive machine resetting and paper change are needed56 9.20% 96.20%
+Other 23 3.80% 100%
+Total 605 100% -
+The key to creating a Pareto Diagram is sorting the categories from highest
+frequency to lowest frequency and calculating the Cumulative Percentage.
+Sorting and Calculation
+3
+ drawing the pareto chart
+Left Y-axis - Frequency
+Each bar represents a different type of problem.
+They are sorted in descending order from left to
+right, meaning the tallest bar on the left is the
+most frequent problem.
+The height of each bar corresponds to its
+frequency (number of times it occurred).
+Right Y-axis - Cumulative Percentage
+This line shows the cumulative percentage of
+problems. As you move from left to right, it adds
+up the percentage contribution of each problem.
+The first two problems account for roughly 72.6%
+of all setup time issues.
+An Industrial Engineer should focus 80% of their improvement effort on standardizing setup routines,as solving this one issue will eliminate over half of the total problem.
+E x c e l :  P a r e t o  D i a g r a m
+1) Creat “PivotTable” from Worksheet Defects 2) Drag “Product” to “Rows” box
+3) Drag “No. of Defects” to “Values” box
+4) Paste the data from Pivot Table
+5) Drag the data
+6) Go to “Insert”
+7) Select “Pareto” Result:
+Correlation
+Correlation is a statistical measure that describes the degree and
+direction of a linear relationship between two or more variables.
+As an Industrial Engineer, you must know how changing one factor
+(like machine speed) will affect another factor (like defect rate).
+Correlation is the first tool to answer this.
++
+-
+0
+If A increases, B increases If A increases, B decreases If A increases, B  doesn’t change
+?
+Global Warming Electricity Bill
+?
+Class attendance frequency Grade
+?
+Age of Husband of Women’s
+Getting Married
+Wife’s Longevity
+?
+Tempurature Robbery Rate
+?
+Money Happiness
+C o r r e l a t i o n
+1 Scatter Diagram 
+2 pearson’s Correlation coefficient
+
+1
+The scatter diagram is the visual and intuitive way to
+study the relationship between two variables.
+You plot one variable on the X-axis (the independent
+variable, or the cause) and the other variable on the
+Y-axis (the dependent variable, or the effect).
+By looking at the pattern of the points, you can
+determine the nature of the relationship:
+Scatter Diagram 
+Positive Correlation: Points trend upward (as X increases, Y increases).
+Negative Correlation: Points trend downward (as X increases, Y decreases).
+No Correlation: Points are scattered randomly (no linear relationship).
+Positive & Linear Negative & Linear Negative & Non-linear No Relationship
+Positive & Linear & Strong Negative & Linear & Weak
+1) Drag “Temperature” and “Production”
+2) Go to “Insert”
+3) Select “Scatter” Result:
+1) Drag “Temperature” and “Water”
+2) Go to “Insert”
+3) Select “Scatter”
+4) Right click
+5) Select “Add Trendline…”
+6) For “Trendline Options”, select “Linear”
+2
+The correlation coefficient (usually denoted by r) is the numerical measure that
+quantifies the strength and direction of the linear relationship seen in the scatter
+diagram.
+pearson’s Correlation Coefficient
+The value r always falls between -1.0 and +1.0
+Direction:
+r > 0: Positive Correlation 
+r < 0: Negative Correlation 
+Strength:
+r close to 1.0 or -1.0: Strong linear relationship
+r close to 0: Weak or No linear relationship.
+The table shows data of high jump (m) and long jump (m) of the 15 woman athletes
+
+
+L e t ’ s  P l a y  G a m e ! :  G u e s s i n g  C o r r e l a t i o n s
+http://istics.net/Correlations/
+1) Go to “Data”
+2) Select “ Data Analysis”
+3) Select “Correlation”
+3) Drag “Input Range”
+Result:
+3) Drag the correlation matrix 4) Go to “Home”
+5) Conditional Formatting 
+6) Color Scales
+7) More Rules…
+8) For the “Format Style”, select “3-Color Scale“
+9) For the “Type”, select “Number”
+10) Input the number and choose the color you prefer
+Result:
+C o r r e l a t i o n  ≠  C a u s a t i o n
+
+Regression analysis
+Regression analysis is a powerful statistical technique used to model
+the relationship between a dependent variable and one or more
+independent variables.
+Objectives:
+To study the functional form of the relationship: To find the equation
+(the line, curve, or function) that best describes how the variables relate.
+To use the function for estimation or prediction: To use that equation
+to predict the value of the dependent variable based on a known value of
+the independent variable.
+T h e  V a r i a b l e s  i n  R e g r e s s i o n  a n a l y s i s
+1 Independent Variable: x
+2 Dependent Variable: Y
+Independent
+Variable: X
+Dependent
+Variable: Y
+Also called the Regresser or Predictor.
+This is the variable you believe causes or explains the change in the other variable.
+Also called the Response Variable.
+This is the variable you are trying to predict or explain.
+= Predicted Value of the Dependent Variable
+= Value of the Independent Variable
+= Y-Intercept (The point where the regression line crosses the Y-axis 
+    i.e., the predicted value of      when X = 0)
+= Slope or Regression Coefficient (The rate of change (increase or decrease)
+    in     when  X  increases by one unit)
+S i m p l e  L i n e a r  R e g r e s s i o n  a n a l y s i s
+X
+a
+b
+S t e p s  i n  R e g r e s s i o n  A n a l y s i s
+Regression Analysis is a process that moves from simple visualization to complex prediction
+and, finally, to validation.
+1. Create a
+Scatter Diagram
+2. Calculate the
+Correlation
+Coefficient
+3. Perform
+Regression
+Analysis
+4. Check Model Fit
+Using      
+5. Check
+Underlying
+Assumptions
+
+1) Go to “Data”
+2) Select “ Data Analysis”
+3) Select “Regression
+
+4) For “Input Y Range”, drag the “data of Water”
+5) For “Input X Range”, drag the “data of Temperature”
+6) Select label
+7) Select all “Residuals” 
+8) Select “Normal Probability Plots”
+Result:
+regression analysis: temperature and water
+Correlation coefficient
+If the R-square is very low (< 0.80), this means
+the changes in temperature (X) can explain 
+the changes in Water (Y) only 8.16%
+If Significance F > 0.05, this means
+there is no relationship between
+temperature and water
+Result:
+If Significant F (p-value) < 0.05 this means there is relationship between X and Y
+The Coefficient of Determination, denoted as       , is the primary
+metric used to evaluate the goodness of fit of your regression
+model. It tells you how well your independent variable (X)
+explains the variation in your dependent variable (Y).
+= Sum of Squares due to Regression (The variation in Y
+   that is explained by the regression model)
+= Sum of Squares due to Error (The variation in Y that is
+   unexplained by the regression model)
+= Total Sum of Squares (The total variation in the
+   dependent variable Y)
+C o e f f i c i e n t  o f  D e t e r m i n a t i o n  
+
+      indicates the percentage (%) of the variation in the Y that is
+accounted for by the X in the equation.
+You should aim for an       value of at least 0.80 (80%)
+In the "Regression Statistics", R square is 0.081657
+This means only about 8.17% of the total variation in the Y
+(water) is explained by the X (temperature).
+This is a very poor model fit.
+A high      ensures that when you use the regression equation,
+you can be confident that the change in the input (X) will
+reliably result in the predicted change in the output (Y).
+
+regression analysis: production and water
+From the
+This means  “If the production increases 1 units, the use of water will increase 0.079 units”
+i f  t h e r e  a r e  m o r e  t h a n  1  x
+For “Input X Range”, drag the “data of Temperature, Production, Days, Person, and Shift”
+R-squared = 0.767 (76.79%)
+If Significant F (p-value) < 0.05 this means there is relationship between X and Y
+p-value of each value (Intercept,
+Temperature, Production, Days,
+Person, and Shift) is less than 0.05.
+This means there is relationship
+
+After you generate the regression equation                      , you must validate it to ensure the results are
+trustworthy. This process involves examining the Residuals
+v a l i d a t i o n  s t e p
+A Residual is the difference between the Observed (Actual)
+Value and the Predicted Value from your regression equation.
+It represents the prediction error for each data point.
+The slide shows that for Observation 1, the Actual Water
+Value (3067) minus the Predicted Water Value (2840.865831)
+equals the Residual (226.134168).
+This is a fundamental assumption of linear regression. Your prediction errors (the residuals) should be
+random and follow a normal distribution.
+As shown in the image, if you calculate the average of the
+Residuals column using the formula
+the value should be very close to zero
+A mean residual close to zero confirms that your model is
+not over-predicting or under-predicting the actual values.
+The errors are balanced.
+=AVERAGE(C25:C41)
+Assumption Check: Residuals are Normally Distributed with a Mean of “0”
+The X-axis is the value of the Independent Variable
+(Production).
+The Y-axis is the value of the Residuals (the
+prediction error).
+The horizontal line at Y = 0 represents a perfect
+prediction (residual is zero).
+This step involves visually checking the Residual Plot to confirm that the prediction error (the residual)
+is consistent across all levels of the independent variable.
+Assumption Check: Check for Constant Variance
+From the graph, the Residuals are scattered both above and below zero, but a pattern is still present
+(resembling a megaphone or cone shape). This pattern indicates that the regression equation may not
+be appropriate for making predictions.
+Notice the points near the origin (X=0) are tight, but as X
+(Production) increases, the residuals spread out
+significantly.
+This means the model's prediction error is small when
+Production is low, but the error becomes very large and
+unreliable when Production is high.
+
+1) Create “Scatter diagram”
+2) Right click
+3) Select “Add Trendline…”
+4) For “Trendline Options”, select “Linear”
+5) Select “Display Equation on Chart” and
+“Display R-squared value on chart”
+thank you!
+DATA ANALYSIS IS KEY TO BUSINESS
+GROWTH AND SUCCESS!
+Industrial data analysis #3
+Data Visualizationand Storytellingwith data
+Instructor Date
+Nattida Tachaboon, Ph.D. 1 December 2025
+Data visualisation: Definition 🎨
+Data Visualization is the process of taking data obtained from various
+sources, analyzing and processing it, and then presenting it in a visual format
+that can be easily seen and understood by the human eye.
+This includes a variety of media used to communicate insights:
+Charts and Graphs
+Images and Infographics
+Maps and Tables
+Trend Graphs
+Videos
+Dashboards
+ Data visualisation :  Key Purpose and Goals 🎯
+The main purpose of Data Visualization is to present complex data in an
+easy-to-understand way.
+Immediate Understanding: To ensure the reader can immediately grasp
+what the visual is trying to communicate.
+Highlight Key Points: To pinpoint the most important part of the content
+and clearly show the key Insights and Comparisons.
+Facilitate Observation: To make it easier to notice interesting points in
+the data, such as outliers, trends, or critical relationships.
+B e n e f i t s  o f  V i s u a l  D a t a  P r e s e n t a t i o n
+Enhanced Clarity &Understanding
+Data visualization is not just about making things look pretty; it's a strategic tool
+for efficiency, insight, and decision-making.
+Easier to Understand Data
+Saves Time in Interpretation
+and Decision-Making
+Deeper Insights &Discovery
+Clearer Insights
+Highlights Comparisons
+Reveals Trends and
+Relationships
+Focus & Engagement
+Identifies Interesting Data
+Points
+Increases Data Engagement
+E x a m p l e  o f  D a t a  V i s u a l  D a t a  P r e s e n t a t i o n
+E x a m p l e  o f  D a t a  V i s u a l  D a t a  P r e s e n t a t i o n
+example1: what did you think when you see this table?
+example1: how about this visualization?
+example2: what did you think when you see this table?
+example2: how about this visualization?
+example3: what did you think of this 2 charts?
+Both charts show the same data: monthly "Ticket Volume Received" and "Ticket Volume Processed".
+It uses a single dataset presented in two different ways to show the power of the line chart over the bar chart for
+time-series data.
+example3: key takeaway
+Time-Series Data (Trends): When your goal is to show how a metric changes over time (a trend), it’s better
+choose a Line Chart. It excels at revealing patterns, volatility, and momentum.
+Category Data (Comparison): Bar charts are better for comparing the absolute values of discrete categories
+(e.g., comparing the total tickets processed by Machine A vs. Machine B).
+Visualization Saves Time: The line chart requires virtually zero effort to answer the question, "Is our system
+keeping up with demand?" This fast, accurate visual communication is the core reason why data visualization
+is indispensable in engineering and business reporting.
+example4: what did you think of this 2 charts?
+Both charts show the same data: how student opinions shifted from “Before the Course” to “After the Course”.
+It uses a single dataset presented in two different ways to show the power of the bar chart over the pie chart for
+change over time.
+example4: key takeaway
+In the example: It is difficult to quickly tell exactly how much the "Excited" slice grew from the first chart to the
+second
+The human eye is very poor at comparing the areas or angles of slices in two different pie charts,
+especially when the slices are similar in size.
+So, the Pie chart is better to show Composition, how the parts relate to the whole, or the distribution of
+a single category.
+In the example: The bar chart instantly and accurately shows the impact of the course. e.g. You can see the
+light blue bar for "Excited" is nearly twice the height of the dark blue bar.
+The human eye is excellent at comparing the lengths of bars that start from the same baseline (zero).
+So, the Bar chart is better to show Comparison, comparing the magnitude of different categories against
+each other.
+example5: what did you think of this 2 charts?
+Both charts display the same data: the number of Households Served in two different counties (County 1 and County 2)
+from September to December.
+example5: key takeaway
+Use the Bar Chart 
+For Comparison of Absolute Values (What is the highest value in a specific month?)
+e.g., "In September, County 2 served more households."
+Use the Line Chart
+For Tracking Change, Relationship, or Trend Over Time (Is the gap shrinking?)
+The connected lines emphasize the rate of change and the relationship (or difference) between the two
+counties across the entire period. This makes the conclusion ("the gap had shrunk") immediately
+apparent without reading any numbers.
+When measuring progress or system behavior over a period, Line Charts are superior because they
+highlight the time series trend and the dynamic relationship between variables.
+Visualizing = Storytelling
+Think of data visualization as the bridge
+between your complex engineering analysis and
+the business decision-maker. 
+
+Step 1:
+Understand the
+Context
+Step 2:
+ Choose Effective
+Presentation
+Methods
+Step 3:
+ Dashboard
+Design
+3 steps for story telling
+1. WHO is the Audience?
+Question: Who will be consuming this visualization or
+dashboard?
+Purpose: To determine the level of detail and technical
+language required.
+Senior Executives: Need simple, high-level KPIs (Key
+Performance Indicators) and the final financial impact. (Less
+detail, more summary.)
+Production Engineers: Need detailed, real-time metrics
+(like machine temperature, cycle time variability) to
+troubleshoot the process. (High detail, technical language.)
+S t e p 1 :  U n d e r s t a n d  t h e  C o n t e x t
+2. WHAT is the Objective?
+Question: What is the single most important message?
+Purpose: To ensure your visual directly addresses the
+business problem.
+Example: Is the objective to reduce the 15% defect rate, or
+to increase the 95% on-time delivery rate?
+The visual must be designed to make the necessary action
+unavoidable.
+S t e p 1 :  U n d e r s t a n d  t h e  C o n t e x t
+3. WHY Should They Care?
+Question: What is the cost, risk, or benefit associated
+with the data?
+Purpose: To establish urgency and relevance. Always
+connect the data to the bottom line.
+Instead of: "The machine is running at 10 RPM above the
+spec."
+Say: "Running the machine 10 RPM above spec increases
+our material waste cost by 50,000$ per quarter." (This
+makes the technical finding relevant to the business.)
+S t e p 1 :  U n d e r s t a n d  t h e  C o n t e x t
+Based on this chart, 
+what price of the product 
+shall our company sell?
+WhoWhatWhy
+S t e p 1 :  U n d e r s t a n d  t h e  C o n t e x t
+S t e p 1 :  U n d e r s t a n d  t h e  C o n t e x t
+C o n t e x t  U n d e r s t a n d i n g  i n  a c t i o n  ! !
+In group of 5-6 people, choose one of the following “WHO”
+The Family Chef
+The IE Department Director
+The Apartment Roommate
+The Local Coffee Shop Barista
+The Yoga Teacher
+The Aunty Next Door
+
+C o n t e x t  U n d e r s t a n d i n g  i n  a c t i o n  ! !
+N o w ,  c h o o s e  o n e  o f  t h e  f o l l o w i n g  “ W H A T ”
+E n e r g y  C o n s u m p t i o n  I n c r e a s e d !
+M y  G r a d e  L a s t  S e m e s t e r  D e c r e a s e d !
+H u n g r y  B u t  W a i t i n g  T o o  L o n g !
+W a n t  t h e  S u m m e r !
+T h e  C o f f e e  T a s t e s  B a d  T o d a y !
+I  C a n ' t  F i n d  M y  K e y s !
+
+C o n t e x t  U n d e r s t a n d i n g  i n  a c t i o n  ! !
+N o w ,  T h i n k  o f  “ W H Y ”  s h o u l d  t h e  “ W H O ”  c a r e  a b o u t  t h e  “ W H A T ” ?
+A n d  “ H O W ”  w i l l  y o u  t e l l  “ W H O ”  t h e  “ W H A T ”
+1. We Don't Process Information Sequentially
+Principle: The brain does not systematically scan a page from top to bottom, left to
+right, like reading a book. It jumps around, looking for immediate points of interest.
+Action: Never bury your most important insight. 
+Example: If your conclusion is that "Machine 3 has a critical temperature issue," the
+supporting chart should be front and center, not hidden at the bottom of the slide.
+S t e p 2 :  C h o o s e  E f f e c t i v e  P r e s e n t a t i o n  M e t h o d s
+2. We Look at What Catches Our Attention First
+Principle: The brain uses pre-attentive attributes (things it processes before
+conscious thought) to filter information. These include color, size, shape, and
+position.
+Action: Use these attributes strategically to guide the audience's eye.
+Color: Highlight only the single critical data point in a contrasting color (e.g.,
+make all bars gray, but the one you want to focus on red).
+Size: Make a critical metric (like the USD cost of waste) larger than the less
+important supporting data.
+Position: Place the most vital KPI in the top-left corner of a dashboard.
+S t e p 2 :  C h o o s e  E f f e c t i v e  P r e s e n t a t i o n  M e t h o d s
+3. We Can Only Focus on a Few Things at Once
+Principle: Humans have a limited working memory and a finite capacity for
+simultaneous comparison. Overloading a visualization leads to analysis paralysis.
+Action: Simplify, Simplify, Simplify.
+Avoid visual clutter: Remove unnecessary grid lines, borders, and excessive
+decimals.
+Minimize the number of data points on a single chart: If you have 15 metrics,
+use a dashboard to spread them out, or use a Pareto Chart to focus on the vital
+few.
+S t e p 2 :  C h o o s e  E f f e c t i v e  P r e s e n t a t i o n  M e t h o d s
+
+4. We Seek Meaning and Try to Make Connections
+Principle: The brain naturally seeks patterns and tries to connect visual elements to
+form a meaningful story.
+Action: 
+Provide a clear title and annotation: Tell the audience what they are looking
+at and what it means (e.g., "Defect Rate Spiked Here Due to Machine
+Maintenance").
+Use consistent formatting: Keep the same colors and chart types for similar
+data across different visuals to reinforce the connection in the viewer's mind.
+S t e p 2 :  C h o o s e  E f f e c t i v e  P r e s e n t a t i o n  M e t h o d s
+
+W h a t  d o  y o u  s e e  f r o m  t h i s  C h a r t ?
+S t e p 3 :  d a s h b o a r d  d e s i g n
+f i r s t  a s k  y o u r s e l f :  " W h a t  a m  I  t r y i n g  t o  s h o w ? ”
+1.Inform
+Goal: To communicate a single, specific, and important number quickly and clearly.
+Best Visuals: Large Number Display (KPI Card)
+2.Compare
+Goal: To show the magnitude difference between separate items, groups, or categories.
+Best Visuals: Bar Chart (most versatile), Column Chart, Pareto Chart (for prioritized comparison),
+Waterfall Chart, Pie Chart (for few categories), Treemap
+3.Change
+Goal: To show how a metric evolves, trends, or fluctuates across a continuous time period.
+Best Visuals: Line Chart (ideal for continuous data like time), Area Chart, Slopegraph
+4.Relationships
+Goal: To show if and how two or more variables influence or relate to each other.
+Best Visuals: Scatter Plot, Table, Heatmap, Bubble Chart
+5.Organize
+Goal: To show how parts relate to a whole (composition) or how items are categorized.
+Best Visuals: P
+1
+I N F O R M
+Inform is the presentation of a single, critical data point that requires no supporting information
+for its understanding.
+2 0
+The number of delayed deliveries
+Time of Delayed Deliveries in 2022
+which Decreased from 41 Times in 2021
+1
+I N F O R M
+2
+c o m p a r e
+Vertical Bar Chart (Column Chart)Horizontal Bar Chart
+Comparing values across time or when the number of
+categories is small.
+Categories are on the X-axis (horizontal). Values are on
+the Y-axis (vertical).
+Emphasizes magnitude (how high the bar is).
+When the categories represent time increments (days,
+months, quarters). Time naturally flows from left to
+right, making the vertical format intuitive for trends.
+Comparing values across many categories or when
+category names are long.
+Categories are on the Y-axis (vertical). Values are on
+the X-axis (horizontal).
+When the main point is the order from largest to
+smallest (or vice versa), the horizontal layout makes
+scanning the list and comparing lengths easier.
+
+2
+To show the magnitude difference between separate items, groups, or categories.
+Bar Chart Stacked Bar Chart
+To rank and compare the absolute values of different
+categories.
+Bars are drawn horizontally from the Y-axis. The
+length represents the value.
+To show how a total is divided into its subcomponents,
+and to compare those totals across categories.
+Bars are segmented, with different colors representing
+subcomponents that sum up to the total bar length.
+c o m p a r e
+Stacked Horizontal Bar Chart
+The stacked horizontal bar chart can sometimes be used for visualizing
+survey data with Likert scale (Agree & Disagree)
+Totally AgreeAgreeDisagreesosoTotally Disagree       
+2
+c o m p a r e
+Stacked Vertical Bar Chart
+The stacked vertical bar chart can sometimes be used for
+visualizing percentage
+2
+c o m p a r e
+2
+c o m p a r e
+🌊  Waterfall Chart
+The Waterfall Chart is a data visualization tool used to
+understand how a starting value (e.g., inventory, cost, or
+headcount) is incrementally affected by a series of
+positive and negative intermediate values, leading to a
+final value.
+Key Characteristics:
+1.Explains Change Over Time: It visually bridges the
+gap between a Beginning Point and an Ending Point
+by displaying the contributions of various factors.
+2.Stacked Bar Origin: It can be thought of as taking
+the segments of a Stacked Bar Chart and separating
+them to show the flow of additions and deductions.
+3.Shows Flow: It clearly marks the starting point,
+increases, decreases, and the ending point
+2
+c o m p a r e
+2
+c o m p a r e
+🍕  Pie Chart
+A Pie Chart is a circular statistical graphic divided into slices to
+illustrate numerical proportion. In a pie chart, the arc length of
+each slice (and consequently its area and central angle) is
+proportional to the quantity it represents.
+Key Characteristics:
+1.Focus: To show the composition of a single total (how the
+whole is distributed among its various parts).
+2.Total: The entire circle (the "pie") represents 100% of the
+data set.
+3.Slices: Each slice represents a category's percentage
+contribution to that total.
+4.Too Many Slices (Not recommend): If you have more than
+5 to 7 categories, the slices become too thin to compare or
+label effectively.
+2
+c o m p a r e
+🌳  Treemap
+A Treemap is a visualization that displays hierarchical data (data
+organized into nested groups, like a tree structure) using a set of
+nested rectangles.
+Key Characteristics:
+1.Composition and Hierarchy: The main purpose is to show
+how the whole is composed of parts (like a Pie Chart), but it
+also shows the hierarchy or levels within that composition.
+2.Size = Value: The area of each rectangle is proportional to its
+value. Larger rectangles represent larger values (e.g., higher
+cost, more defects).
+3.Nesting = Structure: The rectangles can be nested inside one
+another to show the different levels of the hierarchy.
+2
+c o m p a r e
+3
+c h a n g e
+Line Chart
+The trend and continuity of a variable over a continuous period of time.
+Key Characteristics: The line connects the dots in sequence, emphasizing the momentum and rate
+of change (the slope of the line segment) between consecutive time points.
+When to Use: When the X-axis must represent time (days, months, years) and you need to track how
+a metric changes over that period.
+The net magnitude and direction of change for several categories
+between two distinct points in time (or two conditions).
+Key Characteristics:
+It simplifies the Line Chart by only showing the start and end
+points and connecting them with a line. 
+The steepness and direction of the line (the slope) immediately
+tells the audience which category changed the most and
+whether the change was positive or negative.
+It is to highlight the rate of change for multiple items
+simultaneously (When you only care about the net result and
+not the fluctuations between the start and end points.)
+Slopegraph
+E m p l o y e e  S a t i s f a c t i o n
+F r i e n d
+O r g a n i z a t i o n a l  C u l t u r e
+W o r k  E n v i r o n m e n t
+M a n a g e r  ( B o s s )
+C a r e e r  P a t h
+R e w a r d s
+O w n  P e r f o r m a n c e
+3
+c h a n g e
+3
+An Area Chart displays quantitative data graphically, often across
+time. It is based on the Line Chart, but the area between the line
+and the baseline (usually the X-axis) is filled with color or a pattern.
+Key Characteristics:
+To show the cumulative total or the volume of a single metric
+across a period.
+The filled area emphasizes the amount of accumulation or the
+total quantity involved over time, not just the rate of change.
+⛰  Area Chart
+c h a n g e
+4
+r e l a t i o n s h i p s
+Scatter Plot
+The relationship (correlation) between two numerical variables.
+Key Characteristics: Each point represents a single
+observation where both the X and Y variables were
+recorded. It tells you if the variables move together (positive
+correlation), move opposite (negative correlation), or have
+no linear connection.
+When to Use: When you are performing Correlation or
+Regression Analysis (the steps you previously covered) and
+you are not dealing with time.
+C o m p a r i s o n  o f  c h a n g e  &  R e l a t i o n s h i p  C h a r t s
+Line Chart Scatter Plot
+Trend over Time: To show the rate of
+change of one or more variables across
+a continuous time series.
+X-axis = Time; Y-axis = Value.
+Relationship/Correlation: To
+investigate the linear relationship
+between two numerical variables.
+X-axis = Variable 1; Y-axis = Variable 2
+(No time element).
+E m p l o y e e  S a t i s f a c t i o n
+F r i e n d
+O r g a n i z a t i o n a l  C u l t u r e
+W o r k  E n v i r o n m e n t
+M a n a g e r  ( B o s s )
+C a r e e r  P a t h
+R e w a r d s
+O w n  P e r f o r m a n c e
+Slopegraph
+Rate of Change/Comparison: To show
+the net change and ranking of multiple
+categories between two points in time.
+X-axis = Two time periods (e.g., Start vs.
+End).
+HeatmapTable
+Pattern and Comparison: To allow quick visual
+identification of patterns, outliers, and extremes.
+Organized in rows and columns, with values
+replaced by color intensity.
+Speed: Reveals high/low values and trends
+instantly without reading numbers.
+Precision and Detail: To allow precise lookup
+of individual data points.
+Organized numerically and textually in rows
+and columns.
+Accuracy: Provides the exact value
+4
+r e l a t i o n s h i p s
+4
+r e l a t i o n s h i p s
+4
+r e l a t i o n s h i p s
+🫧  Bubble Chart
+A Bubble Chart plots data points along an X and Y axis, but
+replaces the simple dot with a circle (or bubble) whose size
+corresponds to a third dimension of data.
+Key Characteristics: 
+Axis 1 (X-axis): Represents the first numerical variable.
+Axis 2 (Y-axis): Represents the second numerical variable.
+Bubble Size: Represents the third numerical variable
+(Magnitude or Volume).
+Bubble Color (Optional): Can represent a fourth,
+categorical variable (e.g., region, machine type, or product
+family).
+4
+r e l a t i o n s h i p s
+4
+r e l a t i o n s h i p s
+📊  Histogram
+A Histogram is a bar chart that displays the frequency distribution of a numerical
+dataset. Unlike a regular bar chart where the bars represent separate categories,
+the bars in a Histogram represent bins (intervals or classes) of continuous data.
+Key Characteristics: 
+Binning: The entire range of the data (e.g., all cycle times from 10 seconds to
+60 seconds) is divided into equal-sized consecutive intervals (the bins).
+Counting Frequency: The height of each bar shows the frequency (or count)
+of data points that fall into that specific interval or bin.
+Center (Central Tendency): Where the distribution peaks (the mode or most
+frequent values).
+Spread (Dispersion): How wide the distribution is (related to the range and
+standard deviation).
+Shape (Distribution): Whether the data is symmetrical (like a normal
+distribution), skewed (leaning left or right), or has multiple modes (bimodal).
+4
+r e l a t i o n s h i p s
+📊  Multi-series Chart 
+A Multi-Series Chart is any chart designed to display and
+compare two or more related data series simultaneously.
+Key Characteristics: 
+To show data series that have different scales or data
+types but are related.
+It uses two different Y-axes (a primary axis and a
+secondary axis) and typically combines a Bar Chart with a
+Line Chart.
+5
+o r g a n i z e
+🗺  Flow Chart
+A Flow Chart is a visual representation of a process, system, or
+computer algorithm. In Industrial Engineering, it is one of the most
+fundamental tools for process analysis, improvement, and
+documentation.
+Key Characteristics: 
+To show the steps of a process in sequential order and illustrate
+the decision points that lead to different outcomes.
+Flow charts transform a sequence of abstract actions (like
+"Receive order," "Check inventory," "Ship product") into a tangible
+map that can be easily understood and analyzed by anyone.
+R e c e i v e  O r d e r
+C h e c k  I n v e n t o r y
+S h i p  P r o d u c t
+
+thank you!
+DATA ANALYSIS IS KEY TO BUSINESS
+GROWTH AND SUCCESS!
+Industrial data analysis #4
+Optimization Basicsfor Data Analysts
+Instructor Date
+Nattida Tachaboon, Ph.D. 15 December 2025
+Defining the Optimization Problem
+Optimization is the process of finding the best possible solution from all
+feasible solutions. In a business context, this usually means maximizing
+profits or minimizing costs/waste.
+The Three Core Components:
+Objective Function: The single goal you are trying to ...
+Maximize profit
+Minimize cost
+Decision Variables: Variables that decision-makers will decide the values of in
+order to achieve the best outcome.
+Constraints: The limitations, boundaries, or rules that restrict your decisions.
+O p t i m i z a t i o n  S c e n a r i o s
+Product Mix
+Objective: Maximize profit
+Decision Variables: Number of units
+of each product type to manufacture.
+Constraints: Availability of raw
+materials, machine hours, and labor
+capacity.
+Staff Scheduling Logistics/Sourcing
+Objective: Minimize cost & Customer
+Service Efficiency
+Decision Variables: The shift schedule
+for each employee (e.g., when they
+start/end work).
+Constraints: Labor laws (max hours),
+employee preferences, and minimum
+staffing required per hour.
+Objective: Minimize cost 
+Decision Variables: Which
+manufacturing plant(s) to use, and
+the quantity of goods shipped from
+each plant to the customer.
+Constraints: Plant capacity limits,
+customer demand, and transport
+limits.
+💻  E x c e l  S o l v e r :  A n  O p t i m i z a t i o n  T o o l
+Excel Solver is an Add-in in MS Excel that helps find the best solution (the optimum)
+and solve mathematical and engineering problems by changing specific Inputs
+(Decision Variables) subject to defined Constraints (Limitations).
+
+Add ‘Solver’ to the Toolbar (Option1)
+1.File
+2.Options
+3.Add-Ins
+4.Excel Add-ins
+5.Go
+6.Solver Add-In
+7.OK
+Add ‘Solver’ to the Toolbar (Option2)
+1.Tools
+2.Excel Add-ins
+3.Solver Add-In
+4.OK
+‘Solver’ will appear at the right corner of the ‘Data’ Menu Bar
+Using the Excel Solver to Solve the Model 
+Identify the cells of interest that can be varied, called “Changing Cells”.
+Identify the cell that contains your objective function as the “Target Cell”. 
+Identify our constraints and tell the Solver to solve the problem.
+⚙  Excel Solver Engines
+The choice of solver engine depends entirely
+on the relationship (functionality) between
+Input (Changing Cells) and Target Cell
+(Objective) or Constraints.
+Simplex LP Engine (Linear Programming)
+GRG Nonlinear Engine (Generalized
+Reduced Gradient)
+Evolutionary Solver Engine
+⚙  Excel Solver Engines
+Simplex LP Engine (Linear Programming)
+The relationship between Input and Output, Input and Constraints are all continuous straight lines.
+When to Use: Use this when your entire model is Linear.
+GRG Nonlinear Engine (Generalized Reduced Gradient)
+The GRG Nonlinear engine is used to solve nonlinear optimization problems where the Target Cell
+and/or some of the constraints are not linear, and are calculated using general mathematical operations.
+When to Use: Use this when the relationships are Continuous but Non-linear.
+This includes functions like powers      , logarithms (ln(x)), or trigonometric functions (sin(x)). The model is
+smooth, but not a straight line.
+Evolutionary Solver Engine
+At least one of the relationships between Input and Output is not continuous, such as using IF,
+VLOOKUP, INDEX (functions). This causes the result or Constraint to "jump" when calculated from the
+Variable. This last method results in a Good Solution, which is only better than the initial value entered,
+and often not even locally optimal.
+When to Use: Use this for Non-Smooth (Discontinuous) or Non-Convex problems.
+
+1 Optimal Product Mix
+The WYNDOR GLASS CO. produces high-quality glass products, including glass doors and windows. 
+It has three plants:
+Aluminum frames and hardware are made in Plant 1.
+Wood frames are made in Plant 2.
+Glass is produced in Plant 3.
+All products are assembled in Plant 3.
+There are 2 products:
+Product 1: A glass door with aluminum framing which requires production capacity in Plants 1 and 3.
+Product 2: A double-hung wood-framed window which needs only Plants 2 and 3. 
+EXAMPLE 1
+Plant
+Production Time per Batch, Hours Production Time Available
+per Week, HoursProduct 1 Product 2
+1 1 0 4
+2 0 2 12
+3 3 2 18
+Profit per Batch $3,000 $5,000
+Determine what the production rates should be for the two products to maximize their total profit.
+
+The spreadsheet layout includes all these components.
+The parameters for the functional constraints are in rows 5, 6, and 7.
+The coefficients for the objective function are in row 8.
+The values of the decision variables are in cells C9 and D9.
+The value of the objective function is in cell E8. 
+Changing Cells
+(Decision Variables)
+Target Cell
+(Objective Value)
+The value of the objective function is entered in cell E8.
+Target Cell
+(Objective Value)
+=(C8*C9)+(D8*D9)
+The functional constraints are entered in cell E5, E6, and E7.
+E5: =(C5*C9)+(D5*D9)
+E6: =(C6*C9)+(D6*D9)
+E7: =(C7*C9)+(D7*D9)
+Constraints
+The Solver can be started by choosing “Solver” in the Tools menu.
+The “Target Cell” is the cell containing the value of the objective function.
+The “Changing Cells” are the cells containing the values of the decision variables.
+The objective function is needed to be indicated (to be maximized). 
+Target Cell
+(Objective Value)
+Changing Cells
+(Decision Variables)
+The Add Constraint dialogue box specifying that cells E5, E6, and E7 are required to be less than or equal
+to cells G5, G6, and G7, respectively. 
+The Solver dialogue box now summarizes the complete model in terms of the spreadsheet.
+Constaints
+The Solver Options dialogue box for checking the Assume Linear Model and Assume Non-Negative
+options to indicate that we are dealing with a linear programming model with nonnegativity constraints
+that needs to be solved by the simplex method. 
+The Solver Results dialogue box indicates that an optimal solution has been found. 
+Typically, it will indicate that it has found an optimal solution. If the model has no feasible solutions or
+no optimal solution, the dialogue box will indicate that instead by stating that “Solver could not find a
+feasible solution” or that “the Set Cell values do not converge.” 
+After solving the model, the Solver replaces the original value of the decision variables in the
+spreadsheet with the optimal values. The spreadsheet also indicates the value of the objective
+function, as well as the amount of each resource that is being used. 
+Total ProfitNumber of
+Product    
+Number of
+Product    
+Resource Product Resource Available per dayBowl Mug
+Labor (hr/unit) 1 2 40
+Clay (lb/unit) 4 3 120
+Revenue ($/unit) 40 50
+The HIGHLANDS CRAFT STORE is a small craft operation that employs local artisans to produce
+clay bowls and mugs. The two primary resources used by the company are special pottery clay
+and skilled labor. There are 40 hours of labor and 120 pounds of clay available each day. Given
+these limited resources, the company wants to know how many bowls and mugs to produce each
+day to maximize profit. 
+EXERCISE 1
+
+After solving ...
+A company wants to know how many units of each product type must be produced to
+maximize profit under the following conditions:
+Constraint 1 (Resources): Production must not use more than the available resources
+(4,500 hours and 1,600 kg of raw material).
+Constraint 2 (Demand): The demand for each product type is limited, and production
+should not exceed customer demand.
+EXERCISE 2
+Type of Product 1 2 3 4 5 6
+Hour needed per unit 6 5 4 3 2.5 1.5
+Raw material needed per
+unit (kg) 3.2 2.6 1.5 0.8 0.7 0.3
+Sale per unit $12.50 $11.00 $9.00 $7.00 $6.00 $3.00
+Cost per unit $6.50 $5.70 $3.60 $2.80 $2.20 $1.20
+Customer demand 960 928 1041 977 1084 1055
+Target cellMaximized profit
+Changing cellsThe number of each type of product
+ConstraintsResource 1: Hours must be <= 4500 hr.Resource 2: Raw Material must be <= 1600Demand Limit: Production Quantity for each product must be less than or equal to its required demand.Non-Negativity: Production quantities cannot be negative numbers.
+Total Profit: =SUMPRODUCT(B2:G2,B10:G10)
+Hour used: =SUMPRODUCT(B2:G2,B5:G5)
+Raw material used: =SUMPRODUCT(B2:G2,B6:G6)
+
+
+After solving, ...
+
+2
+A bank operates a check-cashing service every day. The required number of employees varies daily,
+as shown in the table. Each employee must work 5 consecutive days only, as required by law.
+The goal is to MINIMIZE the total number of employees the bank uses while ensuring the check-
+cashing operation meets the required staff levels.
+Monday Tuesday WednesdayThursday Friday Saturday Sunday
+Number of Staffs
+Needed 17 13 15 17 9 9 12
+Workforce schedule
+EXAMPLE 2
+Staffs used: =SUMPRODUCT($A$3:$A$9,C3:C9)
+Total staffs used: =SUM(A3:A9)
+
+After solving, ...
+UNION AIRWAYS is adding more flights to and from its hub airport, and so it needs to hire additional
+customer service agents. Therefore, an OR team is studying how to schedule the agents to provide
+satisfactory service with the smallest personnel cost. 
+Based on the new schedule of flights, an analysis has been made of the minimumnumber of
+customer service agents that need to be on duty at different times of the day.
+Because some shifts are less desirable than others, the wages specified in the contract differ by
+shift, shown in the bottom row.
+The problem is to determine how many agents should be assigned to the respective shifts each day to
+minimize the total cost for agents.
+EXERCISE 3
+Time Period Shift1 Shift2 Shift3 Shift4 Shift5 Minimum Number of
+Agents Needed
+06:00 – 08:00 x 48
+08:00 – 10:00 x x 79
+10:00 – 12:00 x x 65
+12:00 – 14:00 x x x 87
+14:00 – 16:00 x x 64
+16:00 – 18:00 x x 73
+18:00 – 20:00 x x 82
+20:00 – 22:00 x 43
+22:00 – Midnight x x 52
+Midnight – 06:00 x 15
+Daily Cost per Agent $170 $160 $175 $180 $195
+
+After solving, ...
+3 Transportation
+EXAMPLE 3
+Potatoes are grown and harvested on farms in the Midwest and
+then shipped to distribution centers in Kansas City, Omaha, and
+Des Moines where they are cleaned and sorted. These
+distribution centers supply three manufacturing plants operated
+by the Frodo-Lane Foods Company, located in Chicago, St. Louis,
+and Cincinnati, where they make potato chips. Potatoes are
+shipped to the manufacturing plants by railroad or truck. Each
+distribution center is able to supply the tons of potatoes to the
+plants on a monthly basis, shown in Table1.
+Each plant demands the tons of potatoes per month shown in
+Table 2.
+Table 1
+Table 2
+The cost of transporting 1 ton of potatoes from each
+distribution center (source) to each plant (destination)
+differs according to the distance and method of
+transport. These costs are shown in Table 3. For
+example, the cost of shipping 1 ton of potatoes from
+the distribution center at Omaha to the plant at
+Chicago is $7.
+The problem is to determine how many tons of
+potatoes to transport from each distribution center to
+each plant on a monthly basis to minimize the total
+cost of transportation. A diagram of the different
+transportation routes with supply, demand, and cost
+figures is given in Figure 1.
+Table 3
+Figure 1
+
+
+The total transportation cost is embedded in cell C10.
+Formulas must also be developed for the supply and demand rim requirements.
+
+The “target” cell containing total cost is C10, and it is set
+equal to “min” since our objective is to minimize cost.
+The “variables” in our problem representing individual
+shipments from each distributor to each plant are cells C5
+to E7 inclusive.
+The constraints mathematically specify that the amount
+shipped equals the amount available or demanded. For
+example, “C9=C8” means that the sum of all shipments to
+Chicago from all three distributors, which is embedded in
+C9, equals the demand contained in C8.
+After solving, ...
+We will expand our potato shipping example to
+demonstrate the formulation of a transshipment model.
+Potatoes are harvested at farms in Nebraska and
+Colorado before being shipped to the three distribution
+centers in Kansas City, Omaha, and Des Moines, which
+are now transshipment points. The amount of potatoes
+harvested at each farm is 300 tons. The potatoes are
+then shipped to the plants in Chicago, St. Louis, and
+Cincinnati. The shipping costs from the distributors to
+the plants remain the same, and the shipping costs from
+the farms to the distributors are as Table 5.
+The basic structure of this model is shown in Figure 2.
+Table 5
+Figure 2
+EXAMPLE 4
+There are two tables of variables: one for shipping from the farms to the distribution centers and one
+for shipping potatoes from the distribution centers to the plants.
+The total transportation cost is embedded in cell C24.
+The constraint for the amount of potatoes shipped from the farm in Nebraska to the three distributors  
+in cell F6 is “SUM(B6:D6)”
+The amount of potatoes shipped to Kansas City from the farms in cell B8 is “SUM(B6:B7)”
+The constraint for the amount of potatoes shipped from the distribution centers to the plants.
+Transshipment flow
+The “target” cell containing total cost is C24, and it is set
+equal to “min” since our objective is to minimize cost.
+The “variables” in our problem representing individual
+shipments from each distributor to each plant are cells
+B6:D7 and C13:E1.
+The constraints mathematically specify that the amount
+shipped equals the amount available or demanded. For
+example, “C17=C16” 
+Do the same with the supply. For example, “F6=E6”
+Also, the amount shipped into DC equals the amount  
+shipped out. For example, “C20=0”
+After solving, ...
+EXERCISE 4
+The Powerco company has 3 Electric Power
+Plants and must send electricity to 4 cities. 
+The table shows the production capacity of
+each plant, the demand from each city, and
+the cost per unit to ship electricity from the
+plant to the city.
+The goal is to find the shipping plan that
+results in the lowest total cost.
+thank you!
+DATA ANALYSIS IS KEY TO BUSINESS
+GROWTH AND SUCCESS!
+Industrial data analysis #5
+Pivot Table andExploratory DataAnalysis
+Instructor Date
+Nattida Tachaboon, Ph.D. 22 December 2025
+OrderID Day of Week Shift Customer
+Type Drink Type Size Total Sales
+(USD)
+Wait Time
+(Min)
+101 Monday Morning Student Latte Large $5.50 4.5
+102 Monday Morning Regular Americano Small $3.00 2
+103 Tuesday Afternoon Student Cappuccino Medium $4.75 3.5
+104 Tuesday Evening Regular Espresso Small $2.50 1
+105 Wednesday Morning Student Es Yen Large $5.50 5
+106 Thursday Afternoon Student Milk Tea Medium $4.75 3
+107 Friday Morning Regular Americano Medium $3.75 4
+108 Friday Afternoon Student Latte Small $4.00 4.5
+3 minutes to answer these questions
+1.Which Day of the Week has the highest total sales?
+2.Which Drink Type is most popular with Students?
+3.What is the Average Wait Time during the Morning Shift?
+What is a Pivot Table?
+A Pivot Table is an interactive tool that allows you to quickly summarize
+large amounts of data. Instead of looking at thousands of individual
+rows, you can "pivot" the data to see totals, averages, or counts based on
+specific categories.
+T h e  F o u r  P i l l a r s  o f  a  P i v o t  T a b l e
+Filters
+Restricts the entire table to a specific
+subset.
+Example: View data for only Shift A or
+Plant 1.
+Columns
+Rows
+Displays categories vertically down the
+side.
+Example: List Production Dates or
+Product Types.
+Displays categories horizontally
+across the top.
+Example: Compare different
+Machine IDs side-by-side.
+Values
+The numerical data you want to
+calculate.
+Example: Sum of Total Units,
+Average Cycle Time, or Max
+Temperature.
+Regular Table Pivot Table
+Shows every transaction (Slow to read).Shows the "Big Picture" (Fast insights).
+Fixed structure. Flexible; you can change the view in seconds.
+Good for Precision. Good for Comparison and Patterns.
+W h y  u s e  a  P i v o t  T a b l e  
+i n s t e a d  o f  a  r e g u l a r  T a b l e ?
+Data Preparation for PivotTable
+A table used for a PivotTable must have data that correctly matches each Column Header.
+Handling Incomplete Data Handling Data Not Separated by Column
+Handling Merged Table Headers
+1
+Example1: Handling Incomplete Data
+The raw data has merged cells or blank spaces for names.
+The Problem: Excel only "sees" the name in the first row. If you pivot this, the second row for "Sandra Archer"
+will appear as "(blank)."
+The Fix: You must fill in every cell in the column. Every row must be a complete, independent record.
+
+Example2: Handling Data Not Separated by Column
+The example shows "YTD Expenses" tucked inside a row under the Department name.
+The Problem: You cannot perform mathematical calculations (like Sum or Average) if the numbers are mixed in
+a column meant for names or text labels.
+The Fix: Move that data into its own dedicated Column (e.g., a new column titled "YTD Expenses"). This allows
+the PivotTable to recognize it as a Value field.
+
+Example3: Handling Merged Table Headers
+The table used for a PivotTable must have only one dimension →  meaning a single row of headers
+The Problem: The top table uses "Merged Cells" for the years 2004, 2005, and 2006. PivotTables cannot read
+multiple rows of headers.
+The Fix: Flatten the headers into a single row. Instead of two rows for "YTD Expenses" and "2004," combine
+them into one label like "YTD Expense 2004".
+2
+ Creating a Basic Table
+Click the cell at
+the top-left of
+your data range
+1
+Go to the Insert tab and select Table2
+After clicking Table, the Create Table dialog box
+will appear. It will automatically highlight all
+your data; simply click OK
+3
+Click any cell within
+your new table
+Go to the Table Design tab that appears at the top
+Set the name for
+the table in the
+Table Name: box
+6
+5
+4
+3
+3
+Creating a Basic PivotTable
+Click any cell
+within your table, 1
+Go to the Insert tab, and select PivotTable2
+Verify that the Table/Range
+shows the table name you
+just created.
+4
+Select New Worksheet so the PivotTable
+is placed on a fresh sheet, then click OK
+Filters: Used to filter the entire report to show specific
+items one at a time or grouped together
+Rows: Displays summary data vertically in rows on the left
+side of the table
+Columns: Displays data horizontally in columns; this area
+is best for data that repeats so it can be grouped for
+summary
+Values: Displays the data fields used for calculations; you
+can summarize them using functions like SUM, COUNT, or
+AVERAGE
+PivotTable Fields: Displays the fields/columns from your
+source table that you can choose to show in your report)
+To get the result shown in the slide:
+Rows: Drag “Region” and then “Product Type”
+underneath it. This creates the nested list view.
+Values: Drag "Quantity” and "Total Cost” into the
+Values area.
+Result: Excel automatically calculates the Sum of
+Quantity and Sum of Total Cost for every product,
+grouped by its respective region.
+Example1: Each region has how much quantityand total cost for each product type?
+1
+2
+6
+Example2: Sometimes, total numbers aren't enough →  you need to seethe proportion of the whole.
+Drag the Quantity and Total Cost fields into
+the Values area again so they appear twice
+Click on the 'Sum of Quantity2' instance
+and select Value Field Settings...
+Change the Custom Name
+to '% Quantity'
+Go to the Show Values As tab, and select '% of Grand Total'
+51
+2
+7
+4
+3
+After doing the same way with Total Cost, the result will be shown as the picture
+Next step is making the report readable for management.
+PivotTable Styles: You can choose from many 
+built-in color themes to make your table look polished.
+Layout Controls:
+Subtotals: Choose whether to show intermediate
+totals for each category.
+Grand Totals: Decide if you want a final total at
+the bottom or far right.
+Report Layout: Switch between different formats
+like Compact or Tabular (Table) view.
+Blank Rows: Insert gaps between categories to
+make the data easier to read.
+PivotTable Styles Options: You quickly format
+key parts of your PivotTable for clarity. It adds
+distinct formatting like bolding or shading to these
+areas to improve readability and data scanning. 
+Copying a pivottable
+The slide explains that you can copy an existing PivotTable to a new location to perform a different analysis
+without starting from scratch.
+Select all the cells in the PivotTable1
+2 Right-click and select Copy,
+or press Ctrl + C
+Select an empty cell and right-click to select
+Paste, or press Ctrl + V3
+The copied PivotTable allows you to select new fields and re-arrange the table format independently
+(Even though you copied it, the two tables are not "linked" in their layout)
+Deleting a PivotTable
+The slide provides the correct technical procedure for removing a PivotTable entirely, ensuring no "ghost" data or
+formatting is left behind.
+Click any cell within the PivotTable1
+2
+Choose Entire PivotTable
+Go to the PivotTable Analyze tab
+3
+4
+Click Select
+Then press the Delete
+key on your keyboard5
+Grouping by Time
+This feature is essential to track trends over days, months, or years.
+Rows: Drag “Order date” into the Rows area
+Columns: Drag “Type” into the Columns area
+Values: Drag "Total Cost” into the Values area.
+1
+2
+3
+Click on any cell in
+your PivotTable that
+contains a date
+4
+Go to the PivotTable Analyze tab
+on the Excel ribbon5
+click on Group Selection6
+A dialog box will appear allowing you to group
+your raw dates into higher-level categories like
+Months, Quarters, or Years.
+7
+This slide explains how to group raw numbers into logical "bins" or ranges (e.g., grouping sales by quantity ranges
+like 0–500, 501–1,000, etc.).
+For example, we want to know the total cost for each product type, broken down by quantity ranges.
+Rows: Drag “Type” and “Quantity into the
+Rows area
+Values: Drag "Total Cost” into the Values area.
+Grouping by numeric ranges
+1 2
+Select a cell in the
+quantity column
+within the PivotTable
+3
+Go to the PivotTable Analyze tab
+on the Excel ribbon4
+click on Group Selection5
+Set the Starting value, the Ending value,
+and the By value to define the width of
+each range
+6
+The result will appear7
+4
+ Adding a Slicer
+A Slicer is a powerful visual filtering tool that allows you to click buttons to filter your data,
+making your reports much more user-friendly.
+Click any cell within
+your PivotTable1
+3
+Go to the PivotTable Analyze tab2
+Select Insert Slicer
+You can select the fields you prefer4 You can select the filter you want5
+The result will appear6
+5
+ Adding a Timeline
+If your data contains date fields, you can use a Timeline to filter your report by day, month,
+year, or quarter in a highly visual way.
+Click any cell within
+your PivotTable1
+3
+Go to the PivotTable Analyze tab2
+Select Insert Timeline
+You can select the fields you prefer4 You can select date you want5
+The result will appear6
+6
+3
+Creating PivotCharts
+This step connects data synthesis to visualization. A PivotChart is special because it updates
+automatically when you change your PivotTable or use your Slicers.
+Click any cell within
+your PivotTable1
+Go to the Insert tab2
+Select the desired chart type 
+(e.g., 2-D Pie, Column, or Line chart).
+You can select the filter you want using slicer5
+The result will appear4
+7
+ calculating pareto
+This step explains how to calculate a Cumulative Percentage, which is the mathematical
+foundation of a Pareto Chart.
+For example, calculating the province's sales amount
+Rows: Drag “Province” into the Rows area
+Values: Drag "Quantity” into the Values area.
+1 2
+Select your calculation field and
+then click Value Field Settings3
+At summarize by,
+select “Sum of”
+4
+right-click any number in the
+“Sum of Quantity” column
+5
+Select sort  Sort a, then
+choose largest to Smallest
+6 7
+A Pareto chart only works if the bars are in descending order.
+Once sorted, you need to tell Excel to add each row's value to the previous rows' values.
+Drag the “Quantity” field into
+the Values area a second time.
+8
+Right-click this second column
+and select Value Field Settings9
+Go to the Show Values As tab
+Select "% Running Total In”
+Select the Base Field, "Province"
+10
+11
+12
+Now that your table is sorted and calculating
+a running total, you can Find the point where
+the percentage first hits or crosses 80%
+13
+8
+ Refreshing a PivotTable
+When information in the main table is updated, you can Refresh the PivotTable to update the
+summarized data. 2
+3
+Refresh All4
+Refresh
+Go to the PivotTable Analyze tab
+Click any cell within
+your PivotTable1
+P i v o t  T a b l e   i n  a c t i o n
+1.Which province has the highest shipping quantity and the highest total shipping cost?
+2.Which product type is the best-selling?
+3.Which flavor is the best-selling?
+4.What product type do 80% of customers in Chiang Mai prefer?
+5.In which month was the shipping volume the highest?
+6.Which product type is most popular among customers in Chiang Mai and Phrae?
+7.For Cookies in Loei and Chaiyaphum combined: In which quarter of 2020 were sales
+the highest? What was the amount? And which flavor was it?
+thank you!
+DATA ANALYSIS IS KEY TO BUSINESS
+GROWTH AND SUCCESS!
+Industrial data analysis #6
+AI-Augmented Data Analysis 
+with Gemini & Google Sheets
+Instructor Date
+Nattida Tachaboon, Ph.D. 29 December 2025
+Setup & Access
+
+Login
+Use your University Google Account. This gives you access to the Gemini for Workspace tier
+Locate the AI
+Open a new Google Sheet. Look for the Gemini Star (✨ ) icon in the top right sidebar.
+Locate the AI
+Click the star (✨ ) to open the chat panel. This is where you will communicate your logic to the AI.
+Basic Command
+
+Asking ai to analyze the data
+
+Asking ai to calculate the total inventory
+Asking ai to adding promotion column
+The Promotion Price column (now column G) is added and filled with the calculated values.
+Asking ai to adding promotion column (2)
+The updated column calculates the promotion price using the following logic:
+Beverage products are reduced by 10% (original price * 0.9).
+Bakery products are reduced by 20% (original price * 0.8).
+Asking ai to calculate profit margin
+The new column 'Profit Margin (USD)' (column M) shows the profit margin by subtracting the estimated cost (70% of
+the original Price per Unit in column F) from the Promotion Price (in column G).
+creating chart
+
+Asking ai to creating the chart
+Well..., sometimes AI couldn’t generate the nice one :(
+Trying to creating the chart (2)
+Still :(
+Trying to creating the chart (3)
+Now, it’s acceptable
+Asking ai to creating the pie chart
+
+ConditionalFormatting
+
+Asking ai to highlight the status
+
+You can reckeck by clicking Format →  Conditional Formatting
+sorting
+
+Asking ai to sort the product price
+The product list is sorted by the Price per Unit from the highest price to the lowest.
+separating the cell
+
+Asking ai to separating the name and surname
+Column L and M are added for Name and Surname
+creating pareto chart
+
+Asking ai to creating pareto %running total
+The top 4 products contribute to 77.27% (TOP 80%) of this value, classifying them as "A-Items"
+Asking ai to creating pareto chart
+The chart clearly illustrates the 80/20 principle: the first four products (Brownie Mix, Pastry, Espresso Beans, and Latte)
+contribute to over 77% of your total inventory value, highlighting them as your key 'A-Items'.
+thank you!
+DATA ANALYSIS IS KEY TO BUSINESS
+GROWTH AND SUCCESS!

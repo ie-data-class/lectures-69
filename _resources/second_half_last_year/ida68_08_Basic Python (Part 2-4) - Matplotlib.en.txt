@@ -1,0 +1,494 @@
+Okay guys, let's continue, shall we? So
+that we can go home soon.
+Okay, next stop, I'm going to move on to
+another file on the same uh folder.
+Okay, so this file is going to be called
+Matt plot lip. Okay, this one. Okay, so
+Matt plot lip is the library that you
+can use to plot things. So this is going
+to be fun because it's very visualize
+things. Okay. Uh but uh I guess when you
+are using Python to plot anything uh you
+can there are going to be tons of
+library for plotting like visualizations
+but I think most of them actually built
+on top of metplot lip. So this is one of
+the first kind of like original ones and
+the other ones that are coming out later
+is actually using this one under the
+hood. So it does not hurt to to learn a
+little bit about metplot lip. Okay. So
+that that's why I'm introducing it here.
+But I'm not going to uh show you a lot
+of things in detail because this is one
+of the area where I would recommend that
+you use AI. You know when you want to
+plot things usually it's just a matter
+of knowing the right option. And there
+is nothing more than just knowing it
+right. And asking AI would be the kind
+of like the quickest way to learn. And I
+use it all the time. like I want like
+make this plot something like this and
+it's going to show me all the options
+that I can use and I learn it from uh
+interacting with AI. So this part uh you
+can use AI, you can ask in. Okay. All
+right. So first off, we want to load it.
+Okay. So make sure that you can run this
+one. Choose the right kernel.
+Okay. I can load it. If you cannot load
+it, please let me know.
+Okay. So next up is we are going to plot
+uh a very simple sign s sign weight uh
+sign curve sign graph. Okay. So I use uh
+numpy to uh generate the the graph
+right. But then I'm going to use metplot
+lip to uh to plot it. So the syntax
+would be pl. So this is something that
+we import from the uh the first code
+block. Okay. And the command is called
+plot. Okay. plot is a function that
+accept the data points so x and y and
+you can run it and you can see it right
+away. Okay, so there's nothing uh more
+complicated than this. Just plot it.
+Okay, that's it. I I don't know what to
+what else to teach you. Just just plot
+it. Okay. Okay. So let's look at some of
+uh a more complicated plot, shall we? So
+in here I have uh one x but two y. So I
+have two graphs in here. I want to over
+I I I want to plot uh two lines in one
+graph. How can I do that? I can do this
+plt.plot.
+Okay. So the first plot is going to be x
+and y sign because my my sine wave is in
+here. So I plot it in here. Okay, but I
+want to plot another one on top of it.
+So overlay on top of it. So I can do plt
+plot one more time and then x and then y
+cosine cost.
+Okay, and there you go. There's nothing
+more complicated than this. You just
+plot more. Okay, if you have more, then
+you can just uh keep writing more
+commands. Okay, that's it.
+Okay, but uh to tell you the truth,
+there are a lot more things that you can
+customize this plot, right? For example,
+maybe we need the label, right? So,
+plt.x
+label. I mean, the name is also
+self-explanatory, right? What do you
+want to put on the X label? X. You run
+it, then you get X. Okay,
+that's what I mean by asking AI because
+this is all you need to know. If you
+know, you know, right? So, as you might
+have guessed, if I need the the Y label,
+I just Y label. Okay, I don't know why.
+Okay, I got the Y.
+And maybe you want to uh you want to
+annotate the two lines here. Okay, so
+you can do plt
+dot legend. Okay, so legend is like a
+box with the annotation. So I'm going to
+say the first line is going to call sign
+the second line is going to cosine
+something like that. If I run it then it
+gives you the legend. Okay. I don't know
+what else to teach you. Just very
+straightforward. Okay.
+And lastly we might want the title on
+the plot. PLT.title.
+And then uh this one's going to be
+cosine and cosine.
+There you go. Now the plot looks a lot
+more professional. Don't you think?
+Okay. So, uh in Matt plot lip there are
+two ways of uh writing code. Okay. So,
+this will be I would say like a quick
+and dirty way which works most of the
+time uh I would say. But if you need
+like a really really fine gate grain
+control of your uh of your plot then
+there's another way that you can write
+and that one give you full power. Okay,
+let me show you how to do it. Okay,
+plotting the same thing. Okay, but in
+order to do this I need to use plt
+subplots.
+Okay,
+I'm I'm going to start with uh first I'm
+going to create the the blank canvas.
+Okay, it's called subplots, right? And
+here I'm going to have uh two things in
+return. So figure and axis.
+Okay, and as I was telling you that this
+one will give you the blank canvas. Let
+me show you what I mean here. See, if I
+were to call this one, then I get the
+blank canvas, right? And then I'm going
+to start uh plotting things on it. Okay?
+And to plot things on it, I'm going to
+use the two objects that I get from this
+uh subplots function which is figure and
+axis. Okay. So figure is like the whole
+window. But axis is like the particular
+plot that we we want to that we that we
+are interested in. Okay. So first I want
+to plot the line onto the first plot.
+Right? So I'm going to use the notation
+uh the syntax ax.plot.
+Okay. So notice that this one is not
+pl.plot because we are plotting on this
+particular axis. So this plot per se and
+I'm going to say x and y sign. Okay.
+Like that sign without the e. Then I got
+the first line. Okay. And then I'm going
+to say axplot
+x y co. Okay. And then I get another
+line. Okay. So, you know, similar to
+what I had before, but this one, uh, the
+syntax is a little different because if
+I want to do, uh, for example, I want to
+do the x the x label, then it's going to
+be ax dot set x label. Okay? So, the
+name of the function is a little
+different. Okay?
+And then ax dot sety label. Okay? And
+then y. Okay. And then ax dot le uh
+legend maybe.
+Okay. Assign and cosign.
+Okay. Got it. And then I'm going to say
+ax title. Set title. Maybe set title.
+Yeah.
+And then uh sign and cosine.
+Okay.
+So I mean uh with this particular plot
+it looks the same right but uh in uh if
+you go more in depth into macplot lip
+you're going to find that this second
+way it gives you more power because f
+and a fig and ax is actually contain all
+sort of different things that you can do
+with the figure and the axis and you
+have finer control on that. uh the PLT
+it's a little bit more uh quicker to use
+but less control
+but right now it's not that much
+different because your plot is kind of
+basic. Okay.
+Okay. Uh so most of the time I'm
+probably going to use this syntax
+because it's quicker to plot. Okay. All
+right. Uh let's move on. So uh let's do
+something uh a lot uh a little more
+complicated. So I'm going to do multiple
+plots. Okay. So first I also have the
+data cosine and sine wave. Okay. And I
+want to create the uh the 2 x two plots
+meaning that I have four things in one
+windows like four plots in one windows.
+Okay. So first I'm going to go for plt
+and then this is when the uh the the
+second syntax is quite useful because it
+gives me more control as you will see.
+So I'm going to do subplot again, right?
+And I'm going to get fig and ax. Okay,
+like that. Actually, I'm going to get
+the axe es. Okay, so I'm not just going
+to get the ax.
+Okay. Okay, so right now I want the
+subplots to have uh 2x two grid. So I'm
+going to do 2 by two. Okay. So right now
+I'm just adding uh two more things in
+it. And right away you can see that I
+got uh the four uh kind of four plots in
+here. Blank canvas for the four plots in
+here by just typing two and two. Okay.
+And now I have a lot more controls in
+here because my axis in here is going to
+tell me I can like I can use you know
+particular things in here to choose
+where I want the the graph to be on.
+Okay. So I want to make the first plug.
+Okay. Okay, in order to do that, it's
+almost like a a matrix per se. So, a xes
+0 0. So, that's going to be the top
+left. Okay. Uh dot plot x and y sign.
+And there you go. You got the plot on
+the first at the top left. Okay. And you
+can do similar thing with plt, but it's
+a little bit more tedious. So if you
+have like you know like a subplot like
+this uh uh this syntax is quite uh
+convenient. Okay. And let's make the
+second plot shall we? So I'm going to do
+a xes but now I want to do uh second row
+second column. So one one dot plot and
+then I'm going to go for x and y cosine.
+And there you go. I got two plots in
+there. Okay.
+And then I can also add more things in
+my little subplots, right? So I can say
+that um axees
+000. Okay. And I want to say title set
+title. Sorry, set title. Okay. And I
+want to uh say sign. Okay. So if I were
+to do this, I only set the title for the
+top left one. See how see how see how
+fine grain control I have because I can
+always choose whichever kind of figure I
+can I can target and then I can apply
+certain uh I guess certain operation on
+it. Okay.
+And then I can also say that my axis
+which is on the lower right dot plot set
+title and this one gonna be cosign. I
+can do that too. And then for this I can
+just choose to plot only uh the two
+graphs in here. Okay.
+And I want you to try to plot the rest.
+Can you put more more I guess more lines
+into the uh the bottom left and top
+right if you can can you uh put
+something in here you want to get some
+practice. Okay I want you to guess how
+how you would plot something on the
+remaining plot uh sub subplots.
+It has something to do with the indices
+in here. Okay. So that and you can see
+that it look it works like a matrix like
+the first row first row first column and
+then the second row second columns
+right. If I want the um the bottom left
+then I would have uh
+the second row first column and then I
+can I can plot it x and actually just do
+whatever like y sine plus y cosine.
+Okay,
+like that. I get another one. Okay. And
+maybe I can do the um the uh the the top
+right. Okay. So, axis would be the first
+row second column dot plot x and then y
+sign. Let me do maybe square sine
+square.
+Okay. Add it.
+Okay. So, so see how control like how
+much control do I have like I can just
+do anything in here because all of this
+contain all the functions that I need to
+do operation on each of the subplots.
+Okay.
+And uh right away you can kind of see
+that this one the spacing looks wrong
+because if I put titles in here then it
+kind of overlaps with the uh the x label
+on the the upper upper graphs. Right? So
+what I can do in here is go back into my
+subplots and I can say that I have
+another um I guess I can say that fixed
+size I can make the figure a little bit
+bigger. So fixed size equal and then
+this one is going to be 8 by4 inches.
+Okay. So this one is inches in units.
+Okay. And right away my figure is
+longer. Okay. But still uh some overlap
+between the text and the label. So I'm
+going to say constraint
+layout
+I
+equal to true. Okay. So this uh is
+saying that make sure that you don't get
+any overlaps. So if I were to run this
+one more time then I get an error
+because I think this one I misspelled.
+So constraint layout
+think that looks right. S T R A I N E D
+layout
+H.
+Uh, let me retype. Oh, what is it? Okay,
+cons
+layout equal true.
+Okay, got it. Okay. So right now if I
+constrain layout equal true then I don't
+get overlaps between the figure anymore.
+Although the figure is going to be
+slightly larger in that case. Okay. And
+another thing that I like when you do
+multiple plot it's like you want the the
+axis to be the same because then you can
+do the visual comparison between
+different plots. So another useful uh
+argument is called share x equal to
+true. That means that all of my x-axis
+gonna have the same scale basically. And
+I want to do share y equal to true. And
+in that case I will have the plot that I
+can use to compare uh the scale of the
+of the axis. See as you can see that now
+they're all the same scale. So the
+smaller one is actually indeed smaller
+not because of it's like zoom out or
+something. Okay.
+Okay. So you can imagine that you know
+like a like a much more complicated plot
+is your code is always going to look
+like this. Again as I was telling you
+right Python it's very good for
+something more complicated and in this
+manner it's going to look like this and
+you can kind of go through uh use AI to
+use to help you uh it's uh it's not
+going to look more complicated than this
+I would say like even like a really
+really complicated plot that you want to
+uh want to do. Okay.
+Okay. And uh and the lastly uh the thing
+that I want is like the whole title,
+right? This one is a title for each of
+the plot subplots, but I want the the
+whole the title for the whole uh I guess
+the whole thing, right? And I guess I
+can do that by using fig. So fig is like
+the whole windows dot subtitle. And
+subtitle is not the subtitle that you
+use in the movie, right? This is the
+super title. So like the the uh the top
+level uh title per se. So that's one I'm
+going to say sign and cosign again.
+And there you go. I got the like at
+[snorts] the top level titles in here.
+Okay. So for for me uh the context that
+uh that I use Python to plot is first is
+when I have to write the uh the the
+journal. So the publication usually
+plotting in Python is much much more
+convenient when I when I need to iterate
+myself and uh when I need to change one
+thing I just change the code and I redo
+it. It's much faster than using Excel
+where if you click the mouse you make
+mistake it's kind of just going to start
+all over again. Okay. And another thing
+is when I need to generate a lot of
+plots. Uh if you write code for example
+in a for loop. All right. And you can
+maybe plot like 100 figure in no time
+and you can reiterate yourself. So that
+would be something that I uh that I find
+super helpful if you know uh another
+tools to help you plot like this. Okay.
+Okay. So uh last example. Okay. So this
+one is going to be a little more
+complex. Okay. So this one I have three
+plots in here. Uh sorry, three uh three
+graphs in here I guess three y values.
+So I want the figure to be uh three
+columns uh sorry three rows one column.
+Okay. So I'm going say fig and then ax
+equal plt dots subplots. But right now
+I'm going to say I need three rows and
+one columns. Okay. This one should be
+axe es. Okay. And let's do that. Let's
+do just that. See, right now by just
+calling this uh this line, then I get
+three plots uh three rows of plots,
+right? And then I want to make the first
+plot is going to be a x. Okay, a x es.
+And then the first plot because I this
+is more like a one-dimensional uh
+sequence of plot. So I only need one
+index. So that one's going to be dot
+plot again, right? And then I'm going to
+say x and y sign.
+And right away I got the first plot.
+Okay. And then if I want to make the
+second plot, so I going to say one,
+which is the second uh plot x and y
+cosine.
+If I run it, then yeah, I get the second
+plot here. And then I'm going to say the
+last one, which is two. Okay. So the the
+third one is going to be plot x and y.
+What's the last one? y sum. Okay.
+Okay. Yeah, it's it's actually as easy
+as just uh repeating the same pattern
+again. Okay. Uh I want to make the
+figure a little bit bigger. So fix size
+equal and then in a tuple I want to say
+um 6x6. Actually not that big. 6x6. So,
+uh I guess taller I would say. Okay. And
+then I want the constraint layout
+to equal to true because I don't want
+the overlapping
+of the text. Okay. So, I got the
+everything in place and then I can say
+share X equal true. Share Y. This is
+something I always type like this all
+the time.
+Okay. And then I can run it. Okay. And
+then I got all the plots in here. So
+let's make uh you know the type uh I
+want to make the uh the the bottom plot
+to have the the axis uh label. So axees2
+dot set axis set x label. Sorry that's
+going to be x. Okay.
+So I got the x right. But then I think
+it might be nice to get the title for
+each of the subplots. So I'm gonna say
+axes0
+dot set title. Okay. And then this one
+going to be sign, right?
+And then the second one is going to be
+cosign
+dot set title.
+This one's going to be cosine. And then
+uh the last one is going to be sum,
+right? So let's do a xes2
+dot set title sum.
+So something along this line, right? So
+you can see that the pattern kind of
+repeats now, right? I got sign cosine
+and sum. And then it might be kind of
+nice to get the um the top level header.
+So fake dot subtitle
+and then kind of see I don't know sign
+and cosine again.
+Okay.
+something along this line. Okay.
+Okay. And then you know what? Uh we
+already got the plot. So uh we want to
+save it. I want to save this plot.
+Right. So right away you can click this
+button right here. Do you want to save
+it? But that's you know that's too
+manual. I want something that is
+automatic. So I'm going to say fake dots
+save fake. Okay. I'm going to name this
+one my awesome plot.
+Okay. PNG. And I'm going to say DPI
+which is dot per inches equal to 300. So
+this one specify the resolution of your
+image. Okay. So I'm going to run this
+one one more time. And right away I got
+my awesome plot in uh in my folder.
+Okay. So you know this is as easy as
+get, right? Because sometimes I just
+like like this. This one is good when I
+need to iterate myself and then I can
+just, you know, keep adding things and
+you ask AI like how can how can I get
+this one to be even more professional
+looking you know add grid lines but
+sometime add the label uh make the color
+difference and things like that. So feel
+free to copy this one paste into your
+favorite AI and ask them to make it more
+professional and you'll see that you
+know it's going to split out you know a
+lot of option and you can learn by that
+too. Okay. So, this is the one where I
+do recommend using AI for help. Okay.

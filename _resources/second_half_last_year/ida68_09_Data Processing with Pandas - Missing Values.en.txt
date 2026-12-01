@@ -1,0 +1,331 @@
+All right. Um, let's uh finish up, shall
+we? So, I'm going to take maybe less
+than half an hour. Okay. I promise I
+will you won't be here more than half an
+hour. Okay. But I just need to get
+started a little bit because then we
+will be too much be far behind. Okay. So
+uh this uh for for this uh topics I want
+to show you the things that I have kind
+of collected so far after working with
+pandas for I guess many many years and I
+kind of boiled out into like se uh
+different things that I do all the times
+when I when I work with data. Okay. And
+hopefully you can use this one for your
+project too. Okay. So uh as I mentioned
+you need to download the code. Okay. And
+then it will look like this in your VS
+scope.
+This one and this one. So there will be
+C1 to C7. So this will be kind of like
+the the bulk of the the materials that I
+want you to learn. So this C1 to C7.
+Okay. So that's kind of like the panda
+skill that I have kind of like uh this
+drill distill so far after you know many
+many uh years with it. Okay.
+All right. So we're going to first
+starting from the handle missing data.
+Okay. So that's the first thing we're
+going to do. So let me
+uh open my note.
+Okay.
+So as I was mentioning uh you know in
+Panda uh if you read uh you know a
+certain data from Excel or CSV then it's
+possible that you will have missing data
+exactly the blank cell. Okay. And in uh
+for data scientists missing data we hate
+missing data so much. So we need a way
+to deal with it. Okay. So that's the the
+moral of the story. First thing you deal
+with the missing data. Okay. So first of
+all I'm going to run this file. I'm
+going use a kernel uh that I had in my
+computer.
+Okay. And again I'm going to create a
+data with missing data. So anything with
+this np.
+So np.n is like a not a number. So it's
+the the pl kind of like a placeholder
+for for missing data basically. Okay. So
+this is the data right but I'm going to
+put this data into the data frame. Okay.
+So this one is called PD the data frame
+and I'm going to make the data frame
+which is a kind of like an Excel sheet
+with the missing data. So if I were to
+look at it then you're going to see
+something like this. So N is your worst
+enemy. If you see this please take care
+of it. Okay.
+I'm going to show you uh later on that
+you can get an a by just reading uh the
+excel file with blank cell. Okay. So
+first of all we need a way to check
+whether there is missing data or not.
+And the command is called df.null.
+Okay. So ifnull is asking a questions uh
+if the data missing or not. Okay. If you
+just do this then you're gonna see that
+it's actually asking uh a lot of
+questions right you get the answer that
+are equal to the number of your data and
+as you can imagine that true it's a
+location where your data is missing okay
+but this is not the the good way of
+doing a uh looking at the summarized
+data right this is too detailed so I
+want something that more summarized so
+I'm going to add in one more process
+called sum Okay. And sum is exactly what
+it's what it's doing. It's going to sum
+each column. And if you get true, that's
+going to be the value. So this is the
+name of the column ABCD corresponding to
+this ABCD right here. And if there's a
+not a number, then you can see the
+nonzero value. So this is a good way uh
+to just quickly check, you know, which
+column has, you know, how many missing
+data cells in it. I use this all the
+time. Okay. So once we identify you know
+the column that have missing data then
+we need to do something with it. Uh if
+you have lots of data and you don't care
+about you know losing some of them then
+the best way is to drop all the rows
+with the missing data. And Panda has a
+very very easy way to do is called drop
+NA. Okay drop NA is mean drop the cell
+that has not a number. Uh, actually I
+drop the row with the not a numbers in
+it. Okay. And right away you're gonna
+see that wait I only got one row left.
+Okay. Because all the other row got the
+not a number. So any the row with any
+missing data get dropped. Okay. So all I
+got left it's just the first row. Okay.
+So I mean if you have lots of data this
+this should be okay. just drop NA and
+you can be uh pretty uh pretty safe,
+right? Uh making sure that you don't get
+any missing data drop down your
+processing pipeline. But then you know
+that might not be the the very good
+choice right so oh actually this is
+dropping the row like uh there might be
+another way to do which is drop the
+column so let's let me show you this
+drop na but now I want to get the axis
+equal to one okay just a little options
+and now you're going to see that I got
+uh you know three rows but my column is
+missing because the missing column is
+actually the column with the uh missing
+data. So this one is drop the column.
+Okay. So let me show you another another
+one. So uh right now uh just and and
+just just to let you know one more time
+that this is actually I'm not modifying
+my original data at all. So this one is
+like a preview of what would happen if I
+were to drop like this. And again this
+is another preview of what would happen
+right? But if I were to look at my
+original data it is still there. Okay.
+So this is another nice thing about
+panda. If you never I mean if you don't
+explicitly say anything it's not going
+to overwrite your data. Okay. Uh so
+right now I'm actually going to add one
+more thing to my data which is going to
+be something like this. So I'm going to
+say df.loc
+three. Okay. Lock three meaning the
+fourth row. Okay. Okay, I'm going to add
+np n.
+Okay, so you're going to see what
+happened if I were to just look at it.
+Okay, so this one is actually modifying
+your data, right? Because I'm using the
+assignment. So I'm saying that the
+fourth row is going to be equal to just
+all the missing data. Okay. So this way
+I can show you that you can have some
+more option when you want to drop
+things. Okay.
+All right. So uh let's let let me move
+further because you know what if you
+have your data right and then all the
+all the row you know all the data in the
+row is missing you know this one you
+should drop it because there's nothing
+in here useful right and you can also do
+that by saying df dot uh drop na but
+then I can say how equal to all
+okay wait I cannot type Okay.
+And this way it's going to drop the the
+last row because the last row only have
+uh you know contain all the missing
+data. Okay. So when you say how equal to
+all that means that's going to drop the
+column uh drop the row where all the
+data is missing. Okay. Okay. And this is
+a good one because sometimes it possible
+it is possible that you have an Excel
+file but you somehow have some you know
+row that is kind of like kind of a blank
+a blank row right maybe at the uh at the
+end of your file you have some blank
+rows on it and then when you read it in
+it's all blank right so you should get
+rid of it. So that would be a good one
+uh a good uh easy way to do. Okay.
+Okay. Uh but now you know you can you
+even have more option in in the way that
+you drop. Okay. So this one drop row
+with less than four non nan value. Okay.
+So let's see how it's doing. Okay. So
+df.drop na threshold equal four. Okay. I
+don't remember right off my head what
+this one does to tell you the truth. So
+let me just see what it is. Okay. Okay.
+Oh, okay. One thing that I forgot to do
+is actually I want to uh overwrite my
+data. So right now I want to do df equal
+to df drop na. So right now I'm going to
+drop and then I'm going to uh overwrite
+my data. Okay. So it's go back to the
+beginning uh the original one. Okay. But
+now I want to drop uh na one more time.
+But thresh I forgot my h equal to four.
+Where? So uh this one is tell telling me
+that if you have more than four uh non
+nan value. Okay. Okay. Sorry. Uh the row
+with less than four non nan value. So uh
+I guess the the second and the third one
+you know only have three. Okay. So yeah
+I don't really use this one that much
+actually. So I'm going to just skip.
+Okay. It's kind of confusing. Okay. I
+don't use this one. Okay. But uh the one
+that is quite useful for me is actually
+this one where uh sometimes you just
+want to drop the uh some of the row but
+then you want to only consider a
+particular subset of columns. So I can
+do df.drop na but then I can do subset
+equal and this one I have an option
+where I want to consider only just the
+uh you know uh the column C. Okay. So it
+only considered the column C if it has
+NA in then it's going to drop that row.
+If not it's not going to do it. So
+that's why uh with this particular way
+then I can just make sure that you know
+you know some of my columns does not
+have the missing data but then some of
+the columns I might be okay with uh
+having missing data and then I can deal
+with it later. Okay.
+Okay. And again you know there's a lot
+of options in here. So you know once you
+you know started your project then maybe
+that might be time that uh it makes
+sense to do certain things and and uh
+you can come back here to kind of
+consider you know some of the options
+you can have. Okay.
+All right. And again I just want to let
+you know that my data is again still the
+same. I haven't done anything to my
+original data yet. Okay. Like after all
+of this experiments. Okay. So uh if you
+uh can get rid of your data without
+losing too much data then you should do
+it but you know sometimes you don't have
+much data to work with and in that case
+it might it might make more sense if you
+can fill in the missing data okay so
+this is another good one to do okay so
+first I want to make sure that this is
+my uh data frame right and I don't want
+to drop these two rows because it's kind
+of useful right so I want to fill
+it with the missing value uh with you
+know something that makes sense for
+example zero okay so I'm going to say df
+do fill na with zero
+and with just that then I got the uh the
+data frame that you know very uh that
+has that has no missing data all right
+so this one's very useful
+okay and you can experiment with uh
+feeling with uh other type of values
+like negative one if that makes sense in
+your context. Okay, something like that.
+Oh, actually I I already have uh another
+instructions in here. So I want to fill
+with negative one. So let me do that.
+There you go.
+Okay. Or another uh option is I I can
+also do the mean. So that would be kind
+of useful uh if you need to do uh
+visualizations like for example like if
+you do visualization right and then you
+have zero in here then your your plot is
+going to look like it's going to look
+weird because you're going to have like
+some point that go to zero while the
+other one has the non-zero value. So
+sometime if you just only want to plot
+it and have it look kind of normal, it
+makes sense to just uh filling it in
+with the mean values of that particular
+columns. So that's something that you
+can do very easy in in Panda. Okay. So
+what I'm going to do is I'm going to say
+DF okay
+dot fill. Okay, first I want to do this.
+I want to do DF dot mean. Okay, so DF do
+mean will give me the mean of each
+column first. Okay, and I want to make
+sure that I can uh input this particular
+value like for example 7.5 should goes
+in here, right? And then uh six should
+goes in here. So it should go into the
+the missing value location. Okay, so I
+can do df dot fill na but then I can say
+df do mean
+Okay. And there you go. You can have the
+missing data that actually, you know, be
+more I guess meaningful because it's the
+mean of all the other value in that
+column. And this way it's actually um
+kind of useful for visualization without
+so that you don't have like a really
+weird looking uh like outlier on your
+graph and also for machine learning. Uh
+if you input like zero then it's going
+to throw off the model. But uh if you
+input like a mean value, it's actually
+going to keep the model intact without
+you know sacrificing you know the all
+all this useful data. Okay.
+And again if you have to do this in
+Excel I think it's going to start to get
+more tedious and in panda it's very uh
+it's very it's very easy to do. Okay.
+All right. Let me move on. One last
+topic promise. Okay. One last topic.
+Okay. So, next up is duplicated data.
+Okay.
+Actually, you know what? This this one
+is a bit long. So, let me uh keep it for
+other times. Okay. All right. Thank you.
+I think this one uh should be should be
+should be good for today. This this one
+too long. Okay. So, I'll I'll see you
+next week. Okay. Thanks.

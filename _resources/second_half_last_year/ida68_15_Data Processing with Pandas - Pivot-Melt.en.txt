@@ -1,0 +1,1250 @@
+Good evening my best student. Okay, I
+don't know I don't remember your student
+name but uh you're the only one who came
+here on time but thank you so much.
+You're the best. Okay. Um yeah, so I
+think it's uh let let's start because uh
+today I would rather keep it you know
+concise and uh maybe I can uh um end
+this in a in a short while so I don't
+want to bore you too much. Okay. So
+yeah. All right. So let's uh let's
+continue on our journeys on pandas uh
+data processing. Okay. So today we're
+going to uh still be at the uh the data
+processing parts and then we are
+continuing at the number uh C7. So this
+one right here. Okay. So if you can uh
+take a find the files and we can get
+started. So I'll give you a couple
+minutes to to find it.
+Okay. And again we are at uh Panda data
+processing uh from two weeks ago and we
+are actually from last time right last
+time we do C6 uh today we're doing C7.
+Okay. So the last topic is going to be
+called the pivot and melt. Okay. And
+this one I think might be uh you uh you
+can relate it back to the the techniques
+that you use in Excel. I think the uh
+the other instructor might I believe the
+the topics called pword table that you
+can do in Excel. This is kind of similar
+but you but you are doing this in
+Python. Okay. And in order to do that,
+you know, when you are making a patt
+table, you are actually converting data
+between the long and wide format. Okay.
+So, let me turn this one off. Okay. So,
+okay. So, you are uh converting data
+between long and wide format. And this
+one I think if you know uh kind of like
+the the overall picture of how the data
+differ you can kind of decide you know
+how do you want to uh kind of like
+transform your data and then both of
+them has has their merits. Okay.
+Okay. Um why do I have this one? Okay.
+This one.
+Okay. So I
+interesting. So, uh, okay. Oh, so the
+popup's gone. Okay. All right. So, let
+let me show you the the best way is show
+you the example of the small data. So,
+I'm going to load my panda as usual.
+Okay. So, let me know if my um my audio
+is not uh it's not loud. It's not clear.
+Okay. I'm trying. So, so right now I
+kind of hide my floating window. So I
+don't see I will not be seeing if you uh
+shhat uh you know if you uh chat with
+me. So please kind of speak up. Okay.
+All right. Uh so let me show you that uh
+this is the example of a uh wide format.
+Okay. All right. And again you know this
+is uh something that you would maybe do
+uh may maybe you uh did something like
+this. It's called like a patt form.
+Okay. And uh again, let me just copy
+this one into uh Excel. Okay, so that I
+can kind of show you how we transform
+things around in Excel. Okay, so I'm
+going to say Y scores. Okay, equal uh
+dot to Excel. Okay, and then I will just
+do Y score
+XLSX uh index equal to false because I
+don't need the index. Okay, there you
+go. And now I have another file called Y
+square. So, let me let me kind of show
+you it uh how how it works in here.
+Okay. So, this is the the data in wide
+format. Okay. And again the Y format is
+very good in terms of seeing the summary
+of the data. Okay. But there is actually
+another type of data. It's called the
+long format. Okay. And you can kind of
+transform between uh this two as long as
+you don't have you don't do some
+aggregations. Okay. So right now the
+data is relatively simple because there
+is one to one mapping between uh the
+fields. Okay. You you'll see that later.
+But right now the data is relatively
+simple. So you can can you can transform
+back and forth between wide and long uh
+long format. Okay. So if I want to do
+the long format, I want to do this. I
+want to do I want to do the student. So
+the student stay the same, right? But
+then I will have actually another uh
+column that kind of a summarize uh
+actually that that uh kind of like the
+encompasses the the three columns. So I
+would say that this one would be called
+uh subject you know. So the subject is
+these three columns in here. So math,
+English and science. Okay. And then what
+I want to and then I would I would have
+to have another columns that uh kind of
+store the data for the uh the uh the
+data in the middle. Okay. So this one
+should be called you know score or
+grades. Okay. So again I should have the
+column student right. uh another column
+that encompasses the the rows in here.
+Okay. And then another column that kind
+of uh store the values. Okay. And how
+would I do this? So I would do this a
+list. Okay. And what would what would
+the uh what would this be? So I would
+have math. Okay. And the score for math
+for Alice is actually 85.
+So that would uh let me just center
+everything looks nicer. Okay. Like that.
+So that would be how you format just
+this particular data if you want to if
+you if you want to uh kind of focus on
+this particular data. Okay. And how
+would I put the data on on this box into
+the at the table. Okay. I would do the
+same thing. I would do Alice. Okay. I
+would do English and I would do 90.
+Okay. Again I would do and then if I
+want to put 88 into the other table I
+would do Okay. I just do it backward. 88
+right science and then Alice okay so as
+you can see that the long format okay
+it's long and you can see that it's
+going to be long because if I do bob
+okay you can kind of see that I can do
+three bops right I can do math and
+science right and I can do 92 88 and 85
+okay it's long right that's called
+that's why it's called the long format
+okay and then again Charlie okay and
+then match math, English, science. Okay.
+And I can do this too. If I can paste it
+here and I can do uh some fancy pasting.
+Okay. I can do transposed.
+There you go. Okay. So, you can see the
+similarity. 8 95 and 82. Okay. And
+something with Diana. So, one, two,
+three. Okay. Math, English, science. And
+then I would have to paste with
+transpose. So that's kind of a uh my
+tricks. I want to transpose the data.
+Okay. Okay. And as you can see that
+these two format contain identical data,
+right? But then you know one is you know
+wider that's called wide. You can see
+that if you have more than three
+subjects uh it's going to go you know to
+the right side. So because you're going
+to have more columns. So that's called
+wide. Right? But again if you you know
+for for this type of data no matter how
+many subjects there are you're going to
+have three columns but if you have more
+than uh you have more subjects than this
+you can imagine that the data is going
+to go down more rows it's going to be
+longer so that's why it's called the
+long format okay
+and and both of them are useful okay I
+don't I I'm not saying that you know
+this one's good this one bad or anything
+right so it just uh depending on the
+context of how you want to um uh uh I
+guess process your data. Okay, but you
+uh let let me show you how you would do
+this in in Python, shall we? And then
+the command is called melt. Okay, so
+it's it's a little bit involved, but if
+you kind of you know relates back to how
+I would do this, then it kind of makes
+sense. Okay, so first I'm going to do
+wide scores. Okay, and then dot melt.
+Okay, melt is like melting into the long
+format. Okay, I don't know if that makes
+sense to you or not, right? And then I'm
+going to do some of the options in here.
+Okay, let me just load it up a little
+bit. Okay, so first thing is I want to
+do the ID variable id. Okay, so id is
+some it's would be students in this
+case. So notice that student uh remains
+kind of the same form because student
+the column student uh doesn't get
+changed right we don't have the the name
+is the same like it's called the ID
+variable or index variable okay so the
+name of the column that stays the same
+this is called the ID var I'm going to
+say that my uh ID var is student okay
+and notice that I keep it in a list. So,
+uh it's possible to do it without the
+list. Okay. But then you know there are
+many many situations where you actually
+want the the the the index column. Okay.
+The column that doesn't change the name
+uh to have multiple columns. It might be
+possible for example you have something
+like name. So if the student have uh
+last name for example let me just why
+can't I insert another table? Okay. So
+let's say if I have like LA like email
+right and then this one would be uh
+Alice you know a.com
+you know like a uh b c d right you if
+you know if you want to melt you know
+just the the data in here right you
+don't want to touch this one so in here
+the long format would also become emails
+in here and then I would do like you
+know a a a you know b c and D something
+like that. So in that case I would say
+that my ID variable it's actually two
+columns. Okay. So the columns that you
+don't want to change uh the name
+basically. Okay. So I'm just going to
+delete email in here.
+Just to make sure I don't confuse you
+too much. Okay. Uh the next thing is
+actually what's called the VA names.
+Okay. Okay. So the w name is uh whatever
+the column that you're going to kind of
+transpose uh or the the name of this
+one. So whatever the columns uh that's
+not the ID variable you have the
+remaining columns right. So so what do
+you want to call the the the column that
+encompasses all of this information. So
+math English and science I would say
+that that columns is called subject.
+Okay. So, so I would say subject and
+again this one you have to do it without
+the list because once you choose the ID
+variable, right, the rest of the column
+name has to go into one column called
+subject. So then uh you kind of have to
+uh that's going to be only one that that
+that you can melt basically. Okay. And
+then the other one is how would you want
+to call the name of the value column
+meaning that you know this thing is
+going to go into this part right but
+then how would you want to call the name
+of this you know you have you know
+freedom flexibility to call it so I'm
+going to call it score okay you can call
+it anything you want okay so I'm going
+to say score okay and this one again you
+can uh name it anything you want and
+then I'm going to um I I guess I'm just
+going to run it. Okay. And there you go.
+Okay. And and you can notice the
+similarity between whatever I have in
+here. Okay. And whatever uh shown in
+here. Okay. And you know when you see it
+for the first time, it kind of takes
+some time to wrap your head around it.
+But actually the thing that's more uh
+common uh I guess from what uh from your
+experience is actually the other way
+around. So going from this type of
+format into the wide format where it's
+almost like a summary of your data.
+Okay. And that's essentially what you're
+doing with the PW table in Excels too.
+Okay. So uh let me actually convert it
+back into um the wide format shall we?
+Okay. Because you know I I would just
+tell you right now that you know if you
+for example if you start working on the
+project uh the data that you download
+from keekle it would probably it's going
+to be in in a long format like this you
+know in the uh in terms of raw data
+usually long format is easier to store
+and generates and then but then uh once
+you do the for processing uh the the
+wide format is easier to analyze. Okay.
+So you typically go from long to wide,
+not the other way around. Okay. Okay. So
+this is what we're going to do. So we're
+going to uh convert from uh back to wide
+format. Okay. And the command is Okay.
+So I need to put this one into the
+another uh data frame called long score.
+Okay. And then I'm going to display it
+or I'm just going to uh just type it in
+like that.
+Okay. So I got the the variable. Okay.
+And if I want to convert it back into
+the wide format, I would just do long
+scores. Okay. Dot Patt. And notice the
+name, right? It's like making a PW
+table. But actually, it's not really the
+PW table yet because Patt uh it's going
+to involve um the aggregations. Okay,
+this thing this today I mean at this
+point we don't do aggregation yet. Okay,
+so uh let's do this. So in order to go
+from uh long to w uh long to wide again
+we have to tell panda which one is the
+column that we want to retain as index.
+Okay. So, think about this. We have uh
+we have this one, right? Again, I want
+to make sure that the column student
+stays the same. Okay? We don't I don't
+want to change it. Okay? So, the uh the
+I would say the index column, right? But
+this one is called the uh oh, actually
+it's called index. So, this one is
+nicer. you know I never really I would
+never really remember the name of the
+arguments but uh it's usually just just
+this type of a just thinking around it
+okay so uh the index column is called
+student again it's a list because you
+can have multiple indices column index
+columns okay or they say identifier okay
+and then what would be the column that
+you want to make the uh into like a
+horizontal right so bar names equal.
+Okay, again that column is going to be
+this one, right? But you don't want you
+don't want to you want to get rid of
+this subject column, but then make all
+the things in here into the horizontal
+uh uh format like this. Okay, so that's
+the that's the job for the second um the
+second arguments are names. Okay, so
+it's going to be called subject. Okay.
+So it's gonna kind like kind of like pew
+what the subject column into like a
+horizontal
+uh uh sequence of columns uh according
+to its values. Okay. And then what would
+be the value name? So what would be the
+the content? So where would the content
+come from? Okay. So the content would
+come from the column called the score.
+Okay. So I want to put the content here.
+Okay.
+So that would be uh no value name
+without the s okay score. Okay and
+that's exactly what I what I will show
+you. What this one I think um there
+would be no s in here. Wait name I make
+some mistakes in here.
+Actually I look in the wrong thing.
+Sorry. It's going to be called columns.
+Okay. Okay. Sorry guys. Columns. Okay.
+Column. Sorry, I look into the wrong
+one. Okay. And again, actually I was
+telling you about the wrong thing.
+Actually, columns can become uh can you
+can use list. Actually, the panda allows
+you to use list because you can have
+multiple uh I guess levels of columns.
+Okay. But what uh but the value is to be
+called the score. Okay. Sorry. Sorry. I
+I was looking at the wrong uh blocks in
+in my notes. Okay. But again, the uh the
+the order is kind of the same, right?
+You're going to do the index and what
+would be the columns that you want to
+transform, right? And then the uh the
+value that we're going to put in in the
+middle part. Okay? And there you go.
+Okay.
+and Panda is actually uh uh you know uh
+keep the the name the subjects in here
+actually that's kind of interesting I
+didn't notice it but then you know in
+Excel you would just have you know like
+math English and science and the subject
+is kind of gone right if you want to
+melt it right but then in uh in Panda
+still keep the the subjects in here so
+that's uh it's kind of Yes.
+Okay. So uh you know the y format is
+useful uh and it's quite easy to to see
+because if you compare uh this two type
+of data you can kind of see that you
+know this one it's actually uh easier to
+understand right I have names and then
+everything's kind of you know easier so
+you know y format is typically shown to
+you you know from data processing but
+then you know what is the b benefit of
+keeping the data like this you know uh
+And I you know I I have two uh use cases
+for you. Okay. The first thing is if you
+keep thing as uh the the long format did
+I say why? I'm not sure. So if you keep
+thing as a long format it's actually
+easier to do aggregation in panda for
+example group by that we all love to
+confuse right so group by is very easy
+in panda if you have long format. If you
+have wide format it's it's kind of not
+possible to do. So say if I want to
+calculate like the average score of
+students. Okay, you can I can do this
+right long score right dot group by
+right I want to group the score uh by
+subject okay and then I want the score
+and then I want the mean of that. Okay.
+Okay. I think it's taking long because
+it's import this seaborn in here, not
+because of the group by. Okay. So, okay.
+And that's that's how I would do it.
+Okay. So, again, if you want to if you
+want to do the same thing with the uh uh
+the Y format. Okay. Again, this one I
+know the syntax is pretty crazy, right?
+But if you kind of relate back into the
+group by uh topics, this is how we would
+do it. Uh it's similar to how you do
+like the wine consumption in each of the
+continent, something like that, right?
+Uh if you want to do it with the Y
+format, it would be like this. You have
+to do wide
+uh wide score, right? And you have to
+kind of do it kind of like manually,
+right? So again I have to do ycore
+English right plus yore uh almost like a
+excel formula I would say right okay
+okay math right and then plus uh ycore
+science okay and then I would have to do
+dot mean
+okay actually I don't have to I don't
+want to do that I actually I want to
+keep it like this okay and then you know
+I can just divide it by three right okay
+and that would be you know kind of like
+a simple ways to do or I can even do
+this right I can say that um wide score
+okay uh mean right create a new column
+basically and then if I do wide score
+okay and so if you want to do it with
+the wide format essentially you are
+creating a new column basically so this
+is how you kind of like you know write
+excel
+formula, right? Uh if you were to do it
+in in spreadsheet, right? Uh although I
+would argue that this one, you know, the
+syntax it's uh it's less convoluted,
+right? But then if you doing some pretty
+crazy uh group uh you know uh processing
+using group by is actually quite um
+quite compact I would say. Okay. So
+there are there are times when actually
+using group by is very convenient and
+very compact rather than just writing it
+out like this. Okay. Uh maybe I would
+say that this uh is less code uh
+required. Okay.
+Right. So that that's one situation
+where you might be interested in uh the
+long format. Okay. Another thing is that
+uh if you use uh the visualization
+library actually keeping the data in
+long formats allow you to do some pretty
+cool uh plot uh pretty easily. For
+example, I can do this. So again we'll
+go through this one later because uh
+today we'll we'll visit the
+visualization library in Python 2. But
+let me show you this one. I can say
+sns.boxplot.
+Okay. And I would say data is going to
+be equal to my long score.
+Okay. And then my X is going to be equal
+to subject.
+And then my Y is going to be equal to
+score. Okay. And there you go. See,
+something like this. Pretty cool, huh?
+Actually, if you want to do this in uh
+uh using uh using the y format, it's a
+little bit more complicated. Uh but if
+you keep your data in long format, uh
+plotting something like this where you
+kind of separate things into different
+subject, uh it's it's very easy. Okay.
+Uh although I mean if you haven't worked
+with the Python library uh visualization
+library that that much, you might not
+kind of like appreciate this fact. But
+for me, I've been working with this for
+a while and whenever I'm plotting, uh it
+turns out that I find myself convert my
+data actually back into the long format
+before I plot because it's so easy to do
+it uh with the uh kind of the Python
+library ecosystems. Okay. So that's uh
+that's kind of the two uh context that I
+that I found useful to keep things in
+long format, you know, but you know in
+essentially uh what you're going to end
+up uh having is you know do raw data
+almost always going to be the long
+format because that's how you know
+database stores data. You know when you
+do the form submissions it's always
+going to be the long format first uh
+almost always. Okay.
+All right. So let's uh let's have some
+more practice with the the long and wide
+format. Okay, so here is the wide
+format. Okay, let me just run this one.
+Right, this is why because we have uh
+kind of like a summary uh we have the
+index within the region, right? And then
+we have the uh separate by month uh uh
+month, right? And then there's like a
+data in the middle. Okay, so I'm going
+to go back into the long format. So
+that's going to be melt, right? So sales
+uh wide okay dot melt okay again I would
+do first which which of the column I
+want to retain okay and that's going to
+be region usually the one on the left
+right but you know you have a choice you
+have m multiple uh indexes index columns
+okay so possible so I'm going to say um
+uh where is it id vas okay equal and
+then in the list I'm going to say region
+Okay, so region stay the same uh in
+terms of the name. Okay, but then the
+one that's going to shin is actually
+this one right here. The rest of the
+column you have to find a name that kind
+of encompasses this data. I think month
+would be the most appropriate. So I'm
+I'm going to write V name equal. Again,
+this one has to be singular because all
+of these are going to appear under one
+column called month. Okay?
+And then the the value what is the name
+of the value column and then you feel
+free to come up with anything but I
+think sales would be because this is a
+sales data. So yeah, so why don't we
+just do sales
+and there you go. I got the uh the long
+format. Okay. Pretty easy, huh? Okay.
+And then I'm going to put this one uh in
+uh sales long. Okay.
+Like that. And I'm going to display it
+just to make sure. Okay. There you go.
+And then I'm going to convert the long
+format back into the wide format one
+more time. That's going to be called
+pivot. Okay. So sales long pivot
+and then again I would have to say you
+know what is the columns that I don't
+want to change that would be my index
+column that would be region the same so
+index equal uh region again in a list
+because you can have multiple index
+columns okay but then what is uh what
+would be the column that you want to
+spread it out horizontal hor
+horizontally. Okay. And that would be my
+month. I want month to go horizontal in
+sequence. Okay. And then so that would
+be columns. Okay.
+Equal. And again, this one I'm putting
+in a list because Panda actually allows
+you to specify to spread out multiple
+columns. It's actually going to be in
+multiple level. So that's pretty uh
+pretty advancing that Panda allows you
+to do pretty easily. Okay, but now I'm
+just keep it simple. Just going to say
+month. Okay, again month come from here.
+So here it's the one that I want to
+spread it out. Okay,
+and then what is the value that's going
+to appear in the middle parts? Okay, so
+value columns is going to be equal to
+sale.
+Okay. And hopefully that will give me
+the long parts. Oops. I think value
+name. I keep um Okay. Value. So I keep
+looking at this at the different uh code
+blocks. Okay. Because I I don't remember
+the name of the arguments exactly, but I
+kind of I always kind of base on these
+three concepts always. What is my index?
+What are the columns that I need to
+transform? And then what is the value? I
+think that that's uh that's kind of my
+my approach to this uh melt and pivot.
+Okay. So, uh let's continue, shall we?
+So we have uh I have couple ones couple
+example for you to see. Okay. So this
+one uh rating data it's a longer uh uh
+larger data. Again let's uh let's check
+it out first. This one it's actually
+it's going to be long starting with the
+long format. Okay? And then I want you
+to convert into the wide format. Okay.
+All right. So let's let's do it. Okay.
+Again if you go from long to wide it's
+called pivot. Okay. So uh the name of
+the data frame is called rating long.
+Okay. Dot pivot.
+Okay. Again three things. What are the
+columns that I want to retain? Okay. I
+think customer would be uh would be uh
+the one that I want to retain. So that
+would be uh index called customer. Okay.
+Again in a list you can have multiple
+index columns. Okay. And what would be
+the columns that you want to spread out?
+Okay. So product something that I want
+to spread out horizontally. Okay. So
+columns going to be equal to in a list.
+Again uh you can do multiple columns. Uh
+and then that will be product. Okay. And
+then what would be the value that you
+put in the middle parts. Okay. the co uh
+the value is going to be equal to
+rating. Again, this one has to be
+singular, not in a list because you only
+have one type of values. Okay, and
+hopefully that will give me the
+uh the wide format. Okay, again, you
+know, it's much easier to look at,
+right? I mean here, right? Rather than
+the long format. Okay, so I'll put it
+back here.
+All right. So, let me show you how you
+would actually convert it back into the
+the um the long format from this part.
+Okay. So, let let's try one more time,
+shall we? And you're going to see that's
+there's a little bit of complication you
+have to take care of. Okay? because this
+one I intentionally want to show you
+this one. Okay. So, let's just do our
+first the thing that we have learned so
+far. So, uh I should uh put this into
+another uh uh variable called ratings
+wide
+like that. Okay. And then run it one
+more time. Okay. So, I'm going to
+convert this rating wide into the long
+uh format again. So rating y dot melt
+right
+with s okay
+and let's let let's do the same thing
+like what is the column that I want to
+retain that would be customers right so
+uh okay I think I should display
+uh rating y
+there
+Okay. Okay. Let me let me run it one
+more time because I want to show you
+this. Okay.
+Okay. So, I want to I want to convert
+this back into the long format. Okay.
+Okay. And I don't need this one at
+anymore because it's too long. Okay.
+Okay. All right. So, let's I can
+continue. Okay. So, the columns that I
+want it's actually called customer,
+right? So, I would say that um ID var
+not this one. ID vase equal uh customer
+okay and again this one in a list the
+best way to make sure that I'm aware of
+the multiplicity okay so the word names
+okay it's going to be equal to product
+right again I want to find the name of
+the columns that encompasses this thing
+right here so I think products would be
+uh appropriate Right. Okay. And then
+what would be the name of whatever the
+value that are in the middle parts?
+That's going to be called rating. Okay.
+Uh I think that's called uh value name.
+Okay. So see the name of the arguments
+never ring a bell for me. I never
+remember it uh specifically but I just
+kind of remember this this uh this
+methods of proc uh of chain of thought
+dots. Okay. So I'm going to say uh
+rating. Okay. So again, I'm I'm I'm I'm
+flexible. I'm free to come up with the
+name of this column. Doesn't have to be
+rating. Okay. If I run it, I think it's
+going to give me error. Okay,
+there you go. That's the errors in here.
+Okay, and the error says that you know
+um it cannot Okay, so uh check this one
+out. You know this part. Okay, I'm
+saying that I want the ID variable to be
+customer, right? Which is here. But then
+the panda doesn't tell tells me that
+actually it cannot find the columns
+named customer.
+This is kind of weird, right? We just
+saw that there is the column name
+customer. So why does it say that it
+cannot find the column's name customer?
+Okay. And the reason is that actually
+pandas makes uh this distinguish between
+two types of kind of like columns. One
+would be the index column and the other
+one is just the regular columns. Okay.
+So normally if you start with the wide
+format okay so let's let me just go back
+here. Okay. If I start with the wide
+format, notice that you know my index
+the things that I don't want to change
+right it's actually a part of the
+regular columns and panda gave me
+another index column which I don't care
+so I don't care about 0123 right I care
+about region that's the one I want right
+and this one you feel uh the things that
+we did works perfectly right but then
+once I you know I came across this type
+of uh transformation. So I transform
+from long to wide. Notice that actually
+my data frame uh has like the the the
+the column named customer now become a
+special column. This is the index
+column. Okay. So the regular columns for
+data for Panda to look at is actually
+just product A, B and C. There is no
+regular columns called customer anymore.
+Okay. So that's why this melting does
+not work. Okay. So in order for you to
+melt uh you know uh in a way that we did
+before, you kind of need to convert this
+columns in here which is the index
+column in terms of like containing the
+row index indices. Okay. Back into like
+a normal columns first. Okay. And this
+uh this process I did it all the time.
+But I just have to rem I just have to
+remember that okay now I need uh my kind
+of like a customer columns to become
+like a normal column so that panda can
+find it. Okay so panda doesn't doesn't
+treat the index column as like a the
+regular data per per se. So that that's
+why it's giving me this error. Okay. So
+what I need to do is actually I'm going
+to I'm going to uh comment this out for
+now. Okay. But what I I have to do first
+is actually I need to do this. So
+rating.
+Okay,
+I'm gonna this take this play out. So
+this is my uh regular data after I
+convert into the wide format. Okay. Uh
+notice that my customer column looks a
+little bit different, right? Uh so this
+is not the uh the regular columns yet. I
+need to convert my index column into the
+regular column. So this one is going to
+be called reset index. So this method I
+use it all the time. Okay. Whenever
+there's some transformation or there's
+some uh process in panda, it might be
+possible that some of your data or
+columns going to be turned into like a
+special column like this called the
+index column. Okay. So if I want to make
+it back into the normal column, I do
+reset index. Okay. So if I run this you
+can see now the now my data frame looks
+kind of normal right I have another
+column called customer okay but uh you
+know it's almost normal like if I only
+look at this part then it's almost like
+the same right uh which I mean typically
+this is fine you know but I do I
+actually I really don't want this column
+in here this name product it's kind of
+it's kind of extra like it's uh it's not
+really meaningful or anything like
+there's no product one uh 012. So what I
+can do is actually I can do uh keep
+equal to false.
+Okay. Oh sorry not keep drop equal to
+false. Okay.
+Actually I have to say true right?
+Sorry. Oh okay. So actually no I have to
+drop false. Okay.
+Okay. Okay. So, uh actually, okay. I I
+was confused for a bit, but okay, I got
+it now. So, yeah. So, it's true that my
+uh my data frame uh actually contain all
+the data that I want. But, uh this part,
+this one is something a little bit
+extra. So, I have to remember if I don't
+want this, I can drop it. So, drop.
+Okay, there's another method called
+drop, right? And then I can say columns
+equal. Okay. I just say the name like
+product.
+Nope.
+Not found in axis. Oh, okay. So I guess
+uh Oh, okay. Okay. I see. I see what it
+means. So sorry I cannot drop because
+the I think this this column is an index
+column. Okay. So I think this is fine
+for now. I think you don't have to care
+to I think if you want to change it this
+product into something else, you have to
+set the name. I think that's the index
+name. Let me try that. I think index uh
+okay rating wide equal. Okay. And then
+I'm going to say display rating wide.
+Okay. So right now it's the same, right?
+But then I can say um rating
+doy index.name name equal like something
+else like index or something.
+Yeah. Oh, now it's becomes like this.
+So, yeah, I Okay, I I don't want to be
+uh testing this one in front of you. So,
+uh I'll I'll I I'll go research it
+myself how to do this. But usually this
+is fine because you all you need is
+actually this part right here. Okay. And
+okay, so once I got this one, I can
+actually run this uh this code right
+now. So this one will work because the
+customer is here as the regular columns
+and then the rest you can do it too.
+Okay. So let's try it.
+Nope.
+Customer
+rating Y reset index. Okay. Let me drop.
+Okay.
+false.
+H interesting. I didn't expect this.
+Okay.
+It doesn't find customer but I also have
+I already have customer. Hm.
+Interesting.
+So this one I don't expect it. So let me
+let me let me tackle this one a little
+bit. If if I cannot then I'll uh I I'll
+I'll do it uh during the break. Okay.
+And come back uh come back to it. Okay.
+I don't want to bore you too much uh
+when I try to figure out the bugs. Okay.
+But this is very interesting. I cannot
+do this one.
+Not present in the data frames. H. Okay.
+Okay. If I were to do rating wide dot
+columns I dot columns. Okay. See it has
+Oh, okay. So it's then index. Yeah, it
+should be fine, right? Value. Yeah, it's
+already have customers in here.
+H
+misspell. Nope. Okay. So, I don't
+understand because I already have the
+columns in here. So,
+okay. Okay. I'll you know what? I'll I
+I'll looked it up or I'll test things on
+my own during the breaks and I'll I'll
+come back. I I'll revisit this thing one
+more time. Okay.
+Sorry about that. Okay. So uh so far so
+good right we have uh using the melt and
+and p for for for a bit right but
+actually there is a little bit of
+complication uh or actually the real
+data is more complicated than this okay
+so let me show you this okay again I
+want to show you that if I have this
+thing right and I want to maybe I can do
+it in excel first so sales long
+dot to excel cell.
+Okay. And then I will sales long
+sxs. Okay. And then index equal to
+false. I don't need index in here.
+Sales long. Okay.
+Okay.
+Let's see if I want to uh so again this
+one is my uh my data is actually in the
+long format, right? I want to make into
+the wide the format. Okay. So if I want
+to do this, I think might be um I think
+it might be nice if I have uh the
+product. Okay. So usually I just do the
+left uh column as the uh the index. So
+I'm going to say product. Okay. Right.
+But then I have three things in here.
+Okay. I have apples and banana. Okay.
+Okay. Right. Apples and oops. Sorry.
+Apple and banana. Okay. But then I want
+to kind of peward this thing, right? So
+this one has to go horizontal. Okay. So
+my I have Alice and Bob. So this one
+will be Alice and Bob.
+Okay. And my sales is actually going to
+be something that happens in here. Okay.
+So let's let's try to find the uh the
+sales uh with Alice and Apple. Okay. As
+you can see here that there are actually
+two rows in here. One is here and
+another one is s it here.
+Okay. So I only have one one uh one cell
+to put the values in here. So I have one
+candidate which is 100 and I have 120.
+Like how would I do it right? you know
+if like I I cannot put 100 and 12 and
+120 together if I don't specify how
+would I process this two value actually
+there are three values in here right
+there are threes in here okay so there
+there are three values in here apple and
+Alice okay so how would I want to do how
+you need to aggregate this three value
+there's no way you can put three things
+in one box Okay. So you either have to
+do you know maybe you can do summation.
+So that would be uh 330.
+Okay. So you sum this three value
+together in order to get this one one
+things in here. And this is this one is
+called is called aggregations and this
+is actually called patt table. Okay. So
+when you do p table like you do it in
+Excel uh you are allowed to perform some
+aggregations whenever you have you know
+the same multiple value that you need to
+put into one cell like this. Okay.
+So let's let's do another one just uh
+just to show you. Okay. So I'm going to
+move this thing out and then just going
+to move it back.
+Okay. What about Bob and Apple? Okay. Do
+I have Bob and Apple? I don't have Bobs
+and apple. I only have bananas and Bob.
+Right. So again, let's do banana and
+pop. So we have three things in here.
+Okay. And we have three values in here.
+So how would you want to do this? Right?
+We're putting it we are putting it in
+here. So you can do again summation.
+Okay. So that would be 380, right? uh uh
+380 480 and 5 530 I I guess something
+like that. Okay. And this would be uh
+blank or empty. Okay. Something like
+that. Okay. So let's see if we can do
+the same thing but uh in Python. Okay.
+So that would be called the pwatt table.
+Okay. And in here I was uh I was I was
+showing you that if you actually try to
+do the pwatt. Okay. the the similar to
+how we did it here. Okay. So this is uh
+trust me uh want to index as the
+products right I want to expand my
+salesperson horizontally and I want to
+put the sales in here then you are going
+to have some error okay and if you read
+the error you can say that there are
+there are duplicates entry okay uh and
+essentially what it means is that there
+are multiple value that it needs to put
+in here and it cannot do that without
+the pwatt just the pwatt uh
+transformation you have to do P what
+table. Okay. So I'm going to comment
+this one and remove the the error. Okay.
+So we'll use the pwatt table instead.
+Okay.
+So uh when you do the pwatt table the
+command will be called pwatt table. So
+sales long. Okay. Pwatt. Oh where's my
+sales long? In here. Okay. Sales. Oh,
+long like this. Okay. P what table. See,
+it's a diff. So, so uh note the
+different right between if you would do
+just the P what or P what table it's
+different. Okay. So, P what table is
+going to require more uh specification
+right? But uh the first uh three things
+going to be the same. Okay. So, what
+what is your index column that you don't
+want to change? Okay. So, index equal
+product. Okay. And what would be the
+column that I want to spread
+horizontally? Okay. Columns
+would be equal to saleserson.
+Okay. Listen, Bob, I want to spread it
+out horizontally. Okay. And what would
+be the value that I want to put in the
+middle part? So that would be values
+equal to sales.
+Okay.
+If it just like this then I don't think
+it works. Okay, let me try to run it.
+Okay, because this is the same
+information as the one where we where I
+show you there's some errors in here.
+Okay, so let me try this one. Actually,
+it works. You know why? I think it just
+default into the mean, right? Okay, but
+you know, I don't want to do that,
+right? This one is wrong. Okay, so it's
+actually uh I guess I guess smart enough
+to just assuming I want the mean value.
+Okay, but I don't want the mean value. I
+want the aggregation function to be
+equal to sum.
+And there you go.
+Okay. And I got similar things to what I
+have over here, right? This one. And oh,
+not this one. But here you go. Pretty
+cool, right?
+again you know I think p what table it's
+uh it's pretty nice in Python because
+you uh if you recall I don't know if you
+recall but if you learn with a right uh
+you have to click a lot in order to do
+the pwatt table but now you just do like
+one command it works okay so it's good
+for automation basically you can
+automate the creation of the pwatt table
+in Python
+all right Okay. So, let me just try
+something else. There are many uh ways
+you can do aggregation. So, that one's
+going to be uh quite neat. So, sales.
+Okay. Uh wait.
+Okay. So, sales long. Okay. That's what
+I want, right? Uh dotp table.
+Okay. Again, I want to do what would be
+my index column that I want to touch
+index equal
+uh product. Okay. That that one I want
+to keep, right? The one that I want to
+spread it out columns equal saleserson
+person.
+Okay. And values. What would be my
+column? The value that's put into the
+middle part. Okay. That would be sales.
+Again, if I don't do anything, I just
+show you that it default to the mean
+aggregation function. But I can specify
+it uh explicitly
+act fun equal mean. And there you go. I
+got the mean. Hopefully that's right.
+Okay. And you know there is no reason
+for you not to try other things. For
+example,
+max. How about max?
+Okay. How about mean? Okay.
+How about count? I can even count too
+like how many duplicates I have you know
+it's pretty cool first the first thing
+the last thing there many things you can
+do okay in terms of aggregation and mind
+you you can even create your own
+aggregation function which is the uh def
+uh create your own function too. Okay.
+So,
+all right. So, uh let's try something
+that you know substantial uh in terms of
+the data. Okay. So, this one is going to
+be adult. Uh okay. So, let let me load
+this one again. You need to have your
+data in this uh folder. Okay. You have
+to have the data folder along with
+YouTube. Okay. So, wow. That's a lot.
+Okay. I think we went through this data
+last time or something. Uh I'm not sure.
+Maybe not. Okay. But never mind. Okay.
+So maybe I can use the pew table again.
+This data is actually in the uh in a
+long format per se. Okay. And I I want
+to kind of pe into the wide format for
+uh summarize or uh for you know
+analysis. Right. So let's do it. Okay. I
+do.info. So you can see that there are
+3,000 rows. Uh all of them has nonzero
+value. So that's good. uh non-now value.
+So that's good. Okay. And the columns
+are here. Okay. So maybe I can do some p
+table like you know you would do in
+Excel. Uh but this one actually required
+more I guess more mental power because
+you don't see things right away. You
+have to kind of uh visualize it in your
+head first. So it's definitely harder to
+to create in terms of like the code,
+right? But you know once you did this
+you can automate yourself very easily.
+All right. So I want to create a patt
+table to analyze age by occupation and
+work class. Okay. So this one for
+example I can do adults dop
+table. Okay. Again what do I want to
+keep? Okay.
+I want to keep or show the index which
+is my education.
+Okay. So
+wait I say occupation. I think this one
+I make mistakes. I should say education
+because my in my solution I want to do
+education not occupation. Okay. Okay. So
+my education would be kind of like the
+uh going in in a column. Okay. But what
+I want to spread out is actually gender.
+Okay. So actually my uh my uh
+instruction is wrong. Okay. I want to do
+gender. Uh so my columns the things that
+I want to spread out is going to be
+equal to gender. Okay. So, uh, education
+and gender in here. Okay.
+And I want the value. So, the things
+that I want to put inside be equal to
+hours per week. Okay.
+Hours per week. Okay. And I want you to
+see the mean. So, act funk equal to
+mean. And you can see how cool this is.
+And error. Thank you. Okay. hours per
+week is wrong because I forgot the the S
+in here. There you go. Pretty cool, huh?
+So, you can see that um Okay, so gender
+male and female. Okay, so education. So,
+which one has the maximum hour per week?
+Just for looking at it just quickly, I
+would say I see the number 46 in here.
+So, yeah. So first to fourth grade
+female has the average uh the highest
+average of hour per week something like
+that. Okay. And again let me kind of
+show you around if if I keep changing
+things like how would it look like? I
+think that would be the best uh for
+educations. Okay. So I can increase I
+can add more index columns and you can
+see what happens. So let me see um
+education and maybe I can say race
+in here.
+Okay. And now you can see that it's
+almost like a pew table, right? It's
+going to separate things by uh kind of
+like a two two layer, right? So you'd
+have education first and the rest is
+kind of the second part, right? And then
+there are uh separate by kind kind of
+like sorted by uh categorized by fe by
+gender. Okay, it looks a bit more
+complicated now. But you know it's uh
+it's not bad, right? What happened if I
+were to do um multiple columns in here,
+right? But to to make it less daunting,
+I would just delete my risk one more
+time. But I want to do gender and race.
+Maybe what would happen here? Okay. And
+as you can see that now it's going to
+finding all the race as a female and all
+the race as a male and then uh you know
+categorized by the education and these
+are all the mean of the work hours.
+Okay. So you can see how powerful this
+is, right? I mean I mean uh to to be
+fair, you can do something like this in
+Excel P too. And I would I would argue
+that if you want to do the exploratory
+data in Excel, it would be more I guess
+more intuitive, right? But then once you
+know what you want, if you know what you
+want and you want to generate it quickly
+or automations, I think this part is so
+concise. It's so fast to do. I think
+that that's my uh that's my uh my
+suggestions is that you know use the
+tools according to you know its benefits
+right so I think people table and excel
+is pretty good too for uh just trying
+around this one it's less intuitive but
+much faster to do and with automations
+okay so let's try something else I want
+to create the p table to analyze age by
+occupation and work class okay so this
+one is what I actually this is the
+correct instruction. Okay, so I'm going
+to do adult right dot patty table. Okay,
+and again I want to do first what is my
+index? Okay, what do I want to keep or
+show? In this case, I want to do
+occupation.
+Okay, and then what are the columns that
+I want to spread it horizontally? Okay.
+columns equal work class.
+Okay. And what are the values that I
+want to put in the middle? Okay. So
+values equal age. Okay. And how do I
+want to aggregate this? Because
+sometimes I do have duplication, right?
+So I want to do mean.
+And there you go. Pretty cool, huh? So,
+let's uh let's try to find the answer to
+this one. So, what what would be the the
+highest age? Okay, for uh in terms of
+occupations and work class, if I kind of
+scroll through this quickly, I would
+say, you know, there are 55s in here.
+So, transport, moving, and federal
+government, something like that. Okay.
+So, that's how you would kind of analyze
+the results from this. Okay.
+And I think I want to show you this one.
+Um it might not work but I just want to
+try. Okay. So what happened? Can I just
+input multiple aggregation function?
+Does it allows me to do?
+Actually it does. Pretty cool, right? So
+right now if I actually uh using the
+aggregation function in a list actually
+it will do the mean first and the max
+later with all the columns in terms of
+the uh the work class. It's pretty cool.
+Okay. I know that it can do this, but I
+I don't remember the syntax, so I just
+want to try it real quick. And it works,
+too. So, pretty cool. Okay. All right.
+So, uh yeah. So, let's take some uh five
+minute breaks. I we'll rejoin again in
+about like five, how about 10 minutes
+break? So, 5:40. Okay. Let me take some
+time to figure out the one one one error
+I had. Okay. I'll see you uh in a
+minute. Thank you.

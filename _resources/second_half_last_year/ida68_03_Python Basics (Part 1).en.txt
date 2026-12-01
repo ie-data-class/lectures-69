@@ -1,0 +1,805 @@
+Okay. So, next stuff uh I'm going to go
+through Python basic Python. So, um
+assuming that you had you know basic
+Python uh you know in your in your class
+uh at to to certain extent but I'm going
+to go through everything from the
+beginning again but in a much uh faster
+pace as if I were to teach a new you
+know the new beginners. Okay. Uh you can
+let me know if I'm going too fast too.
+Okay. So this is for learning. So if I'm
+not at the right pace, you can also let
+me know and I'll I'll I'll adjust my my
+pace. Okay. I I do tend to go fast. Uh
+if nobody shout anything. So uh so uh
+make sure you you stop me. All right.
+And from now you can choose whatever
+tools you want. You can run it from
+Google Collapse. Uh I would recommend
+that you try running locally. It's
+actually much more responsive. Okay. All
+right. So, in order to do that, we're
+going to go to basic Python. So, this is
+another link for me. If you still
+remember my link, it's this one right
+here.
+Okay. Okay. Uh this one, it's just the
+uh the zip file. So, you can download
+this to uh to your local computer if you
+want. Okay. Um for example, I download
+this exercises. Okay. And if you click
+on it, then there's a download button
+right over here.
+Okay. You should be able to download it
+from this button.
+Okay. So, uh you can download both.
+Okay. Solution and exercises,
+right? And and once you did that, then
+you can uh extract whatever the zip file
+content into your folder. So for
+example, if you already have your data
+folder available, you can uh you can
+extract this for example like the
+exercises. Yeah, you can drag it into
+the data, right? And you can also
+extract the solution into the data
+folder, right? So right now if I'm
+looking into my folder, you know, I have
+exercise and solution ready to go like
+this.
+See?
+So essentially you want to drag whatever
+I have in the zip file into your
+workspace right into your folder and
+then if you come back to VS Code it's
+going to show it like this.
+Okay. Uh if you have problem downloading
+uh the download button it's actually
+here.
+That's the download button. Okay.
+Okay, let me show you one more time. I'm
+going to go to my
+&gt;&gt; Okay. All right. So, uh, so right now
+I'm going to my zip files right here.
+Right. And I can extract the stuff in
+the zip file into the folder into my
+workspace folder. Okay. And notice that
+I don't drag things into VS code
+directly. I just drag into the uh
+window. I'm using window explorers for
+now. So I'm dragging exercise in here.
+Right? And I'm also dragging the
+solution extracting the solution folder
+into my workspace. Right? And once I did
+that and I come back to the VSS code
+then you can see that I have this you
+know all the files ready to go and I can
+click on any of them and you can even
+try running it too if you want to check
+if you know it's working right.
+Okay, let let me go help you soon. Um,
+I'm setting up my stuff, too.
+&gt;&gt; Okay, I'm here to help.
+Okay.
+&gt;&gt; Uh, okay. You want to extract first.
+This one is a zip file. Okay. So,
+&gt;&gt; okay. This one, for example, this one
+goes in
+here.
+This one go here. And if I open VS Code,
+you see this. Okay. Can you can you can
+do that with the other one? The
+solution.
+&gt;&gt; Uhhuh. This one you can close. No
+problem.
+&gt;&gt; Okay. Uh it's a folder. So, uh they
+Okay. Your folder is here. Okay. I'm
+going to drag like this.
+And if I go to here, then all the files
+are ready to go. Okay. Uh, hold on.
+Okay. Can I can help?
+&gt;&gt; Okay.
+&gt;&gt; I need to find where your
+Okay.
+&gt;&gt; Okay. Don't worry about this one. Okay.
+Exercise goes in here. And then now
+&gt;&gt; there you go.
+&gt;&gt; You can do that with the solution one.
+There's a there's another file called
+solution. You can do the same thing.
+Okay.
+&gt;&gt; Okay.
+Okay. Expect expect
+I'll let you guys do it.
+&gt;&gt; Okay.
+H.
+&gt;&gt; Okay.
+Please,
+&gt;&gt; please let you go.
+&gt;&gt; No, no, let let me let me start for a
+bit and I'll let you go.
+&gt;&gt; Yeah, you're good. Exercise. No
+exercise.
+&gt;&gt; Uhhuh.
+&gt;&gt; Not this zip file. You cannot open the
+zip file. You have to open the actual
+file. IP YB.
+&gt;&gt; Oh,
+&gt;&gt; that one. The first one. Click there.
+There you go.
+&gt;&gt; Okay.
+You know what?
+&gt;&gt; Okay, everyone's good to go. I will go
+through maybe couple ones and I'll let
+you go. Okay. Hopefully before 7,
+right? I mean, aren't you guys isn't
+always like this or you always have a
+early uh finish?
+&gt;&gt; It's always early.
+&gt;&gt; When do you when the class usually ends?
+6:30.
+&gt;&gt; 6:30. Wow. I didn't know that.
+&gt;&gt; Okay. I didn't know that. Okay. I'll
+I'll adjust my time accordingly. Okay.
+But I don't want to I don't know. I
+don't want to spend, you know, uh I have
+a lot of stuff to cover. So bear with
+me. Okay. All right. So, Python, you all
+know it's a programming language. And in
+that case, you can do some calculations
+obviously, right? I can even do 1 + 1,
+which is kind of dumb, but you can do
+it. So again, if it's a new file and you
+start running, it's going to ask you for
+the engine, the kernel. So please select
+the right kernel. All right? And I can
+start running it right now. See, I got 1
++ 1 equal to something like that, right?
+So, so first programming language should
+be able to do computation.
+So make sure that you can run something
+right and next thing is you know you can
+have variable which is the place to
+store your data right so I'm going to
+say that my age equal uh int equal 25
+because 25 is an integer so integer is
+the data type that is you know has no
+decimal something like this so I can do
+like that okay and write right away. Uh
+I can show you uh the the useful window
+uh useful context menu to look at. I can
+go to my terminal. Okay. And new
+terminal. Let me show you this one.
+Okay. And I can always go to this
+Jupiter tab right here. Your terminal
+will have this Jupiter tab. Okay. And if
+I go to my Jupyter tab, you can see that
+I can inspect my variable that I just
+that that I just run. Okay. because I
+have uh my age equal 25, right? And then
+if I run this, I will have this thing
+appearing on my context window. Okay, so
+that's something that you can use to
+explore uh your your variable in your
+memories. Okay, if I were to make
+another uh uh do something else, right,
+I can do, you know, uh year equal 2026.
+And as you can see that the year just
+comes up onto the the variable windows
+right away. So use that to your
+advantage.
+&gt;&gt; Okay. You do you see this uh variable
+panel? It's quite useful actually.
+&gt;&gt; Okay. Ah let me let me tell you one more
+time. Okay. For for the class. Okay. So
+how do I go to this particular windows?
+Right.
+First
+uh let me show you this one. So, so
+normally if if your Windows is like
+this, there's no terminal. You want to
+bring up the terminal, right? So, we're
+going to go to this terminal and new
+terminal. So, try this one first.
+Okay, let's go to menu terminal, new
+terminal. Okay, and once you got the new
+terminal, you should be able to see the
+tab called Jupiter. So first, so right
+now there's uh it's default to that
+terminal tab, right? But you can always
+click at the Jupiter tab in order to see
+uh the variable in your file. Right? Oh,
+new memory.
+Good.
+&gt;&gt; Okay, let me show you.
+Wait. Oh, you're not in the right
+workspace. So, let me let me fix that.
+Okay. Right now. Okay.
+&gt;&gt; Uh, this one.
+Okay, you need to be in the right
+workspace. This one data.
+&gt;&gt; And now you can start the terminal.
+And now this is the place. Okay, so if
+you run
+Okay, if you were to But I want to open
+Oh, wait. So where is your You need to
+download my file.
+&gt;&gt; It's in different folder, right? Okay.
+Can you uh can you close this window?
+Oh, okay. Fine. You can open folder,
+too.
+Okay, you can open either of them. Uh
+but not not like this. Okay, let let me
+help you with this.
+&gt;&gt; Okay.
+&gt;&gt; Uh let you I need to close.
+Okay. I need to move this one here.
+Okay. And then I'm going to open
+Okay, see there you go. So now you have
+all of this, right? And then you can
+start running for example this one
+and comes here. Okay.
+Okay. So this one is hanging. I don't
+know why, but usually restart works.
+&gt;&gt; Huh?
+&gt;&gt; Restart the software works. Usually what
+I found.
+&gt;&gt; Uhhuh. Okay.
+&gt;&gt; Not sure but it's working. See?
+&gt;&gt; So can you do uh can you do 8 equal 25
+and then run?
+Right. And then if I go to terminal and
+new terminal and then you do Jupiter
+then you see 25 the value comes up. Did
+you got it?
+What? Hello.
+&gt;&gt; Not this one. This one.
+&gt;&gt; Wait, where's the web browser? Okay. Oh,
+under here.
+&gt;&gt; Oh, okay. Um, I think you should
+restart.
+&gt;&gt; What?
+&gt;&gt; It's okay. Don't worry. It's It's fine.
+It's fine.
+&gt;&gt; Okay. Ah, okay. In process. Okay. You
+need to
+Okay, this we have to do it the hard
+way.
+[laughter]
+&gt;&gt; I don't want to wait.
+Okay. I'll I'll come back for you later.
+Okay.
+&gt;&gt; Okay.
+&gt;&gt; You have not maybe you have not Oh, it's
+loading. Okay. Um H connecting. Okay.
+So, so this is uh this is the part where
+the software is hanging. So let me try
+this.
+[snorts]
+&gt;&gt; Okay, now it works. Okay, it works. So
+sometime it does that. So the com the oh
+computer usually have this problem. So
+yeah that's why
+ah you already uh if I hit this
+this is okay weird am I
+usually restarting works
+&gt;&gt; your keyboard
+not Okay.
+&gt;&gt; Huh?
+&gt;&gt; Can I sit? I don't know why. Can I Can I
+sit? Can I sit? I want to check
+something.
+Okay.
+For some reason it's saved automatically
+after type.
+&gt;&gt; Must be some settings in here.
+&gt;&gt; Ah
+off.
+I don't know who did this.
+There you go. Some bit. Somebody had
+this setting on. This is weird. Okay.
+For you. Oh, for you it works, right?
+Okay.
+&gt;&gt; Okay. So, let me let me continue, shall
+we?
+&gt;&gt; Okay. So, next stop I'm going to declare
+height. Okay. So, I'm going to say
+height. Oh, and another way that you can
+uh uh inspect your variable type is
+called type. Okay, I can do type of h
+int. Okay, and if I print this out, I
+can put it in my print. Okay, and if I
+run it, so uh if I run it, then it will
+say it's an integer. So another thing
+that you can do uh but for you uh I
+guess for this class this is not that
+important but sometimes you might want
+to check what is your variable type you
+can do that too. Okay.
+Uh next up we can do height equal. So my
+height is 170.2
+as as you can see that right now I have
+the decimal and this variable is going
+to be float. Okay. So again I want to
+bring my terminal up. Okay.
+Okay. I can open terminal and my
+Jupiter. You will see that my height is
+a float. Okay. Float mean meaning that
+it has decimal places. Okay. So integer
+has no decimal. Float has decimals.
+Okay. Height.
+Again I can also verify this height with
+type okay type of height
+height right and if I run it okay you
+will see that it's called floats right
+okay so something like that
+and uh and a good and a convenient
+shortcut for running a cell is to do
+ship enter so you see I don't have to
+even click the play button I can just do
+ship enter to run my cell also something
+that uh you might want adopt later on.
+Okay. So, next stop is going to be the
+name. Okay. So, name is Nitran. Okay.
+And again name is going to be string,
+right? String is a character. So, my
+name is a string. Okay. So, uh so the
+data type that you will be dealing uh
+primitively would be string, int and
+float. Okay.
+And again if I were to print a type then
+it will just say string right print okay
+type of name okay it will be string
+something like this
+okay next up uh I just want you to try
+this one so just a calculation Right? I
+have a calculation of slope and
+distance. You know, I can also do this
+right now. Okay, just to make sure I
+don't spend too much time on this. Okay,
+so if I want to calculate my slope, I
+want to do slope, right? Equal
+uh the the the top part would be y 2 is
+going to be 10 - 2. Okay, divided by x2
+- x1 is going to be 6 - 2. So you would
+do this similar to how you would do it
+in the calculator, right? Oh, and by the
+way, all of this is already in my
+solution. So if you were curious, if I
+go too fast and you don't want to stop
+me, I already have my solutions in here.
+Okay? So you can also consult that one.
+Okay? Uh this is my slope and my
+distance
+would be so right now I want to do the
+inside first. Okay. So the inside would
+be x2 - x1. That's going to be uh 6
+minus 2. Okay. And the square in Python
+would be double star. So power is going
+to be double star power of two. And plus
+y 2 minus y1. So that's going to be 10
+minus two. And then square. That be star
+square. Okay. And then but then the rest
+you need to do the square root. So I
+want to wrap the whole thing with
+another star star and then 1/2.
+Okay. So so notice that it looks kind of
+strange, right? If you were to use
+another calculator like use calculator,
+it would be the the hex sign for the
+power. But for Python, we don't do that
+per se.
+And again in Python, we don't have uh
+natively we don't have the square
+function. So we have to use this one.
+Although you know uh I will show you
+another way once we go to numpy. Okay.
+So numpy is pretty convenient for for
+this.
+Okay. I don't want to spend too much
+time on this one because you probably
+don't do this uh manually. Okay. You
+will use another library to do but this
+is the the calculation that resemble the
+formula uh on top. Okay.
+Okay. Uh, another one is floor division.
+Uh, might be useful later on. So, if I
+do floor division, then it's going to be
+the double uh the double division. Okay.
+And this one is the uh I don't know it's
+called floor division. So, how many
+times three can seven can be divided by
+three? It's two times. Okay. So, you can
+try uh something else. For example,
+maybe 11. So uh you can divide 11 uh
+three times and you still don't get the
+decimal something like that. Okay, this
+flaw division.
+Okay, next up is you know you can also
+ask Python a questions if the number is
+even or odd. Okay, so let's do that.
+Right? So if I have number equal four,
+how do I check whether this number is
+even or odd? Okay. So that's when you
+might come across this uh this
+requirement. So basically I can do this
+number right and there is the modulo
+operator and then two. Okay. So if I
+were to do this that means that I want
+to see what is the remaining of number
+uh divided by two which is zero. Okay.
+You can try five. If you have five then
+uh five divided by two you will have the
+remaining of one something like that.
+Right? So I can also check whether the
+number is even or odd uh by this using
+this modulo operator. Okay. But I want
+to ask Python if this is true or false.
+Right? So this one give me the number
+but I want true or false. So I can have
+what's it called? The logical operator
+which is something like this. Equal
+equal. Okay, if I say equal equals zero,
+that means that I'm asking Python
+whether the left side is equal to zero
+or not. Okay, that's the logical
+operator. Okay, and this one's going to
+return me true or false. As you can see
+that this one is false. So that means
+that it is uh an odd number, right? But
+if I if I start with this the even
+number then it will become true. Okay.
+So uh you can also experiment with other
+type of logical operator. For example, I
+can ask Python whether the remaining of
+the number by divided by two is not
+equal to zero. Okay, I can also do that.
+Uh that means that is not equal. So it's
+going to tell me the opposite answer.
+Something like this, right? I can is I
+can also ask Python if the number is
+larger than five or not. That's another
+way I can do. and it's gonna tell me
+true or false, right? And you can also
+ask if it's larger or equal to five.
+Okay? Okay. So notice that if it's
+logical operator,
+uh the answer is going to be true or
+false. So that's something that you can
+use in your uh conditional statement
+later on. Okay.
+All right. Next. Am I if I go too fast,
+let me know. Okay. Okay. Okay. So next
+stop string is another kind of a tricky
+things because uh as opposed to like
+number. So number usually doesn't have
+length but the string has a concept of
+how long it is. Okay. So sometime you
+might want to check it. So if I have a
+string that is called uh python right I
+want to check how long is this. I can
+have uh a function called len right and
+then I put the string inside. If I hit
+enter or I run it, it will say that this
+particular string has the length of six
+which mean that it has six characters.
+Okay. So you can try you can uh you can
+experiment with another word which is
+the dragon right it's the same thing
+actually. So if I do length of dragon
+right I will have six too. Okay.
+And again if the question is asking me
+to check if the length of the strings
+are equal then I want to ask Python
+using the logical operators. So that
+means that I have to do like this length
+of Python equal or not to the length of
+dragon right and that's going to return
+true or false. Okay. So that's something
+that I can ask. Okay.
+Or I can ask if the length is larger.
+&gt;&gt; So anything that you want you can you
+can ask it. Okay.
+Thank
+Next up, I want to see the comparison
+between string and number. So that's
+something that you uh you should keep in
+mind once you start to write a more
+complicated complicated code. Okay? For
+example, I have a equal string of 9.8.
+Okay? And I have another number 9.8.
+I want you to test for me if these two
+are equal or not. Okay? A equal B. You
+can see if that's true or false. Okay.
+Okay. And as you might have guessed or
+not, it's false. Okay. And you can see
+why here, right? Even though for us it
+looks the same for computer, it's
+totally different because it's a
+different data type. So 9.8 8 as a
+string and 9.8 as the float it's not
+equal right if you want to compare
+string and float right you have to
+transfer one to the other for example
+you can change a into float right so I
+have I can do it with the function
+called float like this and now it's
+going to change from the string of 9.8
+to 9.8 eight it's actually going to be
+equal to this or the other way you can
+also turn b into strings and that also
+uh works too okay so I'm going to say a
+equal equal but then string of b that's
+also going to be equal to okay so you
+can try both of them to see if that's
+actually
+&gt;&gt; [snorts]
+&gt;&gt; Okay, next up is uh useful trick with
+the string. Okay, so I want to check if
+the Oh, okay. So, this one is uh I
+forgot to put in the sentence. I should
+fix that. But uh let me just type some
+sentence in here. Okay. So sentence okay
+equal uh and then and then Jon. Okay.
+Okay. Like this. So I have a string like
+this, right? And I want to check if the
+word jargon is actually in the string. I
+can also have another uh operator called
+in. So it works like this. So Jon,
+right?
+in
+and then sentence. Okay. And it's going
+to tell me true or false. Okay. So,
+think about this as kind of like another
+logical operator, but it's not, right?
+But it's actually returning false or
+true. Okay. So, uh so in Python, uh they
+try to make it like English, right? If
+Jacon in sentence, so this operator is
+quite useful as you will see later on.
+You can also uh inquire things that are
+in the list and that's uh that can be
+useful in uh certain situations. Okay.
+So I'm asking if the jargon in the
+sentence yeah that's it right? If I use
+another one like Python then it will say
+false like that. Okay. So uh keep in
+mind of this operator I use it from time
+to time. Okay. in operator.
+[snorts] Okay, next up I'm going to work
+on the string indices a little bit
+because uh the indices is kind of tricky
+in Python because it start from zero.
+Okay, so so right now I have letter.
+Okay, and these are from A to Z, right?
+So, so let's say if I were to print
+letter, right? I got everything. Okay.
+And that's expected, right? Okay. Hold
+on. I'm on a
+Okay. Let me let me just do it here. If
+I print letter, okay, letter with S.
+Sorry. Okay. I got everything right. But
+the the question was asking me to print
+just the B, right? So actually in string
+if this if you have a concept of the
+length that mean that you can access
+each individual item using uh the
+indices. Okay. And to access individual
+item then you use the square brackets
+like this. Okay. And inside you can put
+in the indices. For example, if I put in
+zero okay you're going to get a like
+that. Okay. So this is the concept that
+you will use a lot uh even in the list
+or collections. Okay. So whenever you
+have things that had more than one stuff
+in it you can access each stuff uh with
+the index like this. So zero is the
+first item. Okay. So it's a as you can
+imagine that if I want b is the second
+item. So my index should be one. So that
+is b. Okay. So that is the answer for
+the for the first one. So the first one
+if I want to print B I should have
+letter of index one. Okay. Next stuff is
+if you have if you want more than one
+stuff you can also do that with the
+colon notation. For example, if I want
+for example one uh if I want ABC right I
+want zero. So zero is a right and let me
+print another one. If I want letter uh
+two it's c right but I want a b c. So
+what I want to do is actually this one
+print right letters and then zero two.
+Okay. So first I want you to try this
+one and see see if it confuses you or
+not. 0 to two. Okay. So if I were to
+read this one it's it's as if I'm asking
+you know Python to print from the first
+item to the third item. Right? Because
+index two is the third item. Right? But
+what you're seeing right now, if you try
+this, you're going to see that you only
+get two item, not three,
+right? You only get AV, right? And this
+is the confusing part about indexing in
+Python or actually in a lot of the
+programming language nowadays. uh when
+you say zero to two uh what you should
+read is actually I want the first item
+to the third item but eliminate the last
+one. Okay. So the the correct way to to
+do is to have the uh the phrases say
+without the last one. Okay. So I want
+first to the third without the last one.
+So that's why I'm getting just AB. So if
+I want ABC it would be from the first to
+the fourth without the last one I will
+get three items. Okay. So I have to do
+like this print okay letter of the first
+one which is zero to the f to the fourth
+one which is three without the last one
+I will get three items.
+Okay. And this kind of uh selection uh
+convention actually uh permeate through
+the list collection dictionary and
+everything that has length uh concept in
+in the variable. Okay. So this will come
+and haunt you all the time. That's is
+why I want to show you at the beginning
+that the way to I guess uh read this one
+is a little bit more convoluted than you
+might expect. Okay.
+So if I want ABC I will do this one.
+zero to three.
+Okay. Like that. Okay.
+Again, I want you to try. If I want to
+print XY, what would you do? You can try
+first. I want you to try first.
+You try first.
+Okay, I guess your uh initial uh thought
+might be to count you know what's the
+position of x is and that that's is a
+valid solution. I can do that too if I'm
+if I'm if I count this one correctly,
+right? I don't know what ex like what is
+the position of this one, right?
+Probably I don't know uh there are what
+26 alphabets, right? Wait, how many
+alphabets in the
+I actually forgot. I need to ask AI.
+How many alphabet?
+There are 26. Okay, so 26, right? So
+that means that X is in the 24th uh
+position, right? So if you want to
+access X, you do index 23. So index 23
+is the 24th or uh 24th item. Okay? So uh
+you could do something like this XY,
+right? I can do print of letter and then
+23. You get X, right? If I want Y, I
+will do letter 24, right? But if I want
+XY, it's a little bit different because
+I want the uh 24th character, right? To
+the 20
+six direct uh character without the last
+one, right? So I I want to do without
+the last one too. So, it's gonna be
+print
+letter
+uh 24th, right? To 26, right? But
+without the last one, I get the XY. It's
+kind of confusing, I know, right? I
+mean, to this day, even if I work in
+Python for many, many year, this
+concepts kind of I don't know, it's not
+intuitive to me. But, uh, but here's the
+thing. Uh there are other way of
+approaching this which is to do this
+uh you can do this print. Okay, let let
+me uh I'll just skip this one letter,
+right? But then I can do negative one.
+Let's see what negative one means.
+It's the last guy. Okay. And what does
+negative -2 mean? Print letter
+and then uh -2 is a second to last.
+Okay. And as you can imagine that if I
+want x, I can also uh access from the
+end. It's the third to last item. So
+it's negative3. Okay. So I want
+lettergative3.
+So I want x. Okay. So if I want x to y,
+I can go from the end. So I want fromg
+-3 right to -1 without the last one.
+It's kind of weird, right? So if you do
+the normal way, the the intuitive way,
+you would do something like this, right?
+You would do letters. Uh I want the
+third to last to the second to last,
+right? Which is X and Y, right? But that
+doesn't work because this one is without
+the last one. So you have to do until
+the last item. Without the last one, you
+get XY.
+Again, I know it's not intuitive and
+even for me like some a lot of time I go
+and test this one before I write into my
+code because I don't want to make
+mistakes sometime you know it's uh it's
+a little bit uh unintuitive right but if
+you are aware that it is unintuitive at
+least you know uh you know at the
+potential uh bug in your code okay so I
+guess the the more elegant way of
+answering this questions would be this
+-3 to negative one. It's three item
+without the last one. You'll get two
+items. Okay.
+All right. So, uh print all the letter
+from the beginning to the 15th letter
+which is O. So, from A to O, how would
+you do it? Okay. So, uh I can do this.
+Let me show you. Okay. I want the print
+letter the first one which is A, right?
+And I want to print
+letter O. So it's going to be letter
+what? 15 actually P. So 14, right? But
+if I want to print A to O, I want to go
+from print letter from zero. But I have
+I have to go to 14. Wait, 15 actually.
+Sorry. Something like that. Right. So
+it's kind of it's kind of weird, right?
+So you can do like this or even better
+you can do like this letters and then
+you don't have to even type zero. So
+this is the notation that a lot of uh
+code uh a lot of people use. If you want
+to start from the beginning you can
+actually omit that first zero. Okay. So
+that is something that you might see a
+lot if you start reading other people's
+code on the internet then there's no
+beginning. Okay. Okay. So a more I guess
+a more concise way of doing this would
+be to use the last one right here. So
+So without the zero until the the 16 uh
+the 16 letter without the last one that
+would be the O. Okay.
+All right. So what about E to the N?
+Right? The fifth letter to the N. Again
+I can just show you the answer. It's
+it's kind of similar. So you can do
+print, right? And then you can do
+letters, right? And then you want to do
+the fifth letter. So then you want to do
+four, the fourth four index. Okay, that
+one gets me E, right? But see, it's kind
+of tricky because if you want to go to
+the end, right, you want to go to uh 24
+actually 25, sorry. Right. No, 26.
+Sorry. See, I still get confused. Right.
+It gets kind of tedious to keep track
+of, you know, if you want to go to the
+end, you don't even need to keep track
+of the the last one because I can just
+do this print, right? Letters and then
+four and then just comma like that.
+Let's hold on like that. So again, if
+you want to go to the end, then you
+don't need to put in any index. Okay?
+And probably this is the the most uh
+typical way of writing like we want to
+select things to the end that comes up
+quite common. So you can do something
+like this. All right. So again if I want
+to answer this then it will be that one.
+Okay. [clears throat]
+And okay that's it. You can go. See you
+next week. Bye.
+&gt;&gt; No no no need to turn in anything. Okay.
+If I if I'm giving you assignment, it
+will be through Mango. It will be to
+Canvas site, not not in the classroom. I
+mean, I'll I'll I'll tell you when I
+start handing out homeworks. Okay.
+Morning.

@@ -1,0 +1,1382 @@
+Okay. All right. Good evening everyone.
+So, welcome back to another sessions of
+uh the data class, data analysis class.
+Okay. Uh so, before we uh continue on
+our stuff, I just remind you that we are
+uh at uh this topic right here. So, we
+are at basic Python part two. And if you
+haven't done so or if you lose the file
+from last week, you should download this
+file. Okay, so the two files and then
+put into your folder and you know open
+VS code and make it ready. Okay, so uh
+I'll give you a couple minutes to do
+that. And in the meantime, I would like
+to also advertise uh very uh very useful
+uh very interesting and uh uh useful
+activity. So I I think some of you that
+uh register for the 193 class will
+probably see this announcement but maybe
+some of you haven't. So uh let me let me
+just put that up. Okay. So this is from
+Ajan Aan Noi which uh she had a a pretty
+uh fun activity if you guys are
+interested in uh meeting new people and
+you know improving your design thinking
+skill which is uh quite a useful skill
+for the uh the 21st century. Okay. If
+you want to create like new new stuff
+solving uh you know like engineering or
+you know everyday life problem then the
+design thinking skill is pretty useful.
+So if you are interested or you know
+there is the events called the
+international student discussion
+sessions uh and in this one we are going
+to collaborate with people from England.
+So you got to meet new people and then
+try out your uh English skill too. Okay.
+So it will be a good experience for you
+guys. All right. So this one is going to
+be on the 25th uh of this month. Okay.
+And it's going to be during the the uh
+the evening time. So this is going to be
+the online activity. You go into the uh
+I guess the zoom meeting and then you
+form a group and then you perform do
+some group activities with the people
+from overseas which is pretty exciting
+if you are into you know uh getting new
+experiences. Okay. And Adana told me
+that if you uh I guess if you uh
+participate in this events then you get
+the certificate of participation too. So
+that kind of build your portfolio there
+like a new uh I guess new activities you
+can show it off to your I don't know
+future employers. Okay. And and also uh
+as the bonus if any of you uh
+participate in this events I will count
+as the another B type events. So in case
+you know you want to maybe if you are
+missing the the type A event I was
+telling you that you could use uh the
+type B event as the substitutes right
+but as it turns out that actually B1 and
+B2 it's kind of not as fun right so I'm
+suggesting that if you know in case you
+uh want to kind of kind of you know as a
+backup you know if you join this one
+then you can claim this one as the uh
+the B2 event and then uh you don't have
+to worry about the uh you know
+completing or the A type events too.
+Okay. So, no uh I invite everyone to
+join. Okay. If you if you want to join,
+please uh contact Ajan. So, this
+particular uh uh email just just email
+her. She will be thrilled to have you
+guys join. Okay. So, please consider
+this event.
+All right. And uh back to our stuff.
+Okay. Uh just just want to make sure uh
+if you have problem uh running the file
+this file okay just let me know before I
+begin if you need my help I'd be happy
+to help
+okay everybody's ready okay let's go
+okay and I guess you might remember from
+the the factory visit last time right uh
+I guess the uh uh I guess the gen the
+the speaker was mentioning using Python
+as the uh the skill
+for the new recruit. So, I think this
+one will be good for you, too. So, I
+just I I didn't know that they actually
+required or recommended the new hire to
+have Python skill, too. So, that's kind
+of interesting. Okay. Okay. All right.
+So, right now we're in Panda, which is
+uh as I mentioned last time, it's the
+it's the crux of our uh our class here.
+So, Panda is the the I guess the premier
+tool for data processing, data
+visualization, and things like that. So
+very very useful to know and I never
+regret my decision to learn it. Okay.
+All right. So uh I I think we went
+through some of this exercises of
+creating the data frame which I
+mentioned data frame is like the uh the
+Excel sheet right and then you also have
+the series which is the column and then
+we went through different methods of
+selecting uh the data okay which I mean
+uh for those who just begin it it does
+take some getting used to so I hope that
+you will have more practice you know
+with the homework with the exercise from
+now on okay So uh but so far we haven't
+we have used only a very small sets of
+data which uh you know the data that we
+work on last time you know it's panda is
+way too overkill okay but something like
+this would be uh you know a better um
+candidate for using panda for the
+analysis okay so first of all uh you
+need to run the the top uh the top box
+first in order to load the library okay
+so let me just do that so I'm going to
+choose the Python environments which is
+the one that I want right here. Okay.
+So, you got to run the first uh code
+block first. Okay.
+And then once you run the first one,
+then you can kind of skip down to the
+one that I'm talking about, which is uh
+this part right here, IMDb movie data
+sets. Okay. All right. So uh if you
+download everything then you should have
+all the files you need. You should be
+able to run this particular code blocks.
+Okay. And this particular code blocks uh
+you can see that this one is reading.
+Okay. So it's reading the CSV file. So
+this file is actually in your folder.
+Okay. You already had it in your folder.
+So uh if you can run this successfully
+then uh that's great. If you cannot run
+it, can you let me know before I move on
+because we're going to be using this a
+lot today?
+So, just make sure that you can run this
+particular B blocks. Okay. Um, if you
+use your own laptop, that should be that
+should be that should be no problem. Or
+if you use a computer or run locally,
+there should be no problem. If you're
+running on Google Collab,
+you should let me know because there are
+some extra step that that you need to
+know before you do this.
+Okay. So, I hope I assume that everyone
+running things locally, you should be
+able to uh to run this cell. Okay. All
+right. So, let's take a look at what are
+we working on right now. Okay. So if you
+take a look into your data explorer,
+you're going to see that there is
+actually the file with this name uh
+which is CSV. So this is a text file
+that contains the data. Shall we take a
+look? Yes, we can. And as you can see
+that it just uh you know a simple text
+file basically and uh the columns are
+separated by comma you know all this
+comma that's why it's called CSV the
+comma separated value files. Okay. Uh
+you know what and we can open this file
+in Excel too if you want to take a look
+in terms of like the spreadsheet right
+so I'm going to open files in explorers
+okay and then I'm going to double click
+this one and you know Excel should be
+able to read this like this okay
+so you don't need to do this but um if
+you want you're welcome to okay uh so
+just kind of skim through the the file
+so I guess this is the uh the database
+for the movie okay so this movie uh this
+data of it is rather old as you can see
+that the you know the year is like
+almost 10 years ago right all the movies
+are pretty old but that's no point right
+I mean it's no problem in here right and
+one of the things that you can see is
+that right now we start to have more
+columns so if I start to have you know
+scroll down like scroll to the right you
+know quite a bit right so this one uh
+you know panda should be more useful and
+also if you scroll down you can see that
+we have a lot of rows in here we have
+about a,000 row. So you know a,000 row
+is not too bad to use Excel but you know
+when you have even more than this then
+you know might be kind of cumbersome to
+to work with Excel if your data is
+getting larger in terms of the row and
+the columns. But this one I think it's a
+pretty good candidate for um seeing how
+pandas work. Okay.
+All right. Uh just one last time if you
+have problem loading this file you
+should let me know before we go.
+Okay if there is no problem then I'm
+going to move on. Okay. So that means
+you can run this cell. Okay. And you see
+something down below. All right. Okay.
+So let's go. Okay. So first of all, if I
+were to just run this, right, and I
+displayed it, then yes, I can see a lot
+of things in here, which um I guess
+that's a lot of things to look at,
+right? So maybe displaying everything is
+probably not a good idea. And you know,
+we usually don't display the whole thing
+uh per se. Okay, so what can we do? The
+first thing is if you want to just kind
+of see what the columns and row looks
+like then maybe you only need couple uh
+you know couple top rows then this is a
+good uh way to do so we're going to say
+the name of the data frame which is
+movies right I'm going to say movies
+head okay again movie is like an object
+right and if you dot you're going to
+access the the function that uh you can
+use within this object the one we want
+is called head and you need to call this
+function and if you run this you can see
+that right now I'm only printing the the
+the first five rows from this uh data
+frame so normally you you do this in
+order to look at uh the columns right
+and look at some of the data in here
+okay
+next up sometimes you know the the top
+row is fine But you know you want to see
+the bottom rows and you know panda has
+uh methods just for that. So I'm going
+to say movies.tail.
+Okay. So instead the opposite of head is
+tail. So if I run this then I can
+inspect the last five rows in this.
+Okay. Sometime it is particularly useful
+if you have the the spreadsheet that has
+the bottom row to be like a total and
+sometimes a total row is quite
+problematic because it's not the data
+right it's a aggregates of the data and
+sometime you want to check if you need
+to remove the last row or not okay
+something like that okay and just to add
+you know just a little uh uh even more
+tricks is I can even input a number in
+this head and tell function for example
+Example, if I put number three is in
+here, that means that I only need to
+look at the first three rows. Okay? And
+also, if I put three issues in here,
+then I only need to uh look at the last
+three rows. Okay. So, uh that's kind of
+little neat tricks in here. Okay. Okay.
+So, next up, okay, I just want to see
+some information about this data frame.
+And Panda has the methods for that. It's
+called info. So, I'm going to say
+movie.info.
+Okay.
+All right. And this is uh useful because
+I can see some of the things that quite
+important uh in data processing which is
+right now uh it's saying that I have
+1,000 entries. Okay. So 1,00 entry
+meaning that this particular data frame
+has 1,00 rows. Okay. But then if I look
+at some of these columns, so this is the
+name of the columns, right? And I can
+see right away that there are 1,00
+non-null. So that means that in in this
+particular columns, okay, there are
+1,000 data points in like datas in here,
+which means that the the data is not
+missing in this columns because you have
+1,00 rows and you have 1,000 data, which
+is good. Not now, meaning it not empty.
+Okay? And you can even see that there is
+the data types in here. Okay? So if you
+kind of look around uh scroll uh kind of
+uh look from top to bottom you're going
+to see that most of the column you know
+is not missing any data because they all
+have 1,000 non-now data right but as you
+can see uh right away that there are
+certain columns that has you know less
+than 1,000 data right so this is the
+column that has missing values okay and
+you know you can kind of see it in Excel
+too if you want right so I'm going to go
+back to my uh spreadsheet in Excel
+And the last two column they do have you
+know missing data right so uh so usually
+in data uh in data processing if we have
+missing data I think we should do
+something about it because it's going to
+be a problem later on if you don't deal
+with the missing data okay and sometimes
+if you just have to look like if you
+have to scroll scroll to the data like
+this you can miss it but if you use
+panda info then you and uh inspect right
+away that okay maybe we need to do
+something about it right treating the uh
+making sure that the missing data is
+taking is taken care of okay we'll we'll
+do that later but right now I'm not
+going to do anything but just be aware
+that you have some missing data okay and
+another thing is if you just want to
+take a look at the number of rows and
+column then there is an even easier
+methods which is movies shape okay so
+movieshape just tells you how many rows
+and how many columns in your uh data
+frame. So 1,00 row and uh 11 columns.
+Okay, very simple as that. But it
+doesn't tell you which column like what
+what name it is or if it's like what
+data type and things like that that you
+need info uh function for that. Okay.
+And also if you just want to list the
+columns you know uh the name of the
+columns then you can do movies dot
+columns with the s. Okay. And as you can
+see that some of this is not coded in
+yellow. So that means this is not the
+function. This is the attributes or the
+data that belongs to this particular
+object. Okay. And right away I can see I
+can get the name of the columns. And
+this can be useful in many many cases
+where you need to format or you need to
+manipulate the data uh the column names
+as we will see very very soon. Okay.
+All right. So first of all uh let's do
+some uh basic uh data manipulation like
+renaming the columns. Right. If you want
+to rename things in Excel, you know why
+don't we we can just just rename it
+right? But that's also dangerous because
+you already change the data. So what I
+like about Panda is we never change the
+data but we do uh data processing in
+this file. Okay. So I'm going to say
+movie
+dot rename. Yeah. So rename is also uh a
+method that you can use on this object.
+Okay. And inside there are many uh
+arguments that you can put in. one that
+that's uh is uh relevant to this context
+is columns. Okay, columns going to be
+equal to dictionary. Okay, so this curly
+braces is the dictionary, right? Inside
+the dictionary, you're going to put in
+the key and value pairs. Okay, and in
+here you're going to input the original
+name which is runtime. So there is a
+column called runtime which is uh
+minutes. Okay.
+Okay. You have to you have to type this
+exactly because if you don't type it
+exactly, it's not going to know which
+column it's going to it should change.
+Okay. And then I'm going to just make
+sure that it doesn't have the
+parenthesis because I hate typing
+parenthesis. So I'm going to say run
+time minutes. Okay.
+Okay. So if you can can you make sure
+that you type it in exactly like I do
+because uh the later on when I use this
+column then I'm going to use this exact
+spelling. Okay. And there's another
+column called revenue.
+Okay. And it's going to be in millions.
+Okay. I want to change that into
+revenue millions.
+Okay. Like that.
+Okay, just make sure that uh Okay, so
+the [snorts]
+spelling is right.
+Okay, so right away if I were to run
+this. Okay, so keep in mind that I
+haven't I have not typed everything uh
+that I that I had in my solution yet.
+Okay, I'm leaving out something uh
+intentionally. Okay, but let's see if I
+were to run this what's going to happen.
+Okay, I run it and then if I scroll
+through the left, which is uh I want to
+check out the columns name, you can kind
+of see that right now the column name is
+actually changed. So before it has the
+parenthesis, right? Now it doesn't have
+parenthesis anymore. So which uh I mean
+seems like it's doing its job, right?
+But check out this uh behavior. Okay.
+So, let me make a new
+let me make a new new uh blocks in here.
+And let me just type movies. Okay. One
+more time. So, keep in mind that this
+one is after we had the rename uh
+process. Right. So, I'm going to type in
+movies and check out the name of the
+columns one more time. You're going to
+see that right now the column name is
+actually back into the one with the
+parenthesis. Okay. And you might be
+wondering why are we seeing the old data
+you know although we already uh rename
+it. Okay. And the reason and and this
+behavior is quite important right. So
+when you perform this particular
+function right here this function or
+this uh process does not modify the
+original data. you know what you are
+seeing right here is actually the new
+copy of your data. Okay. So it would be
+something it would be the change uh to
+your date uh I mean I guess it would be
+like a preview of what what would it
+have been if you were to replace it.
+Okay. So so this what you're seeing
+right here is not the original data that
+got changed. This is just a preview.
+Okay. So if you want this operation to
+modify the original data, you have to
+explicitly uh say in the function. Okay,
+because panda is very very um uh
+particular about when would you want to
+rewrite your data because that's
+important. Okay, so if I want to rewrite
+it, I have to tell it explicitly in
+place equal true. Okay. So with this
+particular argument uh it's going to
+replace uh our original data with the
+new column name. Okay. And you have to
+be explicit because Panda is very
+careful about um uh modifying the data.
+Okay. And as I was telling you right,
+you don't want to modify your data
+accidentally because that that's going
+to cause problem later on. So you want
+to be very particular about what you
+when you are going to replace your data.
+Okay. So if I have this option on like
+this and I run this one. Okay. Then if I
+go down to another block where I just
+want to check out what it is which is
+right here. Then you can see that now my
+data or my columns has now changed which
+is good. Okay. So I want to be explicit
+about uh um modifying our my original
+data. Okay.
+And just to uh just for the extra tips
+uh another way that you can do is
+actually do this too. If you don't like
+the syntax uh in place equal to true
+which for me I don't like too. I can do
+this. Okay. So let me show you this one
+also valid. So I don't have to have in
+place equal to true here. But I can say
+that movie equal movie. Okay. And if I
+do assignment like this, it also means
+that whatever getting preview which is
+the the new uh columns name, then it
+will get rewritten into my original
+variable. So that's another way of
+making sure that uh the data is changed.
+Okay. And for me, I actually prefer this
+syntax because when I see equal sign, it
+makes a lot of sense that I'm going to
+assign new things into my old variable.
+Okay? So, I I do like this one more than
+the uh in place syntax. Okay. So, I'm
+going to keep both for you guys here.
+Okay. So we just uh so right so so far
+we just modify you know couple columns
+right but what if we want to modify a
+lot of columns at the same time. Can we
+do that? Of course we can. Okay. We can
+do this too. Okay. So this is the one
+that uh uh maybe I want all the columns
+name to be in lower case. Okay. So I'm
+just naming uh the new columns uh
+everything to be in lower case but I
+have to make sure that they are in the
+exact order too. Okay. So this one in
+the exact order. Okay. So and I all I
+need to do is just saying that I want my
+movies column
+to be equal to new column name which is
+the list in here. Okay. So if you want
+to change everything then you can just
+reset the attribute columns to be the
+new the list with the new names in it.
+You can also do that too. Right?
+Okay. And and let's uh let's let's check
+it out, shall we? So I'm going to
+display I'm going to say movies head
+because I don't want to see a lot of
+rows. I just want to see couple rows
+just to check my columns. Okay. So if I
+run this, you can see that all of my
+column names are in lower case, which is
+good, right? This is uh very easy to
+type. Okay.
+And you know what? This is fine and
+good, right? But what happen if you have
+a lot of columns and you want to apply
+this operation in, you know, all the
+columns and you don't want to type this
+out. actually if you you know if you if
+you're getting better in Python and
+programming then you can you can kind of
+write something like this. Okay. So I'm
+not going to go into much details in
+this but in a way you can write like a a
+little script a program that actually go
+through the name of the column one by
+one uh but in a using a for loop right
+so this way if I do something like this
+I don't need to hand typing the name of
+the column by uh you know manually but
+you know whatever the column it has it's
+going to make sure that it gets into the
+lower case. So this is something that
+you can do if you are getting better and
+you can automate yourself a little bit
+more. So you can run this one too. It's
+not going to have any effects because
+all the columns already in lower case.
+Okay. So just want to let you know that
+there always going to be um I guess the
+uh the way to make make uh I guess uh
+eliminate the manual work in in Python.
+Okay. If you are getting better at
+programming. Okay.
+Okay. So right now I'm just uh I guess
+uh rename all the columns into lower
+case. Okay. And if you getting even
+better in another level you can make
+your code into even more concise form.
+Okay. So in this manner you have to use
+the for loop right but if you're getting
+better then you actually don't need to
+use any for loop. So this one is called
+uh list comprehension. It's the uh a way
+to write a for loop in one line
+basically. Okay? And I I'll just leave
+it like this because I'm I'm not going
+to test you on this, but I just want you
+to know that the more you're getting
+better in Python, then the less code
+you're going to write to achieve the
+same thing. Okay? So, this is just one
+line to make all the columns into lower
+case. Okay? So, you can run this too.
+It's not going to do anything because
+your column is already in lower case.
+Okay?
+Okay,
+so far so good. We already have columns
+in lower case. So what else do we want
+to do? Okay, so usually if you have, you
+know, column with numbers, you might
+want to see the basic statistics on the
+on all the data. Okay, and Python has a
+super useful way of doing it. So movies
+dot describe
+right here. Okay, so describe is very
+very useful as you can see here. Okay,
+so basically what describe does is it's
+going to take all the column with
+numeric data and then give you the basic
+statistics like count, mean, standard
+deviation, mean and then all the
+percentiles, okay? And the max and min
+things like that which I mean sometimes
+you just want to see all of this, right?
+And then if you have to go back and
+calculate each column, it's kind of
+tedious. So this uh function or method
+is very useful. You just want to see all
+of these statistics in the numeric
+column. Okay. I use this a lot when I do
+uh grading uh student grades because I
+just want to see like min, max and mean,
+right? And I just use describe and then
+it's all done. Okay.
+Okay. And again I can also do specific
+uh I guess specific uh basic statistic
+on particular column if I need to choose
+one column. Okay, this is a series like
+I was telling you last time. If I were
+to write movies, right? And then I want
+to see just one column, right? So let's
+pick like rank in here.
+I can do that, right? And keep in mind
+that if I were to do this, it it's
+almost as if I'm selecting just one
+column in the spreadsheet. Okay, let me
+just show you this. See, it's uh it's
+just one columns, right? Although what
+you're getting is actually also the uh
+the index too, which is the name of the
+movie. Okay, but I can also run describe
+with just one columns too. Okay, if uh
+if all you need is just the uh the
+statistic of just one column, you can
+certainly just select one column and run
+the basic stats on that too. Okay.
+Okay. So, and another way that you can
+do is if you want to select more than
+one, but you don't need to select
+everything, then you can even do this.
+So, I'm going to choose rank, right? And
+then I'm going to choose another columns
+name that is numeric. So let's see year.
+Okay, I don't know why but why not,
+right? So again if I were to do this, it
+would be as if I were to select two
+columns which is rank and year in Excel,
+right? And I want to run describe
+function on it. Then I will only see the
+stats for these two columns. So that's
+another thing. If uh you have a lot of
+columns and and you only need two, then
+yeah, you can select just two.
+Okay. I use this a lot. Okay. Just for
+the uh initial uh expo explor
+exploratory uh of your data. Okay. And
+okay, another thing that's super useful
+is to uh inquire the unique value. Okay.
+So sometimes in your column you might
+have the uh the text right and maybe
+it's a good uh you know just a good way
+of looking at your data. For example, I
+have a column name
+genre right here. Uh where is it? Okay,
+right here. So this one it's not
+numeric, right? It has text in it but
+it's a type of movie, right? and I want
+to see kind of what is the distribution
+of the movies type in my data you know I
+can do that right away very very easy
+okay so I'm going to use the value count
+function okay let me show you this I'm
+going to say movie
+okay movies right uh and then let's see
+genre okay and then dot value counts
+Okay. Sorry. First thing I want to say
+unique first. Okay. I in because in my
+solution I have unique first. Okay. So,
+let me let me use that. So, uniques will
+give you the unique uh list of things in
+your genre. For example, something like
+this, right? which I mean you will have
+a lot of things in here but this one
+might be useful in certain cases where
+you want to loop through like a unique
+type of your data uh your your movie
+genre but what I find very very uh very
+good at exploring your data is a
+function called value count this is
+super useful okay so let me show you
+this genre and then I'm going to say
+value counts okay and this one I really
+like because now I will get the the
+number of things that are repeated to
+you. So I can see right away that in my
+database I have 50 movie that is you
+know in this type and so on and so on
+with less frequencies. Okay. And again
+you know you can uh you can use this
+data for something else for plotting for
+you know like exporting into other
+things too but you know right off the
+bat this is very very very very easy to
+do. Okay.
+And if I want to go even further, I if I
+want to just see like the top 10 uh top
+10 movie genre in my database, I can
+change the operation called hate. Okay,
+so movies
+genre right dot value count because
+value count will return the series.
+Okay. And from the series I can also
+chain uh another method called head.
+Okay. And inside I want 10. Okay. So if
+I do this then it is it's going to show
+me the 10 most frequent movie genre in
+my database which is something like
+this. Okay. So that's pretty cool right?
+And if you want to see even further, I
+can also do tail too because tail will
+work with series but it will give you
+the last 10 which I don't have many many
+in my uh I don't have much in my uh
+database. Okay.
+Okay. Something like this very useful.
+Okay. Okay. So now it will be slicing
+time. Okay. So like last time. Okay. If
+I want to inspect you know specific
+column I can say movies. Okay. What do I
+have in here? I have genre and rating.
+Okay. And rating. Okay. You have seen
+this particular syntax already. So this
+one is selecting the columns of your
+spreadsheet. Okay. So the the genre and
+the rating columns. Okay. And again the
+index also come with it. Okay. So the
+index is the name of the movie. So even
+though we only select two columns, we
+already have the row index with us uh
+for uh further slicing if you want.
+Okay. So this one uh I use very often.
+Okay. And also if you want to do the row
+then you can do the lock. Okay. For
+example I can do movies.lo.
+Okay. And in here I can just type in the
+index. Okay. And this is where uh your
+index row index things in panda is
+particularly useful because I already
+set my row index to be the name of the
+movie. Right? So if I want to select
+particular movie, all I need to do is
+just type the name of the movie because
+it's the row index. Okay? So in here I
+can just say I want to see the detail of
+this movie Prometheus. Okay. And I can
+do that too. Okay. And it tells me all
+of the column the all of the information
+from the rest of the columns. Okay. And
+again this is something that I like a
+lot when I work with big data because
+instead of if I were to use Excel I have
+to use like A1 which doesn't mean
+anything. But if I have my index to be
+something that I know has meaning then
+if I see code like this I know what I'm
+going to what I know what I'm getting
+right I want to see the details of this
+particular movies right and this is what
+you got okay again this is the row
+information but it just list as a column
+because this is like a series it's a
+one-dimensional data okay
+and again you can also using eyelock
+which is uh numeric uh in the sequence
+too if you want. So if you want to do
+the sequence you can do it. Okay. So
+movie
+and then if I were to do zero that would
+be getting the detail of the first
+movie. Okay
+there you go. This one is going to be
+Guardian of the Galaxy. Okay. So the the
+index is going to be listed as a name.
+Right? And then if I do eyelock of one
+then that will be getting the second
+movie. So second row so that will be
+Prometheus something like that too.
+Okay. So you can use both the index the
+row index or the uh the se the numeric
+index too if you want. Okay. So that's
+very very useful. Okay.
+Okay. And again, I don't even I don't
+even need to stop at this, right? I can
+even uh you know, inspect specific row
+with like a lot of row at the same time.
+So maybe I want to see zero to four. So
+that's going to give me the first four
+rows something like that too. Okay, I
+can also do that. Okay, so let me just
+do movies
+of
+one or I can do from zero to four
+something like that. Okay.
+Okay. So, so far so good. I think you
+have seen this uh from last time too.
+Okay. But the next one is going to be
+new. Okay. So, this one is filtering
+data frame. Okay. So, filtering is
+particularly useful if you start to kind
+of you know you want to get a certain
+type of data based on some conditions.
+Okay. So, let's do this. Tonight, we're
+gonna pick a movie to watch. Okay. And I
+only want to pick the movie that is
+directed by Ridley Scott. Okay. That
+guy, you know, has a lot of movie in his
+belt, right? How do I filter something
+like this in Panda? Okay. So, first of
+all, I need to use a logical operator.
+Okay. If you recall from way back before
+midterm I was saying that if I were to
+do this one equal equal one right this
+particular syntax is the questions right
+and if it's a questions then I will get
+true or false as the answer okay so let
+me run this I get true okay so that this
+particular thing is called the logical
+operator it's the questions that you
+want to ask Python okay I wanted I'm
+going to do the same thing. I want to
+ask the question, you know, which movie
+is directed by Ridley Scott. Okay. So,
+I'm going to do this something like this
+movie and then I'm going to say
+director.
+Okay. Director. Okay.
+This particular syntax is selecting all
+the columns in the director columns.
+Okay. So, sorry. select all the data in
+the director's column. Okay, if I were
+to run this, you know, this one will
+give me the data in the director
+columns. You can you can refer back to
+the data if you want, right? But this
+one tells you which uh I guess which row
+like which movie has which director. And
+again, if you already have the name of
+the movie as the index, we already have
+both which is quite useful. Okay. But
+what I want to do is I want to ask
+Python if this is equal to Rley Scott or
+not.
+Okay, I want you to think about this one
+for a second because you know what when
+I was when I was writing one equal equal
+one that's just one questions and I get
+through right which is uh
+straightforward. But right now if I were
+to type movies and then with the
+director it give me a lot of movie right
+because we have 1,000 row. So I have
+1,000 names in here. If I were to ask
+Python like which one equal to Rley
+Scott, I should not have just one answer
+back. I should have 1,000 answers back.
+Okay? Because I'm asking a lot of qu
+this one is like I'm asking 1,000
+questions in here. Okay? Okay. So, if I
+were to run this, you will see what I
+mean. Okay. I'm going to run this for
+you. And here's a here's a thing, right?
+This is 1,00.
+Okay. And again, I already have my
+indices which is the movie name. And
+this is the answer whether that movie is
+directed by Rley Scott or not. Okay. And
+once I have this answer, uh, Panda has a
+very cool trick, which is you can use
+this answer to filter the rows. Okay?
+And to do that, all you need to do is to
+put this one in uh a variable. So I
+would say fil which is filter. Okay. So
+this is like a variable that contain
+1,000 answer. Okay? And I'm going to put
+the answer in the movie itself like
+this. Okay,
+I can do that. Okay, and you're going to
+see right away that what I got is
+how about uh couple movies in here,
+right? But let's go into the director.
+Oh, actually it's here. Okay, you're
+going to see that all the director is
+Ridley Scott.
+Okay, that's pretty cool. Got it. Okay.
+And the way or the uh the operation that
+I'm doing right here is called boolean
+indexing.
+Okay. Boolean indexing.
+Okay. Okay. So, boolean indexing is like
+this. If you have true and false, right?
+Panda will only give you the row with
+the true answer. It's called boolean
+indexing.
+Okay. It's a it's a quite kind of
+moderate uh concept in uh in Python.
+Actually, you know what? I'm going to
+show you the boolean indexing in a more
+I guess more primitive form. Okay. So,
+let me show you this one. Okay. I'm
+going to import numpy as np. So numpy
+it's like a scientific calculation
+library right that I mentioned last time
+okay it's not not not important here
+okay but I'm going to do this I'm going
+to say a equal np dot array and inside
+I'm I'm going to have one 2 3 4 okay
+just and then I'm going to print a for
+you okay so just uh just for all in
+purposes uh you only need just know that
+I have a list of numbers in here Okay,
+I'm going to do this. If I were to do
+this uh B equal, okay, another list,
+right? This one equal true, false,
+true, false. Okay. Okay. Notice that B
+and A has the same length. Okay, it has
+four things in it, right? Uh I can even
+print B for you if you want, but it's
+very uh unnecessary. Okay, I'm going to
+do something like this. I'm going to say
+A, but then I'm going to do B inside.
+See what I do? See? See what I did here?
+Okay, let me just format myself. So,
+what I'm doing is that you know
+uh if I put the boolean inside the uh
+the A, then it's only going to select uh
+the the location the data associating
+with true. Okay. So if this is true, the
+first data is true. So it's going to
+select one, right? But that's the false,
+you're not going to select it. So you're
+not going to have this one. If it's true
+on the third uh element, then you're
+going to get three. And if it's uh false
+on the fourth element, you're not going
+to get four. So with this particular way
+of writing, I'm going to get one and
+three. So let's check it out. One and
+three. Okay. Again this is also boolean
+indexing
+okay but in a more primitive form okay
+in numpy. So panda can also do the same
+thing. If you give panda the list of
+booleans equal to the number of row it
+only going to show you the row
+associating with true. Okay.
+So that's why we're going to use this
+for filtering. Okay. All right. So, why
+don't we, you know, pick other movies?
+Uh, why don't we pick the movie that's
+directed by James Gun? Can we You want
+to see what's uh what's inside your
+database? James Gun.
+Okay, we can do that, too. So, all I
+need to do is to change this one to
+James Gun. I hope that's the right
+spelling. So, let's see what's what's um
+right. So, yeah. I mean this this
+database is pretty old. So right now
+this Guardian Galaxy 3 that's like
+Superman and you know all that kind of
+movie but you know as of this uh
+database then yeah you he only has the
+uh Guardian of the Galaxy and other
+movie which I have not seen it something
+like that. Okay.
+Okay. uh if you uh kind of explore into
+other people's code okay uh some people
+might not write it like this uh if you
+want to be super concise then also you
+can do something like this I can just
+write movie right and then I'm going to
+put all of this inside my uh like this
+okay so that would be another way of
+doing which is achieving the same thing
+uh although I don't like this kind of
+syntax because it's too long okay I I I
+like to separate the filter out into the
+first line and then using it to uh to
+filter later. So that's my style. Okay.
+So I'll leave this one for you. But I
+don't like it like I I don't write it
+like this very uh very often. Okay.
+Okay. So let's do something even more
+fun. Okay. So you know what? I like uh
+movie by Rley Scott, but I only need uh
+a good movie. So the rating needs to be
+high. Okay. So, we're going to have two
+uh conditions now. Okay. So, first I'm
+going write filter number one. Okay.
+It's going to be movie,
+right? And then director.
+I need the director to be equal to Rley
+Scott.
+Okay. But that's not enough. If I want
+to choose the movie for tonight, I want
+good one. So, I'm going to say future
+number two equal movies. But then the
+rating needs to be higher or equal to
+8.6.
+Okay. So that is two things that needs
+to be true. Okay. And again you know if
+I inspect this filter a little bit just
+to show you I can do this right. I can
+print filter one or I should say display
+might be a better way to do.
+Okay.
+What happened here? uh director not
+directory. Okay,
+here. So again if I were to inspect my
+filter one I you can see that this is
+the uh the answer right the first the
+answer to the first uh questions but
+then I can also have the second answer
+to the second question right
+okay but to me you know what I need both
+answer to be true so what I can do is I
+can combine both of them with the and
+right so if I do filter one and filter
+two what I'm going to get it's actually
+the combination of both so anything that
+is true it has to be true in both
+conditions if either one is false then
+you're going to get false which is good
+when we want to have make sure that both
+condition is satisfied right so this is
+how we do it we want to use the the
+combination of both so and and or is
+something that you can use later. Okay.
+All right. So, let's just do this in uh
+in our uh movie, shall we? So, we're
+gonna say movies, right? And then I'm
+gonna say field one and field two. And
+that's it. You're done. And let's see
+which movie shall we watch tonight? It's
+actually none. Why? Because I misspel.
+Not really.
+rating.
+Actually, I don't know. Uh maybe my
+rating is too high. Maybe I lower the
+rating a little bit. Eight.
+Yeah. Oh, okay. So, so definitely my
+rating is too high. Okay. So, I didn't
+get So, if I lower the rating a little
+bit, then I can see that actually The
+Martian uh it's the best movie. I mean,
+according to this database, right? Now,
+he has more stuff, right? So, I don't
+know, right? But Martian would be my
+go-to uh I guess go-to uh examples,
+right? So, yeah, you can find something
+more uh if you want like Christopher
+Nolan something here. So, you want to
+see his best movies,
+you can uh you can write something like
+Christopher Nolan.
+I hope I make this spelling correctly.
+Okay. And Interstellar is yeah pretty
+good movie, right? The Dark Knight
+definitely a good one to watch. Although
+right now you probably have something
+else a lot more. Okay, too.
+Okay. Another thing that I like is also
+this particular function called if in.
+Okay. I use this one quite often. So I'm
+introducing it now. Okay. So uh also you
+know uh in addition to writing like you
+know logical operator there is also a
+certain method that also return the
+answers true or false okay for example I
+can say that movies director
+okay
+do is in okay so is in it's the methods
+okay that apply onto this uh columns
+okay and I can say that I want to check
+whether uh the director is in this list
+or not. So Christopher Nolan
+and
+uh Ridley Scott. Okay. So let's check
+two directors in here. So this one is
+quite useful for example like I use this
+a lot like student is in particular
+section. When I want to create student
+uh separate by different section, I say
+is the student is in that section and I
+can filter out that student from the
+entire roster. Okay, so this one and if
+you if I run this one, you're going to
+see that I also got you know true or
+false again. Okay, and I can use this
+one as the filter. So boolean index uh
+back into my data frame. Okay, so filter
+one more time, right? and then I'm going
+to say movies and then field.
+Okay. And that will give me the list of
+movies directed by both directors.
+Okay.
+So, so far so good, right? Uh filtering
+like this you can do in Excel. But let's
+check out a more complex uh filtering
+condition and you're going to see that
+panda give you a lot of power per se.
+Let's check this one. So I'm going to
+say I want filter I want movie between
+2005 and 2010. Okay. The rating has to
+be eight and the revenue has to be the
+lowest uh 25% 25th percentile. So again,
+I want to see the movie the good movie
+that's uh that's not that has low uh
+that's not selling very well. So the
+movie that you should go watch because
+uh you know it has uh it hasn't made
+much money. Okay. So let's check that
+one out. So first I'm going to say
+filter one. Okay. I have a lot of
+filter.
+Okay. I want to say that movies year has
+to be larger and equal to 2005.
+Okay,
+filter two
+year has to be lower than 2010. Okay, so
+that will give me the year between 2005
+and 2010 inclusive. Okay, another filter
+is I want to say that movie
+rating
+has to be greater than 8.0. zero.
+Okay. And the last filter, it's pretty
+cool. Check this one out. So, I'm going
+to say that movies, okay, uh revenue
+millions. Okay. It has to be lower than
+movie
+revenue millions.
+Okay. Dot quartile. Okay. And then you
+do 0.25. 25
+quantile not quantile quantile. Okay.
+Okay. So, uh you know you haven't seen
+this thing before but again you you can
+if you from the name you might have
+guessed that this one should return you
+like a number of the uh the fourth
+quartile threshold. Okay. So I want to
+get the movie that it's a good movie but
+hasn't sold very well. Okay.
+And as you can see that if you have more
+uh complex uh logics right the code
+looks the same you can have more filter
+like as many filter as you want right
+and it's clear what it is and in the end
+you just need to plug all of this into
+your data frame as a boolean index okay
+so I'm going to say movies
+and then filter one and filter two and
+okay and filter two and filter three and
+filter four. Okay, I don't think that in
+Excel you can do this very easily
+anymore. This one it looks the same like
+the patterns the same no matter how
+complex your logics are looks the same.
+That's kind of the beauty of of this
+kind of approach. Okay. And I can run it
+and maybe today I want to go back and
+check out three idiots. I don't know
+what this is. Okay. Something like that.
+Okay. Okay. Uh bear with me. One more
+concept and we uh get a break. Okay.
+Bear with me. Okay. So lastly, you know
+it's very very common for you to create
+a new column, you know, based on some
+formula. Okay. So let me show you this.
+If I want to do this in Excel, let me
+just copy this one, put it in here, and
+then I just run it. Okay, so something
+that I want to do is I want to group the
+movie based on the rating. Okay, so if
+it's good or bad. Okay, so if I do this,
+I want to have another columns called uh
+what's it called? Rating category.
+Okay. So something like this. Okay. And
+this one will will be based on the
+rating uh columns in here. Okay. So I
+can do the equal sign, right? If Okay.
+Okay. So if the rating uh so this one
+right here, okay, is uh greater than
+eight, right? I want to I want to
+categorize it as good. Okay. But if not,
+it's gonna be bad. Okay, that you have
+done this before, I'm sure. Right,
+Excel. And then you can just kind of
+apply this function into all of the uh
+column uh of the rows, right? I want to
+do the same thing like this in panda.
+Okay, I can do that too of course, but
+it looks a little different and uh might
+get uh you know, might take some time to
+wrap your head around this concept.
+Okay. But when you need to have formula,
+okay, in Python, it's a function. Okay.
+So first you define what function you
+want to to have. So that's going to be
+diff. Okay. So you start with the
+function. Okay. And you can name it
+anything. I'm going to name it rating
+function.
+Okay.
+Like this. Okay. And this function is
+going to be special because you you know
+you already know that what you want to
+apply this function to it's like a
+formula right the formula apply to the
+rating columns okay so in this function
+I want to get the argument all right and
+that argument should be the rating okay
+so I anticipate that the things that
+comes into my function is going to be
+the rating okay so I'm going to type
+ratings in here okay so this one I I
+design it so I can do whatever I want.
+Okay. Yeah.
+And then if I have the rating then I
+want to create the condition right. So
+if rating is larger than eight okay I
+want to return good
+else
+I want to return bad.
+Okay. As you can imagine that this
+particular function is exactly the same.
+Sorry, let me just do this for you.
+Okay, it's exactly the same as this one
+right here.
+Like this thing in here. It's like this
+one. Same thing.
+It's the same thing as you would write
+in Excel formula. Okay.
+And you can make a case that in this
+particular ca in particular example
+writing in Excel is shorter right I mean
+I have to use five lines of code instead
+of just one lines in here and I agree
+okay in this situation writing in Excel
+it's better I mean I guess it's more
+concise okay but but you'll see my point
+later on okay
+so once I have this uh this formula a
+function I have to kind of apply it into
+this rating, right? Because in Excel, I
+explicitly said that I want this I2 in
+here, right? This I2 is like a rating
+function. So a rating columns, right? So
+I need to applied it to the rating
+columns. Okay, in order to do that, I
+want to do this movies dot rate uh
+movies and then I want to pick the
+rating.
+Okay, so I'm selecting the rating
+columns, right? And I want to apply.
+What do I want to apply? I want to apply
+this function in it.
+Okay. And if I were to run this, you're
+going to see that I have good and bad.
+Okay,
+I don't think you have seen this before.
+This is uh kind of a intermediate to
+advanced concept. Okay. So there are
+time like I always tell you right if you
+have function right if you want to use
+your function you need to have
+parenthesis right but this is the only
+the time one of the few time when I will
+tell you that you don't need the
+parenthesis okay this is different from
+if you were to write something like this
+okay so notice the difference right if I
+write something like this it does not
+work. I think it just yell at me. Yeah,
+it's just going to yell at me. Okay, in
+order for this to work, you cannot have
+the parenthesis. You only need the name
+of the function, which is totally weird,
+right? Like why would you give it the
+name of the function and not have the
+parenthesis like you're not calling it,
+right? This is a time where I should
+tell you that this
+apply thing is called the higher order
+function. Okay. Okay. So apply right.
+It's apply right. It's called the higher
+order function. Okay. This fancy names
+tells me that when you want to use
+apply, it needs the function but it
+doesn't need the function to be called.
+Okay, it just need the name of the
+function only. So it is a function that
+takes the function as an argument. So
+it's a function that needs function. So
+that's why it's called higher order
+function. Okay. So you give it a
+function like this. You haven't called
+it yet, right? What this apply is going
+to do is it's going to apply this
+function to all the data in the rating
+columns. Okay. So one by one you know
+start from the first data until the one
+1,00 data it's going to apply that
+particular function into that data
+meaning that it's going to feed in the
+rating you know from the first row to
+the last row into this argument right
+here. Okay. And what you're returning is
+actually you can you know we're
+returning the the text. Okay.
+So this one will take some time to to
+wrap your head in. But uh and we will we
+will revisit this topic later on. Okay.
+But I just want to kind of prelude to
+this that uh this particular thing like
+the whole thing in here is the same as
+doing this one. The same thing. Okay.
+just want to kind of set the stage uh
+for the uh uh I guess a more in-depth uh
+topic later on. But this is how you
+would kind of apply a formula to the
+column like what you would do in Excel.
+Okay?
+All right. So
+right now I already have the results,
+right? So all I need to do what's left
+is actually to create the new function
+uh sorry a new column, right? So I'm
+going to say movies. Okay. And now I
+want to give it a new name, new column
+name called rating category
+category.
+Okay. And then it's going to set it
+equal to whatever this thing gives me
+which is good and bad. Right? And then
+let's me see movies.
+Oh, okay. I for I have extra. Okay. And
+if I run it and you're gonna see that I
+have the new column which has the result
+from that formula. Okay.
+Okay. And again if you think that this
+one looks way too complicated I agree
+for something simple like this. This is
+kind of overkill. But you're going to
+see that there are times when we need
+complex logic. And this pattern is
+actually very very useful for something
+that is much much complex than this.
+It's going to look always it always
+going to look like this. Uh no matter
+how how difficult your logic is going to
+be. Okay. It's going to look like this.
+And you will see later on. Okay.
+Okay. And uh just one very very last
+thing. Okay. Uh if you start to get even
+more advanced in uh in Python, you can
+even write like all of this logic in
+just one line. Check this one out. This
+one is actually the same thing as what I
+was doing uh before. Oh, okay. Actually,
+I have this one. Okay, so notice that
+this is the same thing as what I was
+doing in here, but just one line instead
+of like seven line. So this one is a
+advanced way of doing it's called the
+lambda function. Okay. So you don't need
+to know this one yet. Okay. Uh wait
+until you are more comfortable with
+other concept first before you come back
+to here. But there always going to be a
+way for you to write shorter things.
+Okay. But this one I I I'll let's let's
+hold on to this for now. Okay. All
+right. Thank you for uh staying with me.
+Uh we'll just get like 10 minutes break.
+Okay. and come back for the rest of the
+class. Okay.

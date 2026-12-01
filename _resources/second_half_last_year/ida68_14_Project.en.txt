@@ -1,0 +1,440 @@
+Okay. So, good afternoon everyone. So,
+thank you again for uh coming on time.
+Okay. So, before I uh we go into our uh
+materials, I like to do a couple
+announcement and talk about the project
+first. Okay. So, the announcement is uh
+so next week I will not be in town. So,
+I have to uh conduct the class online.
+So, it will be shorter. Okay. So it will
+be the online online class. So sorry
+about that. I could not be here but I
+would like to continue. Okay. So it will
+be the same time but um I'll I'll make
+announcement again in in mango. Okay. Uh
+the second thing I want to talk about
+first is project. Okay. Because this
+thing is actually uh quite substantial
+in terms of the grades. Okay. So we need
+to to talk about this.
+All right. So I'm going to go for the
+details. Okay.
+Okay. So first of all, so this is going
+to be uh the group project. Okay. So you
+can do I mean if you want to do that
+alone
+suit yourself. Okay. But uh maximum of
+two person per group. Okay. Group of
+two. Okay. And just want to emphasize
+this is actually more sub more important
+than the final. Okay? Because you know
+I'm supposed to give you 50% of the
+grading score. Okay? And the project uh
+takes 20% out of that. Okay? And if you
+remember when I uh discussed the uh the
+grade distribution from me uh during the
+first class if I go to the detail in
+here okay I just want to make sure that
+you are aware okay the grading okay you
+know all the the finals only uh account
+for only 15% of your grades but the
+project is actually 20%. Okay so the
+project is actually more important than
+final for me at least. Okay. So maybe
+you can uh spend a little bit more time
+on the project and you a little bit more
+effort on the project and that's what I
+uh I expect you to and I think it will
+be a good experience because you know
+when when you do all of this data
+analysis like exam doesn't make any
+sense because you can it doesn't really
+prove anything much but if you have work
+on your project I think it will be more
+valuable like experience wise you know
+because I improve my skill because I
+work on the real data. That's how I get
+better. So, I want you to get better,
+too.
+Okay. All right. So, again, just to
+hammer it down, 20% of your grade
+project. Okay. So, make it make it
+count. Okay. Next stop is again, if you
+want to do it alone or that's fine or if
+you uh pair with your friends because
+you know I at least I don't want it to
+be too hard. So, I want you to uh kind
+of work with your friends. that will be
+a good experience too. Okay. And uh
+actually this one I'm going to change uh
+this one. Okay. So uh I'm so this one
+just kind of ignore it for now. Okay.
+Ignore it for now. So the date is
+actually quite um it's wrong. Okay. I'll
+talked about the date later on. So don't
+don't worry. Okay. But uh but what you
+are working on is that you're going to
+work on some data and you're going to do
+some analysis plus visualization. Okay.
+And in the end, I think we're gonna uh
+do some presentation and then this is
+just the things that you're gonna or uh
+deliver to me. So uh I think I'll I'll
+I'll um uh finalize it finalize it later
+on. Okay. But let's let's talk about
+what you will be doing in the projects
+uh first shall we? Okay. So first you
+are going to select the data and I think
+that's the most important steps. Okay.
+because the data is going to dictate how
+your project is going to be. Okay? How
+are you going to analyze, how you're
+going to get the insights out of it,
+okay? Uh the data can come from anywhere
+as long as it's not like a super secret
+or you know the the uh privacy data. So
+make sure that it's doesn't like I can I
+can read it without getting you know
+like il uh you know illegal uh
+consequence or something like that. uh
+if you don't have the data another place
+uh that you can go find is called Keko.
+Okay. So this is the uh the paradise for
+the data scientists. Okay. If you go to
+keko.com then you can uh search for the
+data sets. Okay. And it has like tons of
+data sets in here for you to uh to work
+on. Okay. What I suggest you uh when you
+look through the data. So think about
+you know what what you will be encounter
+when you uh go out uh to work right I
+mean you work for if you want to go for
+like industrial uh sector then yeah
+manufacturing data or sales data like
+human resource data it will be something
+that you might encounter in the future.
+Okay. And also when you choose your data
+maybe you should uh pick the one that is
+you know not too small like a a good
+rule of thumb is if you can see all the
+data in one Excel sheet that's too small
+okay when you use the Python as your
+data analysis tool you want you might
+want data to be bigger in terms of rows
+like I mean if you have to scroll a lot
+then that's a good candidate right and
+also if it has lots of columns you have
+to go through the right in order to see
+all the columns. Yeah, I think that's a
+good one. Okay. And even better, and
+this is something that I will try to
+kind of motivate you to do is try to
+find the data that separate into
+multiple sheets and you have to link
+them. This is actually one of the thing
+that will make Python super useful. Like
+for example, maybe as an industrial
+engineer, you got to get some data from
+one person and then the other person
+from the other, I don't know, factory or
+department. But then they do have some
+common columns and you have to join
+them. That would be the most common
+thing and the most kind of like the
+headache things that you need to do if
+you have to do an Excel. Once the data
+get larger joining the data become
+problematic uh errorrone and also quite
+tedious. Okay. And that would be a good
+candidate for uh using you know Python
+and uh the things that we talked about.
+Okay. So, uh, a good rule of thumb, it
+should be somewhat not too small. Okay?
+You got to scroll a lot either down or
+to the right. Okay? And also, you don't
+want to choose a data that is like 10
+GB. Okay? Because you're going to run
+out of memory. So, I'm not expect so
+don't do that. Okay? Uh, if you really
+want the big data, another way to do is
+when you download it, you can use Python
+to uh reduce the number of data. You can
+sample the data. That's this is actually
+my my my trick too. If I have to work
+with data that is too really really
+large sometime I just sample maybe like
+10% of it and panda also have a function
+to sample the data for you and then when
+you are prototyping you can uh samp use
+your sample data sets and then once
+you're done you can just change your
+file name into the big one and you're
+done. Okay. So possible to use big data
+but I I would highly recommend that you
+find a way to sample the data and
+experiment with the smaller version.
+Okay. But again uh highly recommend this
+uh website for uh the the data sets that
+you want to work at. Okay.
+All right. So once you do once you shoot
+your choose your uh data set then the
+next is you have to kind of find a way
+or come up with a uh the data processing
+steps and that is using panda. So the
+thing that we have been learning I think
+that's uh the best tool in the industry
+for uh the large data. Okay. So uh what
+are the steps that you're going to do?
+You have to clean you have to find
+duplicates remove duplicates you have to
+change a column name. So anything that
+you have to do, please do it in Python.
+No, you don't want to be changing your
+original data in any shape or form. Just
+keep it like that. Okay? And then shoot
+do all of the steps in Python. I think
+that will be something that I I'm I'm I
+encouraging you to do that. Okay? All
+right. And then once you have your data
+available for analysis, then you can,
+you know, start performing some
+analysis. And when I say analysis, I
+don't have it doesn't have to be, you
+know, like a full-blown things, but you
+know, what do you want to get out of it?
+Maybe you want to calculate the average
+of customer uh uh age, maybe you want to
+see the mean sale of something or you
+want to plot some graphs on it to see
+how the trend looks like. So you can
+come up with all kind of an analysis
+that uh that might be appropriate for
+the data. Uh keep in mind that maybe if
+you're an engineer and you see the data,
+maybe there's something that you want to
+see out of it. Okay, you can use Python,
+Panda and also the the the uh the
+visualization library that we will go uh
+cover uh maybe next week. Okay, or you
+can use also the uh um the the software
+uh visualization software that we will
+be looking at today. It's called Google
+Lucer Studio and that's also the best
+one for me in terms of you know
+accessibility and also the feature wise
+you can use Lucer Studio too. Okay. So I
+I will encourage you to explore all
+kinds of option for you to perform some
+analysis. Okay. And also again I guess
+this is the the last one which is you
+know using Lucer Studio. Okay. So okay.
+So uh backtrack a little bit. So maybe
+number three just use Python and then
+number four just create the uh Lucer
+Studio. Okay. So in the uh uh data
+visualization software there are three
+uh main software that people use. One is
+PowerBI.
+It's used in a lot of company like
+Murata. They also use PowerBI too. And
+also Tableau uh which uh they have the
+educational license. So many university
+like to teach Tableau but once you go to
+the company they don't they don't
+usually use it because typically they
+have to pay extra. So PowerBI usually
+come with the Microsoft 365. So it's
+already built in. Okay. But for me, I
+like to use Lucer Studio because I think
+this one is the most accessible in terms
+of the price and also the cost. Okay,
+I'll talk about it later uh today. All
+right. So, so think about the uh the
+things that you will be doing data set
+selection, you know, some of the data
+processing analysis and then the uh
+dashboard. Okay. So, once you done all
+of this, then you're going to uh
+essentially present it to me. Okay. So
+we'll do the uh private presentation. We
+will not do it in class. Okay. So you do
+it in my office for each of the groups.
+Okay. So how am I going to grade you?
+Okay. So these are the things that I
+will uh grade you. So out of that 20%.
+So these are all the uh distribution of
+the score within that 20%. Okay. So I
+mean it's pretty standard, right? But
+take a closer look at the first item.
+It's called proposal. Okay. So that's
+the that's the first thing you probably
+need to think about is to propose what
+you are doing to me. Okay. So I guess
+we'll be meeting in my office twice for
+each of the groups. So first you will be
+proposing to me so that I know if your
+data is appropriate and I also can uh
+help you you know guide what are you
+going to do with the data. Okay. Mostly
+I'll just try to make it so that it's uh
+it's doable but not too small or not too
+large in terms of the scope. Okay. And
+the rest is pretty standard. Right.
+Right. Okay. All right. And then the
+timeline. So that's also uh pretty
+important. It's so important that I also
+put it on the web too. So right here,
+same thing. Timeline. Okay. So I will
+remove this date very very soon right
+after this. So please just ignore please
+ignore this date. Okay, I think it just
+come from the other slide. So ignore
+this date for now. Okay, the timeline uh
+the one that's uh more final. This one
+is a finalized timeline. Okay, so during
+starting today for two weeks it's the
+proposal time. Okay. So you will be like
+I will be meeting you in my office at
+least once for all for each of the
+groups. Okay. To talk about first what
+is your data and how are you going to
+process it? How are you to present it?
+Okay. And then the next two weeks okay
+and take a note that the this this is
+actually going uh into the finals exam
+week. Okay. uh you will be meeting one
+hopefully once okay I don't want you to
+represent it doesn't I don't want you to
+do too much work but hopefully we'll
+just be meeting once one more time for
+the final presentation so all the things
+that you did typically you put into
+presentation like Canva and just present
+it to me okay and I'll ask some
+questions and things like that okay and
+that would be the uh the the things that
+you will do in your projects okay so
+again if you So if you come to me and
+talk about the proposal please you know
+uh prepare some information like what is
+the data sets that you want okay what
+are the processing steps uh what kind of
+analysis that you want to do and what
+kind of visualizations okay uh and I I
+will help you uh kind of narrow down or
+expand the scope as necessaries
+okay and also the presentation if you
+want to you know make your then you and
+follow the uh the topics in here which
+is you know it's a similar things to
+what the the grading criteria is going
+to be okay so make sure that you present
+all of this so that I can give you score
+accordingly okay
+all right and very important okay this
+is English all right so we will not be
+presenting and asking questions in Thai
+okay I will not speak to you in Thai if
+you speak to me in Thai I will ignore
+it. Okay. So during the presentation and
+the question so will be in English.
+Okay. And I will be recording your
+presentation. Okay. But not your
+questions and answer. Okay. So please
+prepare your English presentation. Okay.
+I'll be recording uh because I always
+record student presentation for the
+future classes so that they know you
+know how what's the project's all about.
+So it will be more useful that way. So,
+so just prepare uh your presentation
+accordingly but during the questions it
+will be private. So what happened there
+nobody know. Okay. Just the presentation
+part. Okay. All right. It'll be fun. It
+will be fun. Okay. It will be fun.
+Okay. And okay. So what are we uh in
+order to come to my office because you
+know I usually go to a lot of meetings
+right and teaching a lot. So if you want
+to know uh you need my help or you need
+to present or propose right which you
+know uh with the school uh you have to
+propose because that's 10% of your
+grades right you have to use this
+scheduling link right here okay so maybe
+we can uh visit this one for a bit okay
+so if I click here then it goes into
+another uh application
+as you can see that uh you can see my
+available time and you and book me
+accordingly. You know, if you don't book
+me through this uh through this system,
+I am not guaranteed that I will be in my
+office. Okay? So, please use this system
+for uh scheduling. Okay? For example, if
+you want to book me tomorrow, I mean,
+I'm okay if you just want to talk uh
+discuss your project. You know, it
+doesn't have to be proposal. Okay? But
+at least you have to propose to me once
+uh within the next two week. That's all.
+So uh for example you can click this
+time see I'm I'm available right so you
+can click next okay and uh just make a
+note that uh the email here it's
+actually the one that uh will be in the
+correspondent with the system so if I
+were to cancel it which happened uh once
+in a while uh you will be notified via
+this email. So make sure you input the
+email that you can actually receive the
+information from. Okay. So, uh or else
+it might be that I cancel your
+appointment but you didn't see my
+cancellation and then you come to my
+office and I'm not there. Okay. So, that
+that already happened for the other
+class. So, I'll so please uh use the
+email that uh you know your regular
+emails. Okay. So that you uh you are in
+my correspondence. Okay. But typically
+if I cancel I'll try to remind you again
+in Microsoft team. So sometime I forgot
+and uh kind of you know we didn't see
+one another. Okay. So that's it. Okay.
+All right. So please use this link.
+Okay. Uh the other uh just if you talk
+to me directly it's hard to do the
+scheduling. All right. Again, just to
+hammer it down, within the next two
+weeks, I'm expecting you to come to me
+uh each group once at least to talk
+about your proposal and then for the
+next two week, you can come to me again
+for uh the final presentation.
+Okay? And again, I do not really want
+you to postpone it until the week, the
+finals week, right? Usually if you can
+finish everything by you know the uh uh
+the fin before the final begins that
+will be the best right because the 9th
+is actually the last week of school. So
+I mean if you just get it done then
+you're all done right and you can you
+know uh study for your finals uh during
+the finals week. So I think that would
+be the best. But for me, I think I don't
+want to force you too much. So that's
+why I'm expanding the time to the finals
+week. But in reality, I think it might
+be best for you to finish it before
+final begins.
+Okay? So uh please do not uh wait for
+too long. That's I would say, you know,
+uh do not be too complacent. Okay. All
+right. Do you guys have any questions
+for the project?
+Okay. If not then uh if anything just
+talk to me about the project. Okay.
+later on.
