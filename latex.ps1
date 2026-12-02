@@ -36,18 +36,5 @@ function Compile-LaTeXDocument {
     }
 }
 
-# Compile-LaTeXDocument -Folder "src/T02_ml_basics/S1" -Stem "_linear_regression"
-# Compile-LaTeXDocument -Folder "src/T02_ml_basics/S2" -Stem "_classification"
-# Compile-LaTeXDocument -Folder "src/T03_ffn_basics/S1" -Stem "_xor"
-# Compile-LaTeXDocument -Folder "src/T03_ffn_basics/S2" -Stem "_gradient_descent"
-# Compile-LaTeXDocument -Folder "src/T03_ffn_basics/S3" -Stem "_forward_backprop"
-# Compile-LaTeXDocument -Folder "src/T03_ffn_basics/S4" -Stem "_mlp"
-# Compile-LaTeXDocument -Folder "src/T03_ffn_basics/S4_E1" -Stem "_pytorch"
-# Compile-LaTeXDocument -Folder "src/T04_cnn_long/S1" -Stem "_motivation"
-# Compile-LaTeXDocument -Folder "src/T04_cnn_long/S2" -Stem "_convolution"
-# Compile-LaTeXDocument -Folder "src/T04_cnn_long/S3" -Stem "_building_blocks"
-# Compile-LaTeXDocument -Folder "src/T04_cnn_long/S4" -Stem "_architectures"
-# Compile-LaTeXDocument -Folder "src/T04_cnn_long/S5" -Stem "_vision_tasks"
-# Compile-LaTeXDocument -Folder "src/T04_cnn/R1" -Stem "_cnn_basics"
-Compile-LaTeXDocument -Folder "src/T04_cnn/R2" -Stem "_architectures_vision"
-Compile-LaTeXDocument -Folder "src/T04_cnn_long/S5" -Stem "_vision_tasks"
+# One line per session note (comment out the ones you do not need to rebuild)
+Compile-LaTeXDocument -Folder "lectures/T02_M1_S1" -Stem "_summarizing"

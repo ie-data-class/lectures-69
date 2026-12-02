@@ -7,13 +7,22 @@
 %     lecturemath.sty  — math shorthands (\bx, \yhat, \pd, …)
 %
 %   Usage (in each lecture file, right after \documentclass):
-%     \makeatletter\def\input@path{{../../}}\makeatother
+%     \makeatletter\def\input@path{{<relative path to this folder>}}\makeatother
 %     \usepackage{lecturenotes}
+%
+%   The path is relative to the lecture file and must end with "/".
+%   Use one "../" for each folder level between the .tex file and this .sty:
+%     lectures/T02_M1_S1/_summarizing.tex     ->  \def\input@path{{../}}
+%     lectures/T03_xxx/S1/_topic.tex          ->  \def\input@path{{../../}}
 % ══════════════════════════════════════════════════════════════════════════════
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesPackage{lecturenotes}[2026/11/04 Shared preamble for lecture notes]
 
 % ── Packages ──────────────────────────────────────────────────────────────────
+% T1 encoding: underscores, <, >, " print correctly in \texttt (e.g. to_numpy);
+% lmodern keeps the Computer Modern look with scalable fonts.
+\RequirePackage[T1]{fontenc}
+\RequirePackage{lmodern}
 \RequirePackage{amsmath, amssymb, amsthm}
 \RequirePackage{geometry}
 \RequirePackage{booktabs}

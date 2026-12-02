@@ -1,0 +1,245 @@
+Order Date,Region,Province,Product Type,Flavor,Quantity,Shipping Cost,Total Cost
+2020-01-01,Northeast,Khon Kaen,Bar,Carrot,3300,1.77,5841.0
+2020-01-04,Northeast,Khon Kaen,Biscuits,Whole Wheat,8700,3.49,30363.0
+2020-01-07,North,Chiang Mai,Cookies,Chocolate,5800,1.87,10846.0
+2020-01-10,Northeast,Chaiyaphum,Cookies,Chocolate,8200,1.87,15334.0
+2020-01-13,Northeast,Khon Kaen,Cookies,Cheese,3800,2.18,8284.0
+2020-01-16,Northeast,Khon Kaen,Bar,Carrot,5400,1.77,9558.0
+2020-01-19,Northeast,Khon Kaen,Biscuits,Whole Wheat,14900,3.49,52001.0
+2020-01-22,North,Chiang Mai,Bar,Carrot,5100,1.77,9027.0
+2020-01-25,Northeast,Chaiyaphum,Bar,Carrot,10000,1.77,17700.0
+2020-01-28,Northeast,Chaiyaphum,Crisps,Potato,2800,1.35,3780.0
+2020-01-31,Northeast,Khon Kaen,Cookies,Cheese,3600,2.18,7848.0
+2020-02-03,Northeast,Khon Kaen,Cookies,Chocolate,3100,1.87,5797.0
+2020-02-06,Northeast,Khon Kaen,Biscuits,Whole Wheat,2800,3.49,9772.0
+2020-02-09,North,Chiang Mai,Bar,Carrot,4400,1.77,7788.0
+2020-02-12,Northeast,Chaiyaphum,Bar,Carrot,2300,1.77,4071.0
+2020-02-15,Northeast,Chaiyaphum,Crisps,Potato,2700,1.35,3645.0
+2020-02-18,Northeast,Khon Kaen,Cookies,Cheese,4300,2.18,9374.0
+2020-02-21,Northeast,Khon Kaen,Cookies,Cashew,12300,2.84,34932.0
+2020-02-24,North,Chiang Mai,Bar,Strawberry,4200,1.87,7854.0
+2020-02-27,North,Chiang Mai,Cookies,Cashew,3300,2.84,9372.0
+2020-03-02,Northeast,Chaiyaphum,Cookies,Chocolate,8500,1.87,15895.0
+2020-03-05,North,Nan,Cookies,Cashew,3000,2.84,8520.0
+2020-03-08,Northeast,Khon Kaen,Bar,Carrot,6100,1.77,10797.0
+2020-03-11,Northeast,Khon Kaen,Biscuits,Whole Wheat,4000,3.49,13960.0
+2020-03-14,North,Chiang Mai,Cookies,Chocolate,8600,1.87,16082.0
+2020-03-17,Northeast,Chaiyaphum,Bar,Carrot,3800,1.77,6726.0
+2020-03-20,Northeast,Chaiyaphum,Crisps,Potato,6800,1.68,11424.0
+2020-03-23,North,Nan,Cookies,Chocolate,3900,1.87,7293.0
+2020-03-26,Northeast,Khon Kaen,Bar,Strawberry,10300,1.87,19261.0
+2020-03-29,Northeast,Khon Kaen,Cookies,Cashew,19300,2.84,54812.0
+2020-04-01,North,Chiang Mai,Bar,Carrot,5800,1.77,10266.0
+2020-04-04,North,Chiang Mai,Crisps,Potato,6800,1.68,11424.0
+2020-04-07,Northeast,Chaiyaphum,Bar,Carrot,9100,1.77,16107.0
+2020-04-10,Northeast,Chaiyaphum,Biscuits,Whole Wheat,2300,3.49,8027.0
+2020-04-13,North,Nan,Crisps,Potato,2800,1.68,4704.0
+2020-04-16,Northeast,Khon Kaen,Bar,Carrot,4800,1.77,8496.0
+2020-04-19,Northeast,Khon Kaen,Crisps,Potato,13400,1.68,22512.0
+2020-04-22,North,Chiang Mai,Bar,Carrot,2000,1.77,3540.0
+2020-04-25,Northeast,Chaiyaphum,Bar,Carrot,5300,1.77,9381.0
+2020-04-28,Northeast,Chaiyaphum,Crisps,Potato,6400,1.68,10752.0
+2020-05-01,North,Nan,Cookies,Chocolate,6300,1.87,11781.0
+2020-05-04,Northeast,Khon Kaen,Bar,Strawberry,10500,1.87,19635.0
+2020-05-07,Northeast,Khon Kaen,Cookies,Cashew,13800,2.84,39192.0
+2020-05-10,North,Chiang Mai,Bar,Carrot,2500,1.77,4425.0
+2020-05-13,North,Lampang,Biscuits,Whole Wheat,2100,3.49,7329.0
+2020-05-16,Northeast,Chaiyaphum,Bar,Carrot,6100,1.77,10797.0
+2020-05-19,Northeast,Chaiyaphum,Crisps,Potato,4900,1.68,8232.0
+2020-05-22,North,Nan,Cookies,Chocolate,5500,1.87,10285.0
+2020-05-25,Northeast,Khon Kaen,Cookies,Cheese,2700,2.18,5886.0
+2020-05-28,Northeast,Khon Kaen,Bar,Carrot,5800,1.77,10266.0
+2020-05-31,Northeast,Khon Kaen,Biscuits,Whole Wheat,3300,3.49,11517.0
+2020-06-03,North,Lampang,Cookies,Cashew,28800,2.84,81792.0
+2020-06-06,Northeast,Chaiyaphum,Cookies,Chocolate,7600,1.87,14212.0
+2020-06-09,North,Nan,Bar,Carrot,4200,1.77,7434.0
+2020-06-12,North,Nan,Biscuits,Whole Wheat,2000,3.49,6980.0
+2020-06-15,Northeast,Surin,Bar,Carrot,7500,1.77,13275.0
+2020-06-18,Northeast,Surin,Biscuits,Whole Wheat,3800,3.49,13262.0
+2020-06-21,North,Lampang,Bar,Carrot,30600,1.77,54162.0
+2020-06-24,North,Lampang,Crisps,Potato,2800,1.68,4704.0
+2020-06-27,Northeast,Chaiyaphum,Bar,Strawberry,11000,1.87,20570.0
+2020-06-30,Northeast,Chaiyaphum,Cookies,Cashew,5100,2.84,14484.0
+2020-07-03,North,Nan,Bar,Carrot,5200,1.77,9204.0
+2020-07-06,North,Nan,Biscuits,Whole Wheat,2800,3.49,9772.0
+2020-07-09,Northeast,Surin,Bar,Carrot,13600,1.77,24072.0
+2020-07-12,Northeast,Surin,Biscuits,Whole Wheat,4200,3.49,14658.0
+2020-07-15,North,Lampang,Cookies,Chocolate,7500,1.87,14025.0
+2020-07-18,Northeast,Chaiyaphum,Bar,Strawberry,7200,1.87,13464.0
+2020-07-21,Northeast,Chaiyaphum,Cookies,Cashew,5600,2.84,15904.0
+2020-07-24,North,Nan,Bar,Strawberry,5100,1.87,9537.0
+2020-07-27,North,Nan,Crisps,Potato,3100,1.68,5208.0
+2020-07-30,Northeast,Surin,Bar,Strawberry,5600,1.87,10472.0
+2020-08-02,Northeast,Surin,Cookies,Cashew,13700,2.84,38908.0
+2020-08-05,North,Lampang,Cookies,Chocolate,10700,1.87,20009.0
+2020-08-08,Northeast,Chaiyaphum,Bar,Carrot,2400,1.77,4248.0
+2020-08-11,Northeast,Chaiyaphum,Biscuits,Whole Wheat,3000,3.49,10470.0
+2020-08-14,North,Nan,Cookies,Chocolate,7000,1.87,13090.0
+2020-08-17,Northeast,Surin,Cookies,Cheese,3100,2.18,6758.0
+2020-08-20,Northeast,Surin,Bar,Carrot,10900,1.77,19293.0
+2020-08-23,Northeast,Surin,Biscuits,Whole Wheat,2100,3.49,7329.0
+2020-08-26,North,Lampang,Cookies,Chocolate,8000,1.87,14960.0
+2020-08-29,Northeast,Chaiyaphum,Bar,Strawberry,7500,1.87,14025.0
+2020-09-01,Northeast,Chaiyaphum,Cookies,Cashew,7400,2.84,21016.0
+2020-09-04,North,Nan,Bar,Carrot,4500,1.77,7965.0
+2020-09-07,Northeast,Surin,Cookies,Cheese,2800,2.18,6104.0
+2020-09-10,Northeast,Surin,Bar,Carrot,14300,1.77,25311.0
+2020-09-13,Northeast,Surin,Crisps,Grains,2700,3.15,8505.0
+2020-09-16,North,Lampang,Bar,Carrot,13300,1.77,23541.0
+2020-09-19,Northeast,Chaiyaphum,Cookies,Cheese,11000,2.18,23980.0
+2020-09-22,Northeast,Chaiyaphum,Cookies,Chocolate,6500,1.87,12155.0
+2020-09-25,North,Nan,Bar,Strawberry,3300,1.87,6171.0
+2020-09-28,Northeast,Surin,Cookies,Cheese,8100,2.18,17658.0
+2020-10-01,Northeast,Surin,Bar,Carrot,7700,1.77,13629.0
+2020-10-04,Northeast,Surin,Biscuits,Whole Wheat,3800,3.49,13262.0
+2020-10-07,North,Lampang,Bar,Carrot,4000,1.77,7080.0
+2020-10-10,North,Lampang,Crisps,Potato,11400,1.68,19152.0
+2020-10-13,Northeast,Chaiyaphum,Cookies,Cheese,22400,2.18,48832.0
+2020-10-16,Northeast,Chaiyaphum,Bar,Carrot,14100,1.77,24957.0
+2020-10-19,Northeast,Chaiyaphum,Biscuits,Whole Wheat,3200,3.49,11168.0
+2020-10-22,North,Nan,Bar,Carrot,2000,1.77,3540.0
+2020-10-25,Northeast,Surin,Cookies,Cheese,4000,2.18,8720.0
+2020-10-28,Northeast,Surin,Cookies,Chocolate,4900,1.87,9163.0
+2020-10-31,Northeast,Surin,Biscuits,Whole Wheat,4600,3.49,16054.0
+2020-11-03,North,Lampang,Bar,Carrot,3900,1.77,6903.0
+2020-11-06,North,Lampang,Crisps,Potato,6200,1.68,10416.0
+2020-11-09,Northeast,Chaiyaphum,Bar,Carrot,9000,1.77,15930.0
+2020-11-12,North,Nan,Cookies,Cheese,10300,2.18,22454.0
+2020-11-15,North,Nan,Cookies,Cashew,3200,2.84,9088.0
+2020-11-18,Northeast,Surin,Bar,Strawberry,6600,1.87,12342.0
+2020-11-21,Northeast,Surin,Cookies,Cashew,9700,2.84,27548.0
+2020-11-24,North,Lampang,Bar,Carrot,3000,1.77,5310.0
+2020-11-27,North,Lampang,Crisps,Potato,2900,1.68,4872.0
+2020-11-30,Northeast,Chaiyaphum,Bar,Carrot,9200,1.77,16284.0
+2020-12-03,North,Nan,Cookies,Cheese,13900,2.18,30302.0
+2020-12-06,North,Nan,Cookies,Cashew,2900,2.84,8236.0
+2020-12-09,Northeast,Surin,Bar,Banana,3000,2.27,6810.0
+2020-12-12,Northeast,Surin,Cookies,Chocolate,3600,1.87,6732.0
+2020-12-15,Northeast,Surin,Biscuits,Whole Wheat,4100,3.49,14309.0
+2020-12-18,North,Lampang,Bar,Carrot,4400,1.77,7788.0
+2020-12-21,North,Lampang,Crisps,Potato,2900,1.68,4872.0
+2020-12-24,Northeast,Chaiyaphum,Cookies,Cheese,23700,2.18,51666.0
+2020-12-27,Northeast,Chaiyaphum,Cookies,Chocolate,6500,1.87,12155.0
+2020-12-30,North,Nan,Cookies,Cheese,8300,2.18,18094.0
+2021-01-02,Northeast,Surin,Cookies,Cheese,3200,2.18,6976.0
+2021-01-05,Northeast,Surin,Bar,Carrot,6300,1.77,11151.0
+2021-01-08,Northeast,Surin,Crisps,Grains,2900,3.15,9135.0
+2021-01-11,North,Lampang,Bar,Strawberry,7700,1.87,14399.0
+2021-01-14,North,Lamphun,Cookies,Cashew,8000,2.84,22720.0
+2021-01-17,Northeast,Chaiyaphum,Bar,Carrot,10200,1.77,18054.0
+2021-01-20,Northeast,Chaiyaphum,Biscuits,Whole Wheat,3100,3.49,10819.0
+2021-01-23,North,Nan,Bar,Carrot,5600,1.77,9912.0
+2021-01-26,Northeast,Surin,Cookies,Cheese,5200,2.18,11336.0
+2021-01-29,Northeast,Nakhon Phanom,Bar,Carrot,5100,1.77,9027.0
+2021-02-01,Northeast,Nakhon Phanom,Crisps,Potato,2400,1.68,4032.0
+2021-02-04,North,Lamphun,Cookies,Cheese,5800,2.18,12644.0
+2021-02-07,North,Lamphun,Cookies,Chocolate,3400,1.87,6358.0
+2021-02-10,Northeast,Chaiyaphum,Bar,Carrot,3400,1.77,6018.0
+2021-02-13,Northeast,Chaiyaphum,Crisps,Potato,2100,1.68,3528.0
+2021-02-16,North,Nan,Cookies,Cashew,2900,2.84,8236.0
+2021-02-19,Northeast,Nakhon Phanom,Bar,Carrot,6800,1.77,12036.0
+2021-02-22,Northeast,Nakhon Phanom,Crisps,Grains,3100,3.15,9765.0
+2021-02-25,North,Lamphun,Cookies,Cheese,3000,2.18,6540.0
+2021-02-28,North,Lamphun,Cookies,Chocolate,23200,1.87,43384.0
+2021-03-02,Northeast,Chaiyaphum,Bar,Strawberry,6800,1.87,12716.0
+2021-03-05,Northeast,Chaiyaphum,Cookies,Cashew,9700,2.84,27548.0
+2021-03-08,North,Phrae,Bar,Strawberry,8600,1.87,16082.0
+2021-03-11,North,Phrae,Crisps,Potato,4100,1.68,6888.0
+2021-03-14,Northeast,Nakhon Phanom,Bar,Carrot,9300,1.77,16461.0
+2021-03-17,Northeast,Nakhon Phanom,Crisps,Potato,4700,1.68,7896.0
+2021-03-20,North,Lamphun,Bar,Carrot,10300,1.77,18231.0
+2021-03-23,North,Lamphun,Crisps,Potato,3300,1.68,5544.0
+2021-03-26,Northeast,Loei,Bar,Strawberry,5700,1.87,10659.0
+2021-03-29,Northeast,Loei,Cookies,Cashew,6500,2.84,18460.0
+2021-04-01,North,Phrae,Bar,Carrot,11800,1.77,20886.0
+2021-04-04,Northeast,Nakhon Phanom,Cookies,Cheese,3600,2.18,7848.0
+2021-04-07,Northeast,Nakhon Phanom,Cookies,Cashew,12300,2.84,34932.0
+2021-04-10,North,Lamphun,Bar,Carrot,9000,1.77,15930.0
+2021-04-13,North,Lamphun,Biscuits,Whole Wheat,2100,3.49,7329.0
+2021-04-16,Northeast,Loei,Bar,Carrot,4800,1.77,8496.0
+2021-04-19,Northeast,Loei,Crisps,Potato,2400,1.68,4032.0
+2021-04-22,North,Phrae,Cookies,Chocolate,6700,1.87,12529.0
+2021-04-25,Northeast,Nakhon Phanom,Bar,Strawberry,2700,1.87,5049.0
+2021-04-28,Northeast,Nakhon Phanom,Cookies,Cashew,12900,2.84,36636.0
+2021-05-01,North,Lamphun,Cookies,Cheese,7700,2.18,16786.0
+2021-05-04,North,Lamphun,Cookies,Chocolate,5800,1.87,10846.0
+2021-05-07,Northeast,Loei,Bar,Strawberry,4700,1.87,8789.0
+2021-05-10,Northeast,Loei,Cookies,Cashew,3300,2.84,9372.0
+2021-05-13,North,Phrae,Cookies,Chocolate,8200,1.87,15334.0
+2021-05-16,Northeast,Nakhon Phanom,Bar,Carrot,5800,1.77,10266.0
+2021-05-19,Northeast,Nakhon Phanom,Crisps,Grains,3000,3.15,9450.0
+2021-05-22,North,Lamphun,Cookies,Chocolate,4300,1.87,8041.0
+2021-05-25,Northeast,Loei,Bar,Carrot,8400,1.77,14868.0
+2021-05-28,North,Phrae,Cookies,Cheese,3600,2.18,7848.0
+2021-05-31,North,Phrae,Cookies,Cashew,4400,2.84,12496.0
+2021-06-03,Northeast,Nakhon Phanom,Bar,Strawberry,2700,1.87,5049.0
+2021-06-06,Northeast,Nakhon Phanom,Cookies,Cashew,12000,2.84,34080.0
+2021-06-09,Northeast,Nakhon Phanom,Biscuits,Whole Wheat,2600,3.49,9074.0
+2021-06-12,North,Lamphun,Bar,Carrot,7300,1.77,12921.0
+2021-06-15,Northeast,Loei,Bar,Strawberry,3800,1.87,7106.0
+2021-06-18,Northeast,Loei,Cookies,Cashew,4000,2.84,11360.0
+2021-06-21,North,Phrae,Bar,Carrot,4100,1.77,7257.0
+2021-06-24,Northeast,Nakhon Phanom,Bar,Banana,2700,2.27,6129.0
+2021-06-27,Northeast,Nakhon Phanom,Cookies,Chocolate,3800,1.87,7106.0
+2021-06-30,Northeast,Nakhon Phanom,Biscuits,Whole Wheat,3400,3.49,11866.0
+2021-07-03,North,Chiang Rai,Bar,Strawberry,6500,1.87,12155.0
+2021-07-06,North,Chiang Rai,Cookies,Cashew,6000,2.84,17040.0
+2021-07-09,Northeast,Loei,Cookies,Cheese,3700,2.18,8066.0
+2021-07-12,Northeast,Loei,Cookies,Chocolate,4000,1.87,7480.0
+2021-07-15,North,Phrae,Bar,Strawberry,2600,1.87,4862.0
+2021-07-18,Northeast,Nakhon Phanom,Bar,Banana,2200,2.27,4994.0
+2021-07-21,Northeast,Nakhon Phanom,Cookies,Chocolate,3200,1.87,5984.0
+2021-07-24,Northeast,Nakhon Phanom,Biscuits,Whole Wheat,2300,3.49,8027.0
+2021-07-27,North,Chiang Rai,Cookies,Cheese,2000,2.18,4360.0
+2021-07-30,North,Chiang Rai,Cookies,Chocolate,6400,1.87,11968.0
+2021-08-02,Northeast,Loei,Bar,Carrot,7100,1.77,12567.0
+2021-08-05,North,Phrae,Cookies,Cheese,9000,2.18,19620.0
+2021-08-08,North,Phrae,Cookies,Cashew,3800,2.84,10792.0
+2021-08-11,Northeast,Nakhon Phanom,Bar,Carrot,5500,1.77,9735.0
+2021-08-14,Northeast,Nakhon Phanom,Crisps,Grains,2200,3.15,6930.0
+2021-08-17,North,Chiang Rai,Bar,Carrot,3400,1.77,6018.0
+2021-08-20,Northeast,Loei,Bar,Strawberry,3900,1.87,7293.0
+2021-08-23,Northeast,Loei,Cookies,Cashew,4100,2.84,11644.0
+2021-08-26,North,Phrae,Bar,Carrot,4100,1.77,7257.0
+2021-08-29,Northeast,Nakhon Phanom,Cookies,Cheese,13600,2.18,29648.0
+2021-09-01,Northeast,Nakhon Phanom,Bar,Carrot,2500,1.77,4425.0
+2021-09-04,Northeast,Nakhon Phanom,Crisps,Grains,2600,3.15,8190.0
+2021-09-07,North,Chiang Rai,Bar,Strawberry,5000,1.87,9350.0
+2021-09-10,North,Chiang Rai,Cookies,Cashew,7900,2.84,22436.0
+2021-09-13,Northeast,Loei,Bar,Carrot,3000,1.77,5310.0
+2021-09-16,Northeast,Loei,Crisps,Potato,2000,1.68,3360.0
+2021-09-19,North,Phrae,Bar,Carrot,4900,1.77,8673.0
+2021-09-22,Northeast,Nakhon Phanom,Cookies,Cheese,4000,2.18,8720.0
+2021-09-25,Northeast,Nakhon Phanom,Bar,Carrot,3100,1.77,5487.0
+2021-09-28,Northeast,Nakhon Phanom,Crisps,Grains,2100,3.15,6615.0
+2021-10-01,North,Chiang Rai,Bar,Strawberry,4300,1.87,8041.0
+2021-10-04,North,Chiang Rai,Cookies,Cashew,4700,2.84,13348.0
+2021-10-07,Northeast,Loei,Cookies,Cheese,17500,2.18,38150.0
+2021-10-10,Northeast,Loei,Cookies,Chocolate,2300,1.87,4301.0
+2021-10-13,North,Phrae,Bar,Carrot,4000,1.77,7080.0
+2021-10-16,Northeast,Nakhon Phanom,Cookies,Cheese,8700,2.18,18966.0
+2021-10-19,Northeast,Nakhon Phanom,Bar,Carrot,4300,1.77,7611.0
+2021-10-22,Northeast,Nakhon Phanom,Biscuits,Whole Wheat,3000,3.49,10470.0
+2021-10-25,North,Chiang Rai,Bar,Carrot,3500,1.77,6195.0
+2021-10-28,Northeast,Loei,Bar,Strawberry,5700,1.87,10659.0
+2021-10-31,Northeast,Loei,Crisps,Potato,2500,1.68,4200.0
+2021-11-03,North,Phrae,Cookies,Chocolate,2400,1.87,4488.0
+2021-11-06,Northeast,Nakhon Phanom,Bar,Strawberry,8300,1.87,15521.0
+2021-11-09,Northeast,Nakhon Phanom,Cookies,Cashew,12400,2.84,35216.0
+2021-11-12,North,Chiang Rai,Bar,Carrot,13700,1.77,24249.0
+2021-11-15,Northeast,Loei,Cookies,Cheese,14600,2.18,31828.0
+2021-11-18,Northeast,Loei,Cookies,Chocolate,3400,1.87,6358.0
+2021-11-21,North,Phrae,Bar,Carrot,2000,1.77,3540.0
+2021-11-24,Northeast,Nakhon Phanom,Cookies,Cheese,13900,2.18,30302.0
+2021-11-27,Northeast,Nakhon Phanom,Cookies,Chocolate,21100,1.87,39457.0
+2021-11-30,Northeast,Nakhon Phanom,Biscuits,Whole Wheat,2000,3.49,6980.0
+2021-12-03,North,Chiang Rai,Bar,Strawberry,4200,1.87,7854.0
+2021-12-06,North,Chiang Rai,Cookies,Cashew,10000,2.84,28400.0
+2021-12-09,Northeast,Loei,Bar,Carrot,3800,1.77,6726.0
+2021-12-12,Northeast,Loei,Biscuits,Whole Wheat,2500,3.49,8725.0
+2021-12-15,North,Phrae,Cookies,Chocolate,9600,1.87,17952.0
+2021-12-18,Northeast,Nakhon Phanom,Cookies,Cheese,3400,2.18,7412.0
+2021-12-21,Northeast,Nakhon Phanom,Cookies,Chocolate,24500,1.87,45815.0
+2021-12-24,Northeast,Nakhon Phanom,Biscuits,Whole Wheat,3000,3.49,10470.0
+2021-12-27,North,Chiang Rai,Bar,Strawberry,3000,1.87,5610.0
+2021-12-30,North,Chiang Rai,Cookies,Cashew,4400,2.84,12496.0

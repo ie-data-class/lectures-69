@@ -51,6 +51,10 @@
 
 Every session produces **one LaTeX note** in the existing format (`lecturenotes.sty` + `studentmode.sty`; see `_example_latex/_classification.tex`). Student copies have `\sol{}` blanks that are filled in during class.
 
+**Folder naming:** `TXX_MX_SX` = lecture number (T01 is the intro, so S1 is T02), module, session. Notes go in `lectures/TXX_MX_SX/_<topic>.tex`; code goes in `codes/TXX_MX_SX/<topic>.py`.
+
+**Writing style in notes:** the note is also the presentation script, so write **short bullet sentences**, not full paragraphs. One idea per bullet. Any additional detail, background or "why" goes in a `notebox`, so the main text stays easy to follow when presenting.
+
 **A typical 90-minute session:**
 
 | Time      | Activity                                                                                       |
@@ -62,7 +66,7 @@ Every session produces **one LaTeX note** in the existing format (`lecturenotes.
 
 **Code walkthrough conventions:**
 
-- One script per session, `code/Sxx_<topic>.py`, using `# %%` cell markers. These paste cleanly into Colab cells and also run in VS Code.
+- One script per session, `codes/TXX_MX_SX/<topic>.py` (same folder name as the note), using `# %%` cell markers. These paste cleanly into Colab cells and also run in VS Code.
 - Data is read directly from a public URL (the course website or a GitHub raw link) with `pd.read_csv(URL)`, so there are no uploads and no Drive mounting.
 - The first code cell always types in the toy table from the note, and the output must match the hand-calculated numbers. This is the bridge from "I computed it" to "the computer computed it".
 - Students are not asked to write code from scratch in class. Assignments ask them to modify and interpret it.
@@ -104,7 +108,7 @@ A plant that injection-molds plastic bottle caps.
 
 **Specifications:** cap weight 2.50 ± 0.15 g; wall thickness 1.20 ± 0.10 mm.
 
-**Injected problems (answer key; do not publish):**
+**Injected problems:**
 
 | File                | Problem injected                                                                                           | Taught in   |
 | ------------------- | ----------------------------------------------------------------------------------------------------------- | ----------- |
@@ -122,25 +126,27 @@ A plant that injection-molds plastic bottle caps.
 
 **Sister plant for the project** ("Ping River Packaging", e.g., blow-molded bottles): same file structure, different seed, different machines and faults. Students cannot reuse class answers, but can reuse class code.
 
+**Assignment and quiz data (private repo):** this repo is public, so the injected-problems table above is visible to students. It is safe only because it describes the *in-class* spine data. Assignment data (kept in a separate private repo) must come from a **different generator seed or different faults** (e.g., a different machine, shift or day for each fault, or a different fault type). Never hand out the class spine files as assignment data, or this table becomes the answer key.
+
 ---
 
 ## 4. Schedule Overview
 
 | Wk | Session | Topic                                                   | LaTeX note                   | Assessment       |
 | -- | ------- | ------------------------------------------------------- | ---------------------------- | ---------------- |
-| 1  | S1      | Industrial data & summarizing: Pivot Table → groupby    | `M1/S1/_summarizing.tex`     |                  |
-| 1  | S2      | Combining tables: keys, joins, wide ↔ long              | `M1/S2/_joining.tex`         |                  |
-| 2  | S3      | Data quality: missing values, duplicates, timestamps    | `M1/S3/_data_quality.tex`    |                  |
-| 2  | S4      | Outliers and time aggregation                           | `M1/S4/_outliers.tex`        | Assignment 1 out |
-| 3  | S5      | Variation, batch vs real-time SPC, X̄-R chart            | `M2/S5/_xbar_r.tex`          | Quiz 1 (20 min)  |
-| 3  | S6      | I-MR chart, run rules, Phase I vs Phase II              | `M2/S6/_imr_rules.tex`       |                  |
-| 4  | S7      | EWMA: detecting small shifts in real time               | `M2/S7/_ewma.tex`            |                  |
-| 4  | S8      | Process capability + monitoring dashboard (Looker)      | `M2/S8/_capability.tex`      | Assignment 2 out |
-| 5  | S9      | Experiments & hypothesis testing primer                 | `M3/S9/_hypothesis.tex`      | Quiz 2 (20 min)  |
-| 5  | S10     | One-way ANOVA and Tukey HSD                             | `M3/S10/_anova.tex`          |                  |
-| 6  | S11     | 2² factorial: effects, interaction, ANOVA               | `M3/S11/_factorial_2x2.tex`  |                  |
-| 6  | S12     | 2³ factorial with regression; reading model output      | `M3/S12/_factorial_2k.tex`   | Assignment 3 out |
-| 7  | S13     | Putting it together: one case end-to-end + project clinic | `M3/S13/_case_study.tex`   |                  |
+| 1  | S1      | Industrial data & summarizing: Pivot Table → groupby    | `lectures/T02_M1_S1/_summarizing.tex`     |                  |
+| 1  | S2      | Combining tables: keys, joins, wide ↔ long              | `lectures/T03_M1_S2/_joining.tex`         |                  |
+| 2  | S3      | Data quality: missing values, duplicates, timestamps    | `lectures/T04_M1_S3/_data_quality.tex`    |                  |
+| 2  | S4      | Outliers and time aggregation                           | `lectures/T05_M1_S4/_outliers.tex`        | Assignment 1 out |
+| 3  | S5      | Variation, batch vs real-time SPC, X̄-R chart            | `lectures/T06_M2_S5/_xbar_r.tex`          | Quiz 1 (20 min)  |
+| 3  | S6      | I-MR chart, run rules, Phase I vs Phase II              | `lectures/T07_M2_S6/_imr_rules.tex`       |                  |
+| 4  | S7      | EWMA: detecting small shifts in real time               | `lectures/T08_M2_S7/_ewma.tex`            |                  |
+| 4  | S8      | Process capability + monitoring dashboard (Looker)      | `lectures/T09_M2_S8/_capability.tex`      | Assignment 2 out |
+| 5  | S9      | Experiments & hypothesis testing primer                 | `lectures/T10_M3_S9/_hypothesis.tex`      | Quiz 2 (20 min)  |
+| 5  | S10     | One-way ANOVA and Tukey HSD                             | `lectures/T11_M3_S10/_anova.tex`          |                  |
+| 6  | S11     | 2² factorial: effects, interaction, ANOVA               | `lectures/T12_M3_S11/_factorial_2x2.tex`  |                  |
+| 6  | S12     | 2³ factorial with regression; reading model output      | `lectures/T13_M3_S12/_factorial_2k.tex`   | Assignment 3 out |
+| 7  | S13     | Putting it together: one case end-to-end + project clinic | `lectures/T14_M3_S13/_case_study.tex`   |                  |
 | 7  | S14     | Project presentations                                   | —                            | Mini project     |
 
 Optional reading (not examined): CUSUM chart (appendix to S7), fractional factorials (appendix to S12), RSM pointer.
@@ -163,6 +169,7 @@ Module goal: given raw factory exports, produce one clean, correctly joined tabl
 - Name the *grain* of a table (what one row represents) and spot "tidy" vs "untidy" layouts.
 - Express any Pivot Table as *group by → aggregate*.
 - Know mean vs median vs count and when each summary misleads.
+- Read, inspect, select and filter a table in pandas (students know numpy and matplotlib, but have **not** seen pandas).
 
 **Hook:** "The plant manager asks: which shift has the longest average wait or the most defects?" This is the same question students answered with Pivot Tables in the first half.
 
@@ -184,13 +191,24 @@ Module goal: given raw factory exports, produce one clean, correctly joined tabl
 - Average wait by shift: Morning [15.5/4 = 3.875], Afternoon [11/3 ≈ 3.67], Evening [1.0].
 - Count by customer type: Student [5], Regular [3].
 - `warnbox`: the Evening average comes from *one* order. Always report counts next to means.
+- Grain: the same data shown in a wide layout (drinks × days). Students write what one row represents in each layout [one order] vs [one drink type].
+- Mean vs median (factory example): defects per shift on one machine, `3, 4, 2, 5, 40` → mean [10.8], median [4]. One bad shift drags the mean; report the median and the count as well.
 - `notebox`: Pivot Table fields ↔ `groupby` arguments (Rows → `by`, Values → column, Summarize-by → `agg`, Columns → `pivot_table(columns=)`).
 
-**Code walkthrough (`S01_summarizing.py`)**
-1. Type in the 8-row table → `groupby("Day")["Sales"].sum()` and match the note.
-2. `.agg(["mean", "count"])`: means with counts.
-3. Load FoodSales from the first half and re-answer 3 of Dr. Nattida's Pivot Table questions (highest-quantity province, best-selling product type, best month). Students compare with their Excel answers.
-4. `pivot_table` (Region × Product Type) = the same table as their Excel pivot.
+**pandas in 10 minutes (about 15 min, in the note as a "predict the output" section, before Pivot ↔ `groupby`)**
+- DataFrame = table, Series = one column = a numpy array with labels.
+- Look first: `df.shape` [(8, 7)], `df.dtypes`, `df.head()`.
+- Select: `df["Sales"].sum()` [33.75], `df["Wait"].median()` [3.75], `df[["Day","Sales"]].shape` [(8, 2)].
+- Filter with a boolean mask (same as numpy): `df[df["Shift"] == "Morning"]` [4 rows] → mean wait [3.875]; two conditions with `&` [orders 101, 105]. `warnbox`: `&`/`|` with brackets, not `and`/`or`.
+- New column: `df["Sales_THB"] = df["Sales"] * 35` [192.5 for order 101].
+- Bridge: filtering does one group at a time; `groupby` does all groups at once.
+
+**Code walkthrough (`codes/T02_M1_S1/summarizing.py`)**
+1. Type in the 8-row table → pandas basics cells that match the "predict the output" blanks.
+2. `groupby("Day")["Sales"].sum()` and match the note; `.plot.bar()` to connect to matplotlib.
+3. `.agg(["mean", "count"])`: means with counts; `pivot_table` two-way count.
+4. Load FoodSales from the first half and re-answer 2 of Dr. Nattida's Pivot Table questions (highest-quantity province, best-selling product type). Students compare with their Excel answers.
+5. Homework: Q5 "best month" (year-month vs calendar month; 2020-06 vs November).
 
 **Exit question:** "Machine A averages 12 defects/shift, Machine B 8. What else must you know before concluding B is better?" (count of shifts, production volume, i.e., the rate vs count issue).
 
@@ -227,7 +245,7 @@ Module goal: given raw factory exports, produce one clean, correctly joined tabl
 - `warnbox`: average the *rates* vs compute rate from *totals*: the two answers differ. (Ask for both and compare.)
 - Wide ↔ long: a 2 machines × 3 days wide table of defects → students write the 6-row long table [blanks]. `notebox`: long format is what `groupby` and plots want; wide format is what humans read.
 
-**Code walkthrough (`S02_joining.py`)**
+**Code walkthrough (`codes/T03_M1_S2/joining.py`)**
 1. Toy tables → `merge(how="left")`, `how="inner"` and match the row counts.
 2. `indicator=True` to find unmatched keys.
 3. Spine: `production_log` + `machines` + `shift_calendar`. Detect the inconsistent machine IDs, standardize with `str.upper().str.replace(...)`, join again, and compute defect rate per line × shift.
@@ -262,7 +280,7 @@ Barrel temperature, 1-minute readings:
 - Duplicates: a 6-row table containing one exact duplicate and one same-timestamp-different-value row → which to drop [exact]; which needs investigation [the conflicting one].
 - Buddhist year: `15/01/2568 08:30` → [2025-01-15 08:30] (year − 543; day-first).
 
-**Code walkthrough (`S03_data_quality.py`)**
+**Code walkthrough (`codes/T04_M1_S3/data_quality.py`)**
 1. Toy series → `ffill()`, `interpolate()`, `fillna(mean)` and match the note.
 2. Spine `sensor_log`: `isna().sum()`, missingness by machine and hour (the 3-hour IM-02 outage becomes visible), `-999 → NaN`.
 3. `duplicated()` vs `duplicated(subset=[...])`.
@@ -295,7 +313,7 @@ Barrel temperature, 1-minute readings:
 
 Time aggregation: 6 hourly readings → shift mean and max by hand [blanks]; a 3-point rolling mean [blanks].
 
-**Code walkthrough (`S04_outliers.py`)**
+**Code walkthrough (`codes/T05_M1_S4/outliers.py`)**
 1. Toy data → `quantile()`, fences, `scipy.stats.zscore` and match the note (including the masking result).
 2. Spine `inj_pressure_bar`: boxplot by machine; IQR flags. Plot the flagged points over time. Isolated single-minute spikes = glitches; a 40-minute plateau = a real event that should be kept.
 3. `resample("h")` / by shift: mean, max, count. Rolling mean overlay.
@@ -339,7 +357,7 @@ Cap weight (g), n = 5 per subgroup, 10 subgroups. Students compute subgroups 1�
 - Phase I revision: drop subgroup 9 (assignable cause found) → new X̄̄ = [22.43/9 = 2.492], R̄ = [0.91/9 = 0.101].
 - `warnbox`: spec 2.50 ± 0.15 g. *Every* point is within spec, but subgroup 9 is still a signal. In control ≠ in spec.
 
-**Code walkthrough (`S05_xbar_r.py`)**
+**Code walkthrough (`codes/T06_M2_S5/xbar_r.py`)**
 1. Toy table → limits match the note (constants hard-coded from a small table, no SPC library: the formula is the point).
 2. Battery thickness (first half): reshape 1,000 rows into 200 subgroups of 5 → X̄-R chart. Is the battery process stable?
 3. Spine `qc_weights`: `groupby(["machine_id","subgroup_id"])` → X̄-R chart per machine. IM-04 shows its resin-lot shift; IM-02 shows its R-chart signal.
@@ -369,7 +387,7 @@ Phase II, new readings: `51, 52, 54, 55`
 - Rule "2 of 3 consecutive beyond 2σ on the same side": points [54, 55] → signal at reading [4].
 - `notebox`: run rules trade more false alarms for faster detection.
 
-**Code walkthrough (`S06_imr_rules.py`)**
+**Code walkthrough (`codes/T07_M2_S6/imr_rules.py`)**
 1. Toy data → limits and zones match the note; a small function that checks rules 1–4 on a Series.
 2. Spine: hourly mean of `mold_temp_C` (from the S3 cleaned log). Phase I = days 1–5 → limits; Phase II = days 6–14 monitored against them.
 3. Which rule fires first for which machine? A table of first-signal timestamps.
@@ -395,7 +413,7 @@ New readings: `52, 51, 53, 52, 54, 53`
 - `notebox`: exact (time-varying) limits are narrower for small t; we use steady-state limits by hand, and the code shows both.
 - Discussion: λ = 1 gives [the I chart]; small λ gives [long memory, so small shifts are detected faster but large ones more slowly].
 
-**Code walkthrough (`S07_ewma.py`)**
+**Code walkthrough (`codes/T08_M2_S7/ewma.py`)**
 1. Toy data → z values and limits match the note.
 2. Spine IM-03 cap weight (subgroup means): X̄ chart vs EWMA side by side. Measure the hours from the day-8 shift until the first signal on each chart.
 3. A λ slider (`ipywidgets`, which works in Colab) to show the trade-off.
@@ -422,7 +440,7 @@ Cap weight spec: LSL = 2.35, USL = 2.65 g. A stable process with μ = 2.53, σ =
 - From S5: σ̂ = R̄/d₂ = [0.100/2.326 = 0.043] (d₂ = 2.326 for n = 5).
 - `warnbox`: a high Cpk on an out-of-control process is meaningless.
 
-**Code walkthrough (`S08_capability.py`)**, about 35 min
+**Code walkthrough (`codes/T09_M2_S8/capability.py`)**, about 35 min
 1. Toy data → Cp and Cpk match the note.
 2. Spine: Cp/Cpk per machine (IM-01 for reference; IM-03 has good Cp but poor Cpk). Histogram with spec lines.
 3. Battery thickness (first half): its histogram is skewed, with a floor at 5.000 cm. Cpk computed with normal formulas is misleading here; compare it with the actual fraction outside spec. A short caution, not a full non-normal capability lesson.
@@ -460,7 +478,7 @@ A: `10, 12, 11, 13`, B: `14, 13, 15, 14`
 - `notebox`: a p-value is *not* the probability that H₀ is true.
 - Keep t² = [10.71] for S10.
 
-**Code walkthrough (`S09_hypothesis.py`)**
+**Code walkthrough (`codes/T10_M3_S9/hypothesis.py`)**
 1. Toy data → `scipy.stats.ttest_ind(equal_var=True)` matches t, and here is the p-value.
 2. Simulation: draw many samples under H₀ and plot the histogram of t. Where does 3.27 fall? This makes "p-value" concrete without theory.
 3. The first-half regression output again: what "Significance F" was actually testing.
@@ -492,7 +510,7 @@ Cycle time (s) on three machines, 4 runs each:
 - `notebox`: F says "something differs"; Tukey says "only IM-01 vs IM-03". Middle groups can be indistinguishable from both ends.
 - Callback: with the two S9 groups, the ANOVA F = [10.71] = t². The t-test is ANOVA with two groups.
 
-**Code walkthrough (`S10_anova.py`)**
+**Code walkthrough (`codes/T11_M3_S10/anova.py`)**
 1. Toy data → `statsmodels` `ols("y ~ C(machine)")` + `anova_lm` matches every number in the table.
 2. `pairwise_tukeyhsd` matches the HSD conclusions.
 3. Spine `resin_lots` (4 suppliers × 6 replicates): ANOVA → Tukey isolates S3; residual vs fitted plot and normal Q–Q plot.
@@ -526,7 +544,7 @@ Shrinkage (‰), A = melt temperature (220/240 °C), B = hold pressure (400/600 
 - Interaction plot sketched by hand: lines [cross].
 - Decision: the lowest mean shrinkage is at [A low, B high], with mean [14]. `warnbox`: the main effects alone would have said "neither factor matters". With a strong interaction, interpret the *cells*, not the main effects.
 
-**Code walkthrough (`S11_factorial_2x2.py`)**
+**Code walkthrough (`codes/T12_M3_S11/factorial_2x2.py`)**
 1. Toy data → effects by sign-table multiplication in pandas; `ols("y ~ A*B")` and `anova_lm` match the note.
 2. Interaction plot with `statsmodels.graphics.factorplots.interaction_plot` or plain matplotlib.
 3. Show OFAT on the same data: start at (−,−), change A first and then B, and see the optimum being missed.
@@ -557,7 +575,7 @@ Single replicate, run means (A = melt temperature, B = hold pressure, C = coolin
 - Predicted shrinkage at A = −1, C = +1 (B irrelevant): [16.5 + 0.5 − 1.5 − 1.5 = 14.0]
 - `notebox`: with 8 runs and 7 effects there are no df for error. This is why we replicate (the spine data has 2 replicates), or use a half-normal plot.
 
-**Code walkthrough (`S12_factorial_2k.py`)**
+**Code walkthrough (`codes/T13_M3_S12/factorial_2k.py`)**
 1. Toy data → `ols("y ~ A*B*C")` coefficients = effects/2 (match the note).
 2. Spine `doe_shrinkage` (16 runs): full model → drop insignificant terms → final model; interaction plots for A × C; main-effect plot for B (flat).
 3. Build the design matrix with `itertools.product` (no extra package needed).
@@ -606,8 +624,8 @@ Quiz scope: Quiz 1 = S1–S4 (groupby by hand, join row counts, imputation, IQR/
 ## 7. Production Checklist (per session)
 
 For each session Sxx:
-- [ ] `src/Mx/Sxx/_<topic>.tex`: note with `\sol{}` blanks; compile student + solution copies via `latex.ps1`
-- [ ] `code/Sxx_<topic>.py`: `# %%` cells; first cells reproduce the toy table exactly
+- [ ] `lectures/TXX_MX_SX/_<topic>.tex` (bullet-sentence style): note with `\sol{}` blanks; compile student + solution copies via `latex.ps1`
+- [ ] `codes/TXX_MX_SX/<topic>.py`: `# %%` cells; first cells reproduce the toy table exactly
 - [ ] Data used is accessible by URL from Colab (no upload)
 - [ ] 1 exit question (+ 1–2 candidate quiz questions in the same style)
 
