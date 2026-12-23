@@ -37,4 +37,4 @@ function Compile-LaTeXDocument {
 }
 
 # One line per session note (comment out the ones you do not need to rebuild)
-Compile-LaTeXDocument -Folder "lectures/T02_M1_S1" -Stem "_summarizing"
+Compile-LaTeXDocument -Folder "lectures/T02_M1_S1" -Stem "_ml_intro"

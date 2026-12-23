@@ -15,7 +15,7 @@
 \begin{document}
 
 \begin{center}
-  {\LARGE \textbf{Session 1: Industrial Data \& Summarizing}} \\[0.5em]
+  {\LARGE \textbf{Session 1: What Is Machine Learning? + \texttt{pandas} Essentials}} \\[0.5em]
   {\large Industrial Data Analysis — Lecture Notes}%
   \ifstudentmode
     \quad {\normalsize\color{gray}[Student Copy]}%
@@ -28,37 +28,109 @@
 
 \textbf{Learning objectives.} After this session you can:
 \begin{itemize}[nosep]
-  \item name the \textbf{grain} of a table (what one row represents);
-  \item express any Pivot Table as \textbf{group by $\to$ aggregate};
-  \item read, inspect, select and filter a table in \texttt{pandas};
-  \item choose between mean, median and count, and spot when a summary misleads.
+  \item tell regression, classification, clustering and forecasting apart from the \textbf{question being asked};
+  \item use the words \textbf{row}, \textbf{feature}, \textbf{target}, \textbf{model} and \textbf{prediction} correctly;
+  \item read, select, filter and summarize a table in \texttt{pandas}.
 \end{itemize}
 
 % ══════════════════════════════════════════════════════════════════════════════
-\section{A Question from the Plant Floor}
+\section{Four Questions from the Plant Floor}
 
 \begin{itemize}
-  \item The plant manager asks: \emph{``Which shift has the most defects?''}
-  \item The data exists, but as thousands of rows: one row per machine, per shift, per day.
-  \item Nobody can read thousands of rows. We need a \textbf{summary}: one number per shift.
-  \item You already did this in the first half with an Excel \textbf{Pivot Table}.
-  \item Today: the same idea, done by hand first, then in Python (\texttt{pandas}).
+  \item Lanna Caps Co.\ (fictional) makes plastic bottle caps. The plant manager asks four questions.
+  \item Each question needs a different \textbf{type of machine learning}. Fill in the type.
+\end{itemize}
+
+% ── \sol applied: student names the task type ────────────────────────────────
+\begin{center}
+  \renewcommand{\arraystretch}{1.45}
+  \begin{tabular}{lll}
+    \toprule
+    \textbf{Question}                              & \textbf{The answer is\ldots} & \textbf{Type}                          \\
+    \midrule
+    How many kg of scrap next shift?               & a number                     & $\sol[3.2cm]{\text{regression}}$       \\
+    Will this machine fail next shift?             & a category (yes / no)        & $\sol[3.2cm]{\text{classification}}$   \\
+    Which machines behave alike?                   & groups                       & $\sol[3.2cm]{\text{clustering}}$       \\
+    How many caps will we sell next week?          & a future value of a series   & $\sol[3.2cm]{\text{forecasting}}$      \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+% ─────────────────────────────────────────────────────────────────────────────
+
+\begin{itemize}
+  \item These are the three modules of this half:
+        \textbf{prediction} (regression and classification), \textbf{clustering}, \textbf{forecasting}.
 \end{itemize}
 
 \begin{notebox}
-  \textbf{Why by hand first?}
-  An AI assistant can write the \texttt{pandas} code for you in seconds.
-  What it cannot do is tell you whether the number it prints makes sense.
-  If you have computed a small case by hand, you know what the code
-  \emph{should} produce, and you can catch it when it is wrong.
+  \textbf{Why compute by hand in a machine learning course?}
+  An AI assistant can write the code for you in seconds.
+  It will not reliably tell you that the result is wrong.
+  If you have worked through a small case by hand, you know what the code
+  \emph{should} produce, and you can catch it when it does not.
 \end{notebox}
 
 % ══════════════════════════════════════════════════════════════════════════════
-\section{The Data: One Row per Order}
+\section{The Words of Machine Learning}
+
+A small part of the plant's shift log (simplified):
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{llcccc}
+    \toprule
+    \textbf{Machine} & \textbf{Shift} & \textbf{Temp ($^\circ$C)} & \textbf{Vibration}
+                     & \textbf{Scrap (kg)} & \textbf{Fails next shift?} \\
+    \midrule
+    IM-01 & A & 221 & 3.0 & 11 & 0 \\
+    IM-02 & A & 228 & 4.5 & 16 & 1 \\
+    IM-03 & A & 219 & 4.4 & 15 & 0 \\
+    IM-01 & B & 227 & 3.1 & 12 & 0 \\
+    IM-02 & B & 220 & 2.5 & 10 & 0 \\
+    \bottomrule
+  \end{tabular}
+\end{center}
 
 \begin{itemize}
-  \item We use the coffee-shop table from the first-half Pivot Table slides.
-  \item It is small enough to compute by hand, but has the same structure as factory data.
+  \item \textbf{Row} (observation): one row $=$ $\sol[6cm]{\text{one machine in one shift}}$. This is the \textbf{grain} of the table.
+  \item \textbf{Target}: the column we want to predict.
+        \begin{itemize}[nosep]
+          \item Scrap question: target $=$ $\sol[4cm]{\text{Scrap (kg)}}$.
+          \item Failure question: target $=$ $\sol[4cm]{\text{Fails next shift?}}$
+        \end{itemize}
+  \item \textbf{Features}: the columns we use to predict it, e.g.\ $\sol[5cm]{\text{Temp, Vibration, Shift}}$.
+  \item \textbf{Model}: a rule, learned from past data, that turns features into a \textbf{prediction}.
+\end{itemize}
+
+\begin{example}[A model you already know]
+  In the first half you fitted a regression line in Excel. Suppose it gives
+  \[ \text{Scrap} = 2 + 3 \times \text{Vibration} \]
+  \begin{itemize}
+    \item Prediction for a machine with vibration 4.0: $\sol[4cm]{2 + 3(4.0) = 14 \text{ kg}}$.
+    \item What was learned from the data? $\sol[6cm]{\text{the numbers 2 and 3}}$
+  \end{itemize}
+\end{example}
+
+\begin{resultbox}
+  \centering
+  \textbf{Supervised}: the data has a target (regression, classification, forecasting). \\
+  \textbf{Unsupervised}: no target, only features (clustering).
+\end{resultbox}
+
+\begin{notebox}
+  \textbf{What changes from the first half?}
+  In Excel you asked: \emph{does this line fit my data?}
+  In machine learning we ask: \emph{how well does it predict data it has never seen?}
+  Session 3 shows how to answer that honestly.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{\texttt{pandas} Essentials}
+
+\begin{itemize}
+  \item Every model starts from a table. In Python, tables live in \texttt{pandas}.
+  \item \textbf{DataFrame} $=$ the whole table. \ \textbf{Series} $=$ one column (a \texttt{numpy} array with labels).
+  \item We use the coffee-shop table from the first half: small enough to check by hand.
 \end{itemize}
 
 \begin{center}
@@ -80,63 +152,134 @@
   \end{tabular}
 \end{center}
 
-\subsection{Grain: What Does One Row Represent?}
-
 \begin{itemize}
-  \item The \textbf{grain} of a table is what one row stands for.
-  \item In the table above, one row $=$ $\sol[4cm]{\text{one order}}$.
-  \item Each column is one variable: Day, Shift, Customer, Drink, Sales, Wait.
-  \item This layout is called \textbf{tidy} (or \textbf{long}): one row per observation, one column per variable.
+  \item Grain: one row $=$ $\sol[4cm]{\text{one order}}$.
+  \item Rule for this section: \textbf{predict the output first}, then run the cell.
 \end{itemize}
 
-Now look at the same sales shown in a \textbf{wide} layout:
+\subsection{Look Before You Compute}
 
+\begin{codebox}
+import pandas as pd
+df = pd.read_csv(DATA_URL + "/coffee_shop.csv")   # the 8-row table
+df.head()     # first 5 rows
+df.shape      # (rows, columns), same as numpy
+df.dtypes     # the type of each column
+\end{codebox}
+
+% ── \sol applied: student predicts the output ────────────────────────────────
 \begin{center}
-  \renewcommand{\arraystretch}{1.2}
-  \begin{tabular}{lccccc}
+  \renewcommand{\arraystretch}{1.45}
+  \begin{tabular}{ll}
     \toprule
-    \textbf{Drink} & \textbf{Mon} & \textbf{Tue} & \textbf{Wed} & \textbf{Thu} & \textbf{Fri} \\
+    \textbf{Code}                     & \textbf{Your prediction}                                 \\
     \midrule
-    Americano  & 3.00 &      &      &      & 3.75 \\
-    Cappuccino &      & 4.75 &      &      &      \\
-    Es Yen     &      &      & 5.50 &      &      \\
-    Espresso   &      & 2.50 &      &      &      \\
-    Latte      & 5.50 &      &      &      & 4.00 \\
-    Milk Tea   &      &      &      & 4.75 &      \\
+    \texttt{df.shape}                 & $\sol[4cm]{\texttt{(8, 7)}}$                             \\
+    Type of \texttt{Sales}            & $\sol[4cm]{\text{number (\texttt{float64})}}$            \\
+    Type of \texttt{Day}              & $\sol[4cm]{\text{text (\texttt{object})}}$               \\
     \bottomrule
   \end{tabular}
 \end{center}
-
-\begin{itemize}
-  \item In the wide table, one row $=$ $\sol[4cm]{\text{one drink type}}$.
-  \item Easy for a human to read: one glance shows each drink across the week.
-  \item But the Shift, Customer and Wait columns are $\sol[3cm]{\text{lost}}$.
-  \item Question: from the wide table, can we find total sales by shift?
-        \\ $\sol[3cm]{\text{No}}$
-\end{itemize}
+% ─────────────────────────────────────────────────────────────────────────────
 
 \begin{notebox}
-  \textbf{Rule of thumb.}
-  Store and compute with the \textbf{long} (tidy) table; it keeps every variable.
-  Build \textbf{wide} tables only at the end, for people to read.
-  A Pivot Table is exactly that: a long table in, a wide summary out.
-  In a factory, the grain of a production log might be ``one machine $\times$ one shift'';
-  for a sensor log it might be ``one machine $\times$ one minute''.
-  Always ask what one row is before you sum or average anything.
+  \textbf{Why look first?}
+  \texttt{shape} tells you the grain is right (8 orders $\to$ 8 rows).
+  \texttt{dtypes} tells you whether a number was read as text, e.g.\ \texttt{"5.50"}
+  with a stray space or a \$ sign. A text column cannot be summed.
+  Text columns show as \texttt{object} (newer \texttt{pandas} versions show \texttt{str}).
 \end{notebox}
 
-% ══════════════════════════════════════════════════════════════════════════════
-\section{Split $\to$ Apply $\to$ Combine}
+\subsection{Select Columns}
+
+% ── \sol applied: student predicts the output ────────────────────────────────
+\begin{center}
+  \renewcommand{\arraystretch}{1.45}
+  \begin{tabular}{ll}
+    \toprule
+    \textbf{Code}                              & \textbf{Your prediction}                                  \\
+    \midrule
+    \texttt{df["Sales"]}                       & $\sol[6cm]{\text{a Series of 8 numbers}}$                 \\
+    \texttt{df["Sales"].sum()}                 & $\sol[6cm]{33.75}$                                        \\
+    \texttt{df["Wait"].median()}               & $\sol[6cm]{(3.5 + 4.0)/2 = 3.75}$                         \\
+    \texttt{df[["Day", "Sales"]].shape}        & $\sol[6cm]{\texttt{(8, 2)}\ \text{, a DataFrame}}$         \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+% ─────────────────────────────────────────────────────────────────────────────
 
 \begin{itemize}
+  \item One pair of brackets, one name $\to$ a \textbf{Series}.
+  \item A \emph{list} of names inside the brackets $\to$ a smaller \textbf{DataFrame}.
+  \item Summaries work like \texttt{numpy}: \texttt{.sum()}, \texttt{.mean()}, \texttt{.median()}, \texttt{.max()}, \texttt{.count()}.
+\end{itemize}
+
+\subsection{Filter Rows with a Condition}
+
+\begin{itemize}
+  \item Same idea as a boolean mask in \texttt{numpy}.
+  \item Step 1: compare a column with a value $\to$ one \texttt{True}/\texttt{False} per row.
+  \item Step 2: put the mask inside \texttt{df[...]} $\to$ keep only the \texttt{True} rows.
+\end{itemize}
+
+\begin{codebox}
+mask = df["Shift"] == "Morning"
+df[mask]                     # only the Morning orders
+df[mask]["Wait"].mean()      # average wait in the Morning
+\end{codebox}
+
+% ── \sol applied: student predicts the output ────────────────────────────────
+\begin{center}
+  \renewcommand{\arraystretch}{1.45}
+  \begin{tabular}{ll}
+    \toprule
+    \textbf{Code}                     & \textbf{Your prediction}                                                \\
+    \midrule
+    \texttt{mask} (8 values)          & $\sol[8cm]{\text{T, T, F, F, T, F, T, F}}$                               \\
+    Rows in \texttt{df[mask]}         & $\sol[8cm]{4 \ \text{(orders 101, 102, 105, 107)}}$                      \\
+    \texttt{df[mask]["Wait"].mean()}  & $\sol[8cm]{15.5 / 4 = 3.875}$                                           \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+% ─────────────────────────────────────────────────────────────────────────────
+
+\begin{itemize}
+  \item Two conditions: Morning \emph{and} Student.
+\end{itemize}
+
+\begin{codebox}
+df[(df["Shift"] == "Morning") & (df["Customer"] == "Student")]
+\end{codebox}
+
+\begin{itemize}
+  \item Rows returned: orders $\sol[4cm]{101 \ \text{and} \ 105}$.
+\end{itemize}
+
+\begin{warnbox}
+  \textbf{Use \texttt{\&} and \texttt{|}, not \texttt{and} / \texttt{or}, and wrap each condition in brackets.}
+  Same rule as \texttt{numpy}.
+  Without the brackets, Python evaluates \texttt{\&} first and you get an error.
+\end{warnbox}
+
+\subsection{New Column from Arithmetic}
+
+\begin{codebox}
+df["Sales_THB"] = df["Sales"] * 35     # whole column at once, no loop
+\end{codebox}
+
+\begin{itemize}
+  \item Works on every row at once, like \texttt{numpy} array arithmetic.
+  \item \texttt{Sales\_THB} for order 101: $\sol[3cm]{5.50 \times 35 = 192.5}$.
+\end{itemize}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Summarizing Groups with \texttt{groupby}}
+
+\begin{itemize}
+  \item A filter answers the question for \textbf{one} shift. Fifty machines would need fifty filters.
+  \item \texttt{groupby} handles every group at once. It is the Pivot Table idea in three steps:
+        \textbf{split} the rows, \textbf{apply} a summary, \textbf{combine} the results.
   \item Question: \emph{which day has the highest total sales?}
-  \item Every Pivot Table answers its question in three steps:
-        \begin{enumerate}[nosep]
-          \item \textbf{Split} the rows into groups (here: by Day).
-          \item \textbf{Apply} a summary to each group (here: sum of Sales).
-          \item \textbf{Combine} the results into one small table.
-        \end{enumerate}
-  \item Fill in the diagram below.
 \end{itemize}
 
 % ── \sol applied: student fills in the groups and the sums ───────────────────
@@ -198,15 +341,6 @@ Now look at the same sales shown in a \textbf{wide} layout:
 \end{itemize}
 % ─────────────────────────────────────────────────────────────────────────────
 
-\begin{resultbox}
-  \centering
-  \textbf{Any Pivot Table} $=$ \textbf{group by} (which column defines the groups?)
-  $\to$ \textbf{aggregate} (which column, which summary?)
-\end{resultbox}
-
-% ══════════════════════════════════════════════════════════════════════════════
-\section{Other Summaries: Mean and Count}
-
 \subsection{Average Wait by Shift}
 
 \begin{itemize}
@@ -240,20 +374,98 @@ Now look at the same sales shown in a \textbf{wide} layout:
   Always report the count $n$ next to every mean.
 \end{warnbox}
 
-\subsection{Count by Customer Type}
+\begin{codebox}
+df.groupby("Day")["Sales"].sum()                     # total sales by day
+df.groupby("Shift")["Wait"].agg(["mean", "count"])   # mean with its count
+\end{codebox}
 
 \begin{itemize}
-  \item Group by Customer, then \textbf{count} the rows in each group.
-  \item Student: $\sol[1cm]{5}$ orders. \quad Regular: $\sol[1cm]{3}$ orders.
-  \item Check: Student $+$ Regular $= \sol[1cm]{8}$, the number of rows in the table.
+  \item \texttt{groupby} sorts the labels alphabetically: Fri, Mon, Thu, Tue, Wed. The numbers are the same.
 \end{itemize}
 
-\subsection{Two Grouping Columns: a Two-Way Table}
+\subsection{The Mean of a 0/1 Column Is a Rate}
 
 \begin{itemize}
-  \item A Pivot Table can have \textbf{Rows} and \textbf{Columns}.
-  \item Count orders by Shift (rows) and Customer (columns):
+  \item Back to the shift log in Section 2. The failure column is \texttt{0, 1, 0, 0, 0}.
+  \item Mean $=$ $\sol[4cm]{1/5 = 0.20}$ $\to$ the failure \textbf{rate} is $\sol[2cm]{20\%}$.
+  \item So one \texttt{groupby} gives the failure rate of every shift or machine.
 \end{itemize}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{From a Table to a Model}
+
+\begin{itemize}
+  \item Choosing features and a target is just selecting columns:
+\end{itemize}
+
+\begin{codebox}
+X = log[["barrel_temp", "vibration"]]    # features: a DataFrame
+y = log["failure_next_shift"]            # target:   a Series
+\end{codebox}
+
+\begin{itemize}
+  \item From Session 3, every prediction model is used in the same two steps:
+        \\ \texttt{model.fit(X, y)}, \ then \ \texttt{model.predict(X\_new)}.
+  \item Full script: \texttt{codes/T02\_M1\_S1/ml\_intro.py} (paste cell by cell into Colab).
+\end{itemize}
+
+\begin{example}[Exit question]
+  Open the real \texttt{shift\_log.csv} (last cells of the script).
+  You want to predict machine failure in the next shift.
+  \begin{itemize}
+    \item One row $=$ $\sol[6cm]{\text{one machine in one shift}}$
+    \item Target: $\sol[6cm]{\texttt{failure\_next\_shift}}$
+    \item Type of problem: $\sol[4cm]{\text{classification}}$
+    \item Choose three features, and say why each might help. \\[0.3em]
+          $\sol[13cm]{\text{e.g.\ vibration, barrel\_temp, machine\_age (open answer)}}$
+  \end{itemize}
+  Keep your answer: we check these choices at the start of Session 2.
+\end{example}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Summary}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.5}
+  \begin{tabular}{ll}
+    \toprule
+    \textbf{Regression / classification} & Predict a number / a category                         \\
+    \textbf{Clustering}                  & Find groups; there is no target                       \\
+    \textbf{Forecasting}                 & Predict future values of a series                     \\
+    \textbf{Grain}                       & What one row represents. Ask this first.              \\
+    \textbf{Features, target}            & Columns used to predict; column to predict            \\
+    \textbf{\texttt{pandas}}             & \texttt{df[col]}, \ \texttt{df[mask]}, \ \texttt{df.groupby(by)[col].mean()} \\
+    \textbf{Mean}                        & Always report with the count $n$                      \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\appendix
+\section{Optional: Pivot Tables in \texttt{pandas}}
+
+Not covered in class. Useful if you think in Excel.
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.3}
+  \begin{tabular}{ll}
+    \toprule
+    \textbf{Excel Pivot Table field} & \textbf{\texttt{pandas} argument}                              \\
+    \midrule
+    Rows                             & \texttt{groupby("Day")} \ or \ \texttt{index="Day"}            \\
+    Values                           & the column selected: \texttt{["Sales"]}                       \\
+    Summarize values by              & \texttt{.sum()}, \texttt{.mean()}, \texttt{.agg(["mean", "count"])} \\
+    Columns                          & \texttt{pivot\_table(columns="Customer")}                      \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+Example: count orders by Shift (rows) and Customer (columns).
+
+\begin{codebox}
+df.pivot_table(index="Shift", columns="Customer",
+               values="OrderID", aggfunc="count", fill_value=0)
+\end{codebox}
 
 % ── \sol applied: student fills the cross-tab ───────────────────────────────
 \begin{center}
@@ -272,274 +484,5 @@ Now look at the same sales shown in a \textbf{wide} layout:
 \end{center}
 % ─────────────────────────────────────────────────────────────────────────────
 
-\begin{itemize}
-  \item The row totals match the shift counts above; the column totals match the customer counts.
-  \item Some cells are $0$: that combination never happened.
-\end{itemize}
-
-\begin{notebox}
-  \textbf{Empty cells in software.}
-  Excel leaves an empty combination blank.
-  \texttt{pandas} shows it as \texttt{NaN} (``no data'') unless you add
-  \texttt{fill\_value=0}.
-  For a \emph{count}, ``no rows'' really does mean $0$.
-  For a \emph{mean}, an empty cell means ``undefined'', not $0$, so do not fill it with $0$.
-\end{notebox}
-
-% ══════════════════════════════════════════════════════════════════════════════
-\section{\texttt{pandas} in 10 Minutes}
-
-\begin{itemize}
-  \item You know \texttt{numpy}: arrays of numbers, indexed by position.
-  \item \texttt{pandas} adds \textbf{labels}: every column has a name, every row has a label (the \textbf{index}).
-  \item \textbf{DataFrame} $=$ the whole table. \ \textbf{Series} $=$ one column.
-  \item Rule for this section: \textbf{predict the output first}, then run the cell.
-\end{itemize}
-
-\subsection{Look Before You Compute}
-
-\begin{codebox}
-import pandas as pd
-df = pd.read_csv(DATA_URL + "/coffee_shop.csv")   # the 8-row table
-df.head()     # first 5 rows
-df.shape      # (rows, columns), same as numpy
-df.dtypes     # the type of each column
-\end{codebox}
-
-% ── \sol applied: student predicts the output ────────────────────────────────
-\begin{center}
-  \renewcommand{\arraystretch}{1.45}
-  \begin{tabular}{ll}
-    \toprule
-    \textbf{Code}                     & \textbf{Your prediction}                                 \\
-    \midrule
-    \texttt{df.shape}                 & $\sol[4cm]{\texttt{(8, 7)}}$                             \\
-    Type of \texttt{Sales}            & $\sol[4cm]{\text{number (\texttt{float64})}}$            \\
-    Type of \texttt{Day}              & $\sol[4cm]{\text{text (\texttt{object})}}$               \\
-    \bottomrule
-  \end{tabular}
-\end{center}
-% ─────────────────────────────────────────────────────────────────────────────
-
-\begin{notebox}
-  \textbf{Why look first?}
-  \texttt{shape} tells you the grain is right (8 orders $\to$ 8 rows).
-  \texttt{dtypes} tells you whether a number was read as text, e.g.\ \texttt{"5.50"}
-  with a stray space or a \$ sign. A text column cannot be summed.
-  Text columns show as \texttt{object} (newer \texttt{pandas} versions show \texttt{str}).
-\end{notebox}
-
-\subsection{Select Columns}
-
-% ── \sol applied: student predicts the output ────────────────────────────────
-\begin{center}
-  \renewcommand{\arraystretch}{1.45}
-  \begin{tabular}{ll}
-    \toprule
-    \textbf{Code}                              & \textbf{Your prediction}                                  \\
-    \midrule
-    \texttt{df["Sales"]}                       & $\sol[6cm]{\text{a Series of 8 numbers}}$                 \\
-    \texttt{df["Sales"].sum()}                 & $\sol[6cm]{33.75}$                                        \\
-    \texttt{df["Wait"].median()}               & $\sol[6cm]{(3.5 + 4.0)/2 = 3.75}$                         \\
-    \texttt{df[["Day", "Sales"]].shape}        & $\sol[6cm]{\texttt{(8, 2)}\ \text{, a DataFrame}}$         \\
-    \bottomrule
-  \end{tabular}
-\end{center}
-% ─────────────────────────────────────────────────────────────────────────────
-
-\begin{itemize}
-  \item One pair of brackets, one name $\to$ a \textbf{Series}.
-  \item A \emph{list} of names inside the brackets $\to$ a smaller \textbf{DataFrame}.
-  \item Summaries work like \texttt{numpy}: \texttt{.sum()}, \texttt{.mean()}, \texttt{.median()}, \texttt{.max()}, \texttt{.count()}.
-\end{itemize}
-
-\begin{notebox}
-  \textbf{A Series is a numpy array with labels.}
-  \texttt{df["Sales"].to\_numpy()} gives back the plain \texttt{numpy} array, and
-  \texttt{np.mean(df["Sales"])} works too.
-  The labels are what make \texttt{groupby} and joins possible: \texttt{pandas}
-  matches rows by label, not by position.
-\end{notebox}
-
-\subsection{Filter Rows with a Condition}
-
-\begin{itemize}
-  \item Same idea as a boolean mask in \texttt{numpy}.
-  \item Step 1: compare a column with a value $\to$ one \texttt{True}/\texttt{False} per row.
-  \item Step 2: put the mask inside \texttt{df[...]} $\to$ keep only the \texttt{True} rows.
-\end{itemize}
-
-\begin{codebox}
-mask = df["Shift"] == "Morning"
-df[mask]                     # only the Morning orders
-df[mask]["Wait"].mean()      # average wait in the Morning
-\end{codebox}
-
-% ── \sol applied: student predicts the output ────────────────────────────────
-\begin{center}
-  \renewcommand{\arraystretch}{1.45}
-  \begin{tabular}{ll}
-    \toprule
-    \textbf{Code}                     & \textbf{Your prediction}                                                \\
-    \midrule
-    \texttt{mask} (8 values)          & $\sol[8cm]{\text{T, T, F, F, T, F, T, F}}$                               \\
-    Rows in \texttt{df[mask]}         & $\sol[8cm]{4 \ \text{(orders 101, 102, 105, 107)}}$                      \\
-    \texttt{df[mask]["Wait"].mean()}  & $\sol[8cm]{15.5 / 4 = 3.875}$                                           \\
-    \bottomrule
-  \end{tabular}
-\end{center}
-% ─────────────────────────────────────────────────────────────────────────────
-
-\begin{itemize}
-  \item Two conditions: Morning \emph{and} Student.
-\end{itemize}
-
-\begin{codebox}
-df[(df["Shift"] == "Morning") & (df["Customer"] == "Student")]
-\end{codebox}
-
-\begin{itemize}
-  \item Rows returned: orders $\sol[4cm]{101 \ \text{and} \ 105}$.
-\end{itemize}
-
-\begin{warnbox}
-  \textbf{Use \texttt{\&} and \texttt{|}, not \texttt{and} / \texttt{or}, and wrap each condition in brackets.}
-  Same rule as \texttt{numpy}.
-  Without the brackets, Python evaluates \texttt{\&} first and you get an error.
-\end{warnbox}
-
-\subsection{New Column from Arithmetic}
-
-\begin{codebox}
-df["Sales_THB"] = df["Sales"] * 35     # whole column at once, no loop
-\end{codebox}
-
-\begin{itemize}
-  \item Works on every row at once, like \texttt{numpy} array arithmetic.
-  \item \texttt{Sales\_THB} for order 101: $\sol[3cm]{5.50 \times 35 = 192.5}$.
-\end{itemize}
-
-\subsection{From Filtering to Grouping}
-
-\begin{itemize}
-  \item Filtering answers the question for \textbf{one} shift at a time.
-  \item Three shifts $\to$ three filters. Fifty machines $\to$ fifty filters.
-  \item \texttt{groupby} does the split for \textbf{every} group at once: next section.
-\end{itemize}
-
-% ══════════════════════════════════════════════════════════════════════════════
-\section{From Pivot Table to \texttt{groupby}}
-
-\begin{itemize}
-  \item Every field of the Excel Pivot Table has a \texttt{pandas} equivalent.
-  \item Same question, same answer, different tool.
-\end{itemize}
-
-\begin{center}
-  \renewcommand{\arraystretch}{1.3}
-  \begin{tabular}{ll}
-    \toprule
-    \textbf{Excel Pivot Table field} & \textbf{\texttt{pandas} argument}                              \\
-    \midrule
-    Rows                             & \texttt{groupby("Day")} \ or \ \texttt{index="Day"}            \\
-    Values                           & the column selected: \texttt{["Sales"]}                       \\
-    Summarize values by              & \texttt{.sum()}, \texttt{.mean()}, \texttt{.agg(["mean", "count"])} \\
-    Columns                          & \texttt{pivot\_table(columns="Customer")}                      \\
-    \bottomrule
-  \end{tabular}
-\end{center}
-
-\begin{itemize}
-  \item The code below reproduces every number in this note.
-  \item The result of a \texttt{groupby} is a Series, so \texttt{.plot.bar()} draws it directly; underneath it is the \texttt{matplotlib} you already know.
-  \item Full script: \texttt{codes/T02\_M1\_S1/summarizing.py} (paste cell by cell into Colab).
-\end{itemize}
-
-\begin{codebox}
-# df = the 8-row coffee-shop table, typed in
-df.groupby("Day")["Sales"].sum()                     # Section 3
-df.groupby("Day")["Sales"].sum().plot.bar()          # matplotlib bar chart
-df.groupby("Shift")["Wait"].agg(["mean", "count"])   # Section 4.1
-df.groupby("Customer").size()                        # Section 4.2
-df.pivot_table(index="Shift", columns="Customer",
-               values="OrderID", aggfunc="count",
-               fill_value=0)                         # Section 4.3
-\end{codebox}
-
-\begin{notebox}
-  \textbf{Why the output order looks different.}
-  \texttt{groupby} sorts the group labels alphabetically, so the days come out as
-  Fri, Mon, Thu, Tue, Wed.
-  The numbers are the same as in our hand calculation; only the row order differs.
-  (Excel does the same unless the days are set up as a custom list.)
-\end{notebox}
-
-% ══════════════════════════════════════════════════════════════════════════════
-\section{When a Summary Misleads}
-
-\subsection{Mean vs Median}
-
-\begin{itemize}
-  \item Back to the factory. Defects per shift on one molding machine, five shifts:
-        \[ 3,\quad 4,\quad 2,\quad 5,\quad 40 \]
-  \item Mean $= \sol[5cm]{54/5 = 10.8}$ defects per shift.
-  \item Sorted: $\sol[4cm]{2,\ 3,\ 4,\ 5,\ 40}$ \ $\Rightarrow$ \ median $= \sol[1.5cm]{4}$.
-  \item Which number describes a \emph{typical} shift? $\sol[3cm]{\text{the median}}$
-  \item Which number tells you something unusual happened?
-        \\ $\sol[9cm]{\text{the large gap between the mean and the median}}$
-\end{itemize}
-
-\begin{notebox}
-  \textbf{Mean, median or count?}
-  \begin{itemize}[nosep]
-    \item \textbf{Mean}: uses every value, so one extreme value pulls it. Right choice
-          when you care about the total (e.g., total defects $=$ mean $\times$ number of shifts).
-    \item \textbf{Median}: the middle value; not affected by one bad shift.
-          Right choice for ``what does a normal shift look like?''
-    \item \textbf{Count}: how much data stands behind the other two. Always report it.
-  \end{itemize}
-  The shift with 40 defects is not ``noise'' to be hidden: it is the shift the
-  engineer should investigate. Report both numbers and point to it.
-\end{notebox}
-
-\subsection{Count vs Rate}
-
-\begin{example}[Exit question]
-  Machine A averages 12 defects per shift. Machine B averages 8.
-  \begin{itemize}
-    \item Is B the better machine? What else must you know?
-          \\ $\sol[13cm]{\text{how many caps each machine made, and over how many shifts}}$
-    \item Suppose A makes 1{,}000 caps per shift and B makes 400.
-          \\ Defect rate of A $= \sol[3.5cm]{12/1000 = 1.2\%}$,
-          \quad defect rate of B $= \sol[3.5cm]{8/400 = 2.0\%}$.
-    \item Conclusion: $\sol[10cm]{\text{B is worse; it only looks better because it makes fewer caps}}$
-  \end{itemize}
-\end{example}
-
-\begin{warnbox}
-  \textbf{Counts depend on volume.}
-  Compare machines, shifts or lines by \textbf{rate} (defects $\div$ units produced),
-  not by raw count.
-  We will compute rates properly in Session 2, once we can join the production
-  volume from another table.
-\end{warnbox}
-
-% ══════════════════════════════════════════════════════════════════════════════
-\section{Summary}
-
-\begin{center}
-  \renewcommand{\arraystretch}{1.5}
-  \begin{tabular}{ll}
-    \toprule
-    \textbf{Grain}                & What one row represents. Ask this first.            \\
-    \textbf{Long vs wide}         & Compute with long (tidy); show people wide.          \\
-    \textbf{Pivot Table}          & $=$ group by $\to$ aggregate (split, apply, combine) \\
-    \textbf{\texttt{pandas}}      & \texttt{df.groupby(by)[col].agg(...)}, \ \texttt{pivot\_table} \\
-    \textbf{Mean}                 & Always report with the count $n$                     \\
-    \textbf{Median}               & Typical value; robust to one extreme value           \\
-    \textbf{Count vs rate}        & Compare by rate when volumes differ                  \\
-    \bottomrule
-  \end{tabular}
-\end{center}
 
 \end{document}
